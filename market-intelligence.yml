@@ -1,0 +1,64 @@
+name: Market intelligence collector
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Every 15 minutes, offset away from the top of the hour.
+    - cron: '7,22,37,52 * * * *'
+
+concurrency:
+  group: market-intelligence-collector
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  collect-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out dashboard and history
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install collector dependencies
+        run: pip install -r requirements-cloud.txt
+
+      - name: Collect news and send Telegram alerts
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ALERT_MIN_IMPACT: medium
+        run: python -m app.github_runner
+
+      - name: Save headline history to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/news.json docs/data/status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update market news data"
+            git push
+          else
+            echo "No dashboard data changes to save."
+          fi
+
+      - name: Upload static dashboard
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Publish dashboard to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

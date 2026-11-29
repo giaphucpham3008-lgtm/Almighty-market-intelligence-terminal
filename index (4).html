@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Market Intelligence Terminal</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div><div class="eyebrow">LOCAL MARKET INTELLIGENCE</div><h1>Market Intelligence Terminal</h1><p>Gold · Energy · Crypto · US Equities</p></div><div class="live"><span class="dot"></span> LOCAL ENGINE <small id="clock">Loading…</small></div></header>
+<nav><a class="active" href="#feed">News feed</a><a href="#calendar">Upcoming catalysts</a><a href="#sources">Sources & status</a></nav>
+<main>
+<section class="tiles">
+ <article class="tile gold"><label>GOLD</label><strong>XAU / USD</strong><span>Fed · USD · Yields · Inflation</span></article>
+ <article class="tile oil"><label>ENERGY</label><strong>WTI / BRENT</strong><span>OPEC+ · EIA · Supply · Demand</span></article>
+ <article class="tile crypto"><label>CRYPTO</label><strong>BTC · ETH · ALTCOINS</strong><span>Flows · Regulation · Liquidity</span></article>
+ <article class="tile stocks"><label>US EQUITIES</label><strong>S&P · NASDAQ · DOW</strong><span>Macro · Earnings · Fed</span></article>
+</section>
+<section class="panel" id="feed"><div class="section-head"><div><div class="eyebrow">LIVE MONITOR</div><h2>News intelligence</h2></div><button onclick="refresh(true)">Refresh feeds</button></div>
+<div class="filters"><select id="market" onchange="refresh()"><option value="">All markets</option><option value="gold">Gold</option><option value="oil">WTI / Brent Oil</option><option value="crypto">Crypto</option><option value="stocks">US Stocks</option></select>
+<select id="impact" onchange="refresh()"><option value="">All impact levels</option><option value="high">High impact</option><option value="medium">Medium impact</option><option value="low">Low impact</option></select><input id="search" placeholder="Search headlines…" oninput="render()"></div>
+<div id="news" class="news"><p class="muted">Collecting first headlines…</p></div></section>
+<section class="panel" id="calendar"><div class="eyebrow">FORWARD LOOKING</div><h2>Upcoming catalysts watchlist</h2><p class="muted">Recurring and event-driven catalysts. Confirm exact release times against the official source linked on each event.</p><div id="events" class="events"></div></section>
+<section class="panel" id="sources"><div class="section-head"><div><div class="eyebrow">SYSTEM HEALTH</div><h2>Sources & configuration</h2></div></div><div id="status" class="status"></div><div id="sources-list" class="sources"></div></section>
+</main><footer>Research support only · Verify original reporting · Not investment advice</footer>
+<script src="/static/app.js"></script></body></html>
