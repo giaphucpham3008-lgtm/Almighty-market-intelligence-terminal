@@ -13,7 +13,7 @@ import feedparser
 
 from app.feeds import FEEDS
 from app.analysis import rule_analysis
-from app.telegram import send_alert
+from app.telegram import send_digest
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
@@ -222,16 +222,23 @@ def main():
     new_clusters = [x for x in clusters if x.get("_new_this_run")]
 
     if not baseline_run:
-        threshold = {"low": 0, "medium": 40, "high": 65, "critical": 85}.get(os.getenv("ALERT_MIN_IMPACT", "medium").lower(), 40)
-        for article in new_clusters:
-            # If this story resembles an item already in history, update the dashboard
-            # and source count but do not send a duplicate Telegram notification.
-            if not article.get("_seen_before") and int(article.get("impact_score", 0)) >= threshold:
-                article["alert_pending"] = not send_alert(article)
-        # Retry old failed alerts without re-alerting successfully delivered items.
-        for old in clusters:
-            if old.get("alert_pending") and not old.get("_new_this_run"):
-                old["alert_pending"] = not send_alert(old)
+        threshold = {"low": 0, "medium": 40, "high": 65, "critical": 85}.get(os.getenv("ALERT_MIN_IMPACT", "high").lower(), 65)
+        max_alerts = max(1, min(10, int(os.getenv("ALERT_MAX_PER_RUN", "5"))))
+        eligible = [
+            article for article in new_clusters
+            if not article.get("_seen_before")
+            and int(article.get("impact_score", 0)) >= threshold
+        ]
+        eligible.sort(key=lambda item: int(item.get("impact_score", 0)), reverse=True)
+        selected = eligible[:max_alerts]
+        # A single compact digest avoids sending dozens of separate Telegram messages.
+        if selected:
+            delivered = send_digest(selected, max_items=max_alerts)
+            for article in selected:
+                article["alert_pending"] = not delivered
+        print(f"Telegram priority stories: {len(selected)} of {len(eligible)} eligible (threshold {threshold}/100).")
+        # Failed digests are not retried automatically: this prevents repeated bursts.
+        # The stories remain in dashboard history, ready for manual review.
 
     # Remove internal fields and retain a bounded rolling history.
     for article in clusters:
