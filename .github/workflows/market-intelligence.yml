@@ -39,7 +39,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          ALERT_MIN_IMPACT: medium
+          ALERT_MIN_IMPACT: high
+          ALERT_MAX_PER_RUN: '5'
         run: python -m app.github_runner
 
       - name: Save headline history to repository
