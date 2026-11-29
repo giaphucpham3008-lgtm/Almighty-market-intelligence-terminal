@@ -22,12 +22,12 @@ def send_digest(articles, max_items=5):
     for i, article in enumerate(selected, 1):
         markets = " / ".join(article.get("markets", [])).upper() or "MARKET"
         score = int(article.get("impact_score", 0))
-        title = escape(article.get("title", "Market headline"))
-        summary = escape((article.get("summary") or "Open the source for details.")[:260])
+        title = escape((article.get("title", "Market headline"))[:180])
+        summary = escape((article.get("summary") or "Open the source for details.")[:180])
         url = escape(article.get("url", ""), quote=True)
         lines.append(f"<b>{i}. [{markets}] {score}/100</b>\n{title}\n{summary}\n<a href=\"{url}\">Open source</a>")
         lines.append("")
-    body = "\n".join(lines)[:3900]
+    body = "\n".join(lines)
     try:
         response = requests.post(
             f"https://api.telegram.org/bot{token}/sendMessage",
