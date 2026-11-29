@@ -1,27 +1,62 @@
-import os, re, requests
+"""Transparent rule-based market headline screening (not investment advice)."""
+import os
+import re
+import requests
 
 KEYWORDS = {
-    "high": ["war", "attack", "invasion", "sanction", "emergency", "default", "crash", "halt", "surge", "record", "rate decision", "fomc", "cpi", "nfp", "opec", "ceasefire", "explosion", "shutdown"],
-    "bull": ["surge", "rally", "record high", "strong demand", "stimulus", "rate cut", "dovish", "inflow", "approval", "production cut", "supply disruption", "shortage", "beat expectations"],
-    "bear": ["plunge", "selloff", "sell-off", "weak demand", "rate hike", "hawkish", "outflow", "rejection", "production increase", "oversupply", "recession", "miss expectations", "liquidation"]
+    "high": ["war", "attack", "invasion", "sanction", "emergency", "default", "crash", "halt", "surge", "record", "rate decision", "fomc", "cpi", "nfp", "opec", "ceasefire", "explosion", "shutdown", "interest rate decision", "central bank decision", "oil embargo", "supply disruption"],
+    "bull": ["surge", "rally", "record high", "strong demand", "stimulus", "rate cut", "dovish", "inflow", "approval", "production cut", "supply disruption", "shortage", "beat expectations", "ceasefire", "de-escalation"],
+    "bear": ["plunge", "selloff", "sell-off", "weak demand", "rate hike", "hawkish", "outflow", "rejection", "production increase", "oversupply", "recession", "miss expectations", "liquidation", "default", "escalation", "attack", "invasion"],
 }
 
+
+def impact_assessment(text, markets=None):
+    """Return a transparent 0-100 headline urgency score and tier."""
+    t = re.sub(r"\s+", " ", (text or "").lower())
+    score = 15
+    reasons = []
+    groups = [
+        (30, ["fomc", "fed rate decision", "interest rate decision", "rate decision", "cpi", "pce", "nonfarm payroll", "nfp", "opec", "oil embargo"] , "Major scheduled macro or policy catalyst"),
+        (28, ["war", "invasion", "attack", "missile", "ceasefire", "sanction", "emergency", "default", "bank failure", "market halt", "shutdown"], "Geopolitical or systemic risk event"),
+        (22, ["supply disruption", "pipeline", "strait of hormuz", "production cut", "production halt", "oil output", "central bank intervention"], "Potential supply or policy shock"),
+        (16, ["surge", "plunge", "crash", "record high", "record low", "soars", "tumbles", "selloff", "sell-off"], "Large market move or extreme-price language"),
+        (12, ["inflation", "treasury yield", "bond yield", "interest rates", "unemployment", "payrolls", "recession", "liquidation"], "Macro, rates or financial-stability relevance"),
+    ]
+    for points, words, reason in groups:
+        hits = [word for word in words if word in t]
+        if hits:
+            score += points
+            reasons.append(reason)
+    # A headline explicitly tied to one of the tracked markets is more relevant.
+    market_words = {"gold": ["gold", "bullion", "xau"], "oil": ["oil", "crude", "wti", "brent", "opec"], "crypto": ["bitcoin", "ethereum", "crypto", "btc", "eth"], "stocks": ["stocks", "shares", "nasdaq", "s&p 500", "dow jones", "equities"]}
+    tracked = set(markets or [])
+    if any(any(w in t for w in market_words.get(m, [])) for m in tracked):
+        score += 8
+        reasons.append("Directly mentions a tracked market")
+    score = min(100, score)
+    tier = "critical" if score >= 95 else "high" if score >= 65 else "medium" if score >= 40 else "low"
+    return {"score": score, "impact": tier, "reasons": reasons or ["No strong urgency keywords detected"]}
+
+
 def classify_impact(text):
-    t = text.lower()
-    score = sum(1 for k in KEYWORDS["high"] if k in t)
-    return "high" if score >= 2 or any(k in t for k in ["fomc", "cpi", "nfp", "opec", "war", "sanction"]) else ("medium" if score else "low")
+    return impact_assessment(text)["impact"]
+
 
 def sentiment(text):
-    t = text.lower()
+    t = (text or "").lower()
     b = sum(1 for k in KEYWORDS["bull"] if k in t)
     s = sum(1 for k in KEYWORDS["bear"] if k in t)
-    if b > s: return "bullish"
-    if s > b: return "bearish"
+    if b > s:
+        return "bullish"
+    if s > b:
+        return "bearish"
     return "mixed / unclear"
+
 
 def rule_analysis(title, summary, markets):
     text = f"{title} {summary}"
-    impact = classify_impact(text)
+    assessment = impact_assessment(text, markets)
+    impact = assessment["impact"]
     sent = sentiment(text)
     names = ", ".join(markets)
     if sent == "bullish":
@@ -34,12 +69,13 @@ def rule_analysis(title, summary, markets):
         bull = "A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions."
         bear = "A negative interpretation could dominate if yields, USD, liquidity or supply-demand data move against the affected market."
     return {
-        "impact": impact, "sentiment": sent,
+        "impact": impact, "impact_score": assessment["score"], "impact_reasons": assessment["reasons"], "sentiment": sent,
         "catalyst": f"Potential catalyst for: {names}. Verify the underlying facts and compare with market expectations.",
         "why": "Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.",
         "bull": bull, "bear": bear,
         "confidence": "low — headline-based screening, not a verified causal forecast"
     }
+
 
 def ollama_analysis(title, summary, markets):
     if os.getenv("USE_OLLAMA", "false").lower() != "true":
