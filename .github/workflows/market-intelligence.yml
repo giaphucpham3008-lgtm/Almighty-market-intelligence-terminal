@@ -19,9 +19,6 @@ jobs:
   collect-and-publish:
     runs-on: ubuntu-latest
     timeout-minutes: 8
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Check out dashboard and history
         uses: actions/checkout@v4
@@ -56,10 +53,21 @@ jobs:
           fi
 
       - name: Upload static dashboard
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: docs
 
+  deploy-pages:
+    # A separate job gives GitHub time to register the artifact before deploy-pages looks it up.
+    needs: collect-and-publish
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
       - name: Publish dashboard to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
