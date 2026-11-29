@@ -1,1 +1,65 @@
-{"last_checked":null,"feeds":[]}
+{
+  "last_checked": "2026-11-29T06:18:36.438822+00:00",
+  "feeds": [
+    {
+      "name": "CNBC World",
+      "checked_at": "2026-11-29T06:18:36.438822+00:00",
+      "status": "ok",
+      "new_articles": 30
+    },
+    {
+      "name": "MarketWatch Top Stories",
+      "checked_at": "2026-11-29T06:18:36.438822+00:00",
+      "status": "ok",
+      "new_articles": 10
+    },
+    {
+      "name": "Investing.com News",
+      "checked_at": "2026-11-29T06:18:36.438822+00:00",
+      "status": "ok",
+      "new_articles": 10
+    },
+    {
+      "name": "OilPrice.com",
+      "checked_at": "2026-11-29T06:18:36.438822+00:00",
+      "status": "parsed with warning",
+      "new_articles": 15
+    },
+    {
+      "name": "EIA Today in Energy",
+      "checked_at": "2026-11-29T06:18:36.438822+00:00",
+      "status": "parsed with warning",
+      "new_articles": 32
+    },
+    {
+      "name": "CoinDesk",
+      "checked_at": "2026-11-29T06:18:36.438822+00:00",
+      "status": "ok",
+      "new_articles": 25
+    },
+    {
+      "name": "Cointelegraph",
+      "checked_at": "2026-11-29T06:18:36.438822+00:00",
+      "status": "ok",
+      "new_articles": 30
+    },
+    {
+      "name": "Federal Reserve Press Releases",
+      "checked_at": "2026-11-29T06:18:36.438822+00:00",
+      "status": "parsed with warning",
+      "new_articles": 20
+    },
+    {
+      "name": "US Treasury Press Releases",
+      "checked_at": "2026-11-29T06:18:36.438822+00:00",
+      "status": "error: <unknown>:7:45: not well-formed (invalid token)",
+      "new_articles": 0
+    },
+    {
+      "name": "SEC Press Releases",
+      "checked_at": "2026-11-29T06:18:36.438822+00:00",
+      "status": "ok",
+      "new_articles": 25
+    }
+  ]
+}
