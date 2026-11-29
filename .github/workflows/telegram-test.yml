@@ -1,0 +1,53 @@
+name: Telegram delivery test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  telegram-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Telegram test message
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+          import urllib.error
+
+          token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+          chat_id = os.environ.get("TELEGRAM_CHAT_ID", "")
+
+          if not token or not chat_id:
+              raise SystemExit("ERROR: Telegram secrets are missing.")
+
+          url = f"https://api.telegram.org/bot{token}/sendMessage"
+          payload = {
+              "chat_id": chat_id,
+              "text": "✅ Market Intelligence: Telegram connection test successful!"
+          }
+
+          request = urllib.request.Request(
+              url,
+              data=json.dumps(payload).encode(),
+              headers={"Content-Type": "application/json"}
+          )
+
+          try:
+              with urllib.request.urlopen(request, timeout=20) as response:
+                  result = json.loads(response.read().decode())
+                  print("Telegram API response:", result)
+                  if not result.get("ok"):
+                      raise SystemExit("ERROR: Telegram rejected the message.")
+                  print("SUCCESS: Test message sent.")
+          except urllib.error.HTTPError as error:
+              print("Telegram HTTP error:", error.code)
+              print(error.read().decode())
+              raise SystemExit(1)
+          PY
