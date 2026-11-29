@@ -1,0 +1,66 @@
+[
+  {
+    "name": "US CPI inflation",
+    "market": "Gold / Oil / Crypto / US Stocks",
+    "importance": "high",
+    "schedule": "Monthly; check official BLS release calendar for the confirmed date and time.",
+    "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+    "notes": "Compare actual with consensus; assess USD, Treasury yields and rate expectations."
+  },
+  {
+    "name": "US Employment Situation (NFP)",
+    "market": "Gold / Oil / Crypto / US Stocks",
+    "importance": "high",
+    "schedule": "Monthly; check official BLS release calendar for the confirmed date and time.",
+    "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+    "notes": "Watch payrolls, unemployment and average hourly earnings."
+  },
+  {
+    "name": "FOMC meeting and statement",
+    "market": "Gold / Oil / Crypto / US Stocks",
+    "importance": "high",
+    "schedule": "Eight scheduled meetings per year; confirm dates with the Federal Reserve.",
+    "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "notes": "Watch statement, projections, press conference and rate-path repricing."
+  },
+  {
+    "name": "US PCE price index",
+    "market": "Gold / Oil / Crypto / US Stocks",
+    "importance": "high",
+    "schedule": "Monthly; confirm date with BEA release schedule.",
+    "source": "https://www.bea.gov/news/schedule",
+    "notes": "Core PCE is a key inflation measure followed by the Fed."
+  },
+  {
+    "name": "EIA Weekly Petroleum Status Report",
+    "market": "WTI / Brent",
+    "importance": "high",
+    "schedule": "Usually Wednesday; holiday weeks can shift. Confirm the EIA calendar.",
+    "source": "https://www.eia.gov/petroleum/supply/weekly/",
+    "notes": "Crude, gasoline and distillate inventories; refinery utilisation and production."
+  },
+  {
+    "name": "OPEC+ announcements",
+    "market": "WTI / Brent",
+    "importance": "high",
+    "schedule": "Meeting dates and voluntary production policy vary; monitor official announcements.",
+    "source": "https://www.opec.org/",
+    "notes": "Production targets, compliance, spare capacity and forward guidance."
+  },
+  {
+    "name": "US earnings season",
+    "market": "US Stocks",
+    "importance": "medium",
+    "schedule": "Quarterly; dates vary by company.",
+    "source": "https://www.nasdaq.com/market-activity/earnings",
+    "notes": "Monitor mega-cap guidance, revenue, margins and AI/cloud capex."
+  },
+  {
+    "name": "Bitcoin / crypto regulatory decisions",
+    "market": "Crypto",
+    "importance": "medium",
+    "schedule": "Event-driven; no fixed recurring date.",
+    "source": "https://www.sec.gov/news",
+    "notes": "ETF decisions, enforcement, legislation and exchange-related developments."
+  }
+]
