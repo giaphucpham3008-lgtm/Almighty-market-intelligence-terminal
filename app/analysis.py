@@ -4,7 +4,7 @@ import re
 import requests
 
 KEYWORDS = {
-    "high": ["war", "attack", "invasion", "sanction", "emergency", "default", "crash", "halt", "surge", "record", "rate decision", "fomc", "cpi", "nfp", "opec", "ceasefire", "explosion", "shutdown", "interest rate decision", "central bank decision", "oil embargo", "supply disruption"],
+    "high": ["war", "attack", "invasion", "sanction", "emergency", "default", "crash", "halt", "surge", "record", "rate decision", "fomc", "cpi", "nfp", "opec", "ceasefire", "explosion", "shutdown", "interest rate decision", "central bank decision", "oil embargo", "supply disruption", "hack", "exploit", "stablecoin depeg", "exchange insolvency", "exchange outage", "bridge exploit"],
     "bull": ["surge", "rally", "record high", "strong demand", "stimulus", "rate cut", "dovish", "inflow", "approval", "production cut", "supply disruption", "shortage", "beat expectations", "ceasefire", "de-escalation"],
     "bear": ["plunge", "selloff", "sell-off", "weak demand", "rate hike", "hawkish", "outflow", "rejection", "production increase", "oversupply", "recession", "miss expectations", "liquidation", "default", "escalation", "attack", "invasion"],
 }
@@ -20,7 +20,9 @@ def impact_assessment(text, markets=None):
         (28, ["war", "invasion", "attack", "missile", "ceasefire", "sanction", "emergency", "default", "bank failure", "market halt", "shutdown"], "Geopolitical or systemic risk event"),
         (22, ["supply disruption", "pipeline", "strait of hormuz", "production cut", "production halt", "oil output", "central bank intervention"], "Potential supply or policy shock"),
         (16, ["surge", "plunge", "crash", "record high", "record low", "soars", "tumbles", "selloff", "sell-off"], "Large market move or extreme-price language"),
-        (12, ["inflation", "treasury yield", "bond yield", "interest rates", "unemployment", "payrolls", "recession", "liquidation"], "Macro, rates or financial-stability relevance"),
+        (22, ["stablecoin depeg", "exchange insolvency", "exchange hack", "exchange outage", "protocol exploit", "bridge exploit", "smart contract exploit"], "Crypto or financial-system security event"),
+        (18, ["spot etf approval", "etf approval", "etf rejection", "crypto legislation", "crypto regulation", "stablecoin legislation"], "Major digital-asset regulatory or ETF catalyst"),
+        (12, ["inflation", "treasury yield", "bond yield", "interest rates", "unemployment", "payrolls", "recession", "liquidation", "etf inflow", "etf outflow", "fund flows"], "Macro, rates or financial-stability relevance"),
     ]
     for points, words, reason in groups:
         hits = [word for word in words if word in t]
@@ -28,7 +30,7 @@ def impact_assessment(text, markets=None):
             score += points
             reasons.append(reason)
     # A headline explicitly tied to one of the tracked markets is more relevant.
-    market_words = {"gold": ["gold", "bullion", "xau"], "oil": ["oil", "crude", "wti", "brent", "opec"], "crypto": ["bitcoin", "ethereum", "crypto", "btc", "eth"], "stocks": ["stocks", "shares", "nasdaq", "s&p 500", "dow jones", "equities"]}
+    market_words = {"gold": ["gold", "bullion", "xau"], "oil": ["oil", "crude", "wti", "brent", "opec"], "crypto": ["bitcoin", "ethereum", "crypto", "btc", "eth", "solana", "sol", "xrp", "altcoin", "defi", "stablecoin", "coinbase", "binance", "token"], "stocks": ["stocks", "shares", "nasdaq", "s&p 500", "dow jones", "equities"]}
     tracked = set(markets or [])
     if any(any(w in t for w in market_words.get(m, [])) for m in tracked):
         score += 8
