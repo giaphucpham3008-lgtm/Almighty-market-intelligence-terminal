@@ -11,7 +11,7 @@
  <article class="tile stocks"><label>US EQUITIES</label><strong>S&P · NASDAQ · DOW</strong><span>Macro · Earnings · Fed</span></article>
 </section>
 <section class="panel" id="feed"><div class="section-head"><div><div class="eyebrow">AUTOMATED MONITOR</div><h2>News intelligence</h2></div><button onclick="refresh(true)">Reload dashboard</button></div>
-<p class="muted" id="updated">Loading latest published collection…</p>
+<p class="muted" id="updated">Loading latest published collection…</p><p class="muted">Telegram sends a compact high-impact brief only. The full market news stream remains available below.</p>
 <div class="filters"><select id="market" onchange="render()"><option value="">All markets</option><option value="gold">Gold</option><option value="oil">WTI / Brent Oil</option><option value="crypto">Crypto</option><option value="stocks">US Stocks</option></select>
 <select id="impact" onchange="render()"><option value="">All impact levels</option><option value="high">High impact</option><option value="medium">Medium impact</option><option value="low">Low impact</option></select><input id="search" placeholder="Search headlines…" oninput="render()"></div>
 <div id="news" class="news"><p class="muted">Loading headlines…</p></div></section>
