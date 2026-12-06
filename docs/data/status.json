@@ -1,333 +1,333 @@
 {
-  "last_checked": "2026-12-06T00:30:58.583670+00:00",
+  "last_checked": "2026-12-06T01:51:38.072433+00:00",
   "feeds": [
     {
       "name": "Bloomberg Markets",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
+      "status": "ok",
+      "new_articles": 8
+    },
+    {
+      "name": "Bloomberg Economics",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 5
     },
     {
-      "name": "Bloomberg Economics",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
-      "status": "ok",
-      "new_articles": 2
-    },
-    {
       "name": "Bloomberg Crypto",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 0
     },
     {
       "name": "Reuters Markets",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 40
     },
     {
       "name": "Reuters Business",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 13
+      "new_articles": 14
     },
     {
       "name": "Reuters Energy",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 0
     },
     {
       "name": "Reuters Finance",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 37
     },
     {
       "name": "Financial Times Markets",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 23
     },
     {
       "name": "Financial Times Global Economy",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 25
     },
     {
       "name": "Financial Times Commodities",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 20
     },
     {
       "name": "FT Alphaville",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 24
     },
     {
       "name": "WSJ Markets (Dow Jones)",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 39
     },
     {
       "name": "WSJ Business (Dow Jones)",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 38
     },
     {
       "name": "MarketWatch Top Stories (Dow Jones)",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 0
+      "new_articles": 1
     },
     {
       "name": "Barron's (Google News)",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 27
+      "new_articles": 30
     },
     {
       "name": "CNBC World",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 26
     },
     {
       "name": "CNBC Top News",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 9
+      "new_articles": 11
     },
     {
       "name": "Associated Press Business",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 17
+      "new_articles": 20
     },
     {
       "name": "The Economist Finance",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 37
+      "new_articles": 38
     },
     {
       "name": "Nikkei Asia Markets",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 40
     },
     {
       "name": "Yahoo Finance US Indices",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
-      "status": "ok",
-      "new_articles": 2
-    },
-    {
-      "name": "Yahoo Finance Gold and Oil",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
-      "status": "ok",
-      "new_articles": 11
-    },
-    {
-      "name": "Yahoo Finance Crypto",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 5
     },
     {
-      "name": "Yahoo Finance US Mega-cap Stocks",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "name": "Yahoo Finance Gold and Oil",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 7
+      "new_articles": 10
+    },
+    {
+      "name": "Yahoo Finance Crypto",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
+      "status": "ok",
+      "new_articles": 3
+    },
+    {
+      "name": "Yahoo Finance US Mega-cap Stocks",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
+      "status": "ok",
+      "new_articles": 12
     },
     {
       "name": "Gold XAUUSD and Bullion News",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 35
+      "new_articles": 33
     },
     {
       "name": "Central Banks and Gold Reserves",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 40
+      "new_articles": 38
     },
     {
       "name": "US Dollar and Treasury Yields",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 26
+      "new_articles": 24
     },
     {
       "name": "US Inflation and Jobs",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 31
+      "new_articles": 30
     },
     {
       "name": "WTI Crude Oil News",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 32
     },
     {
       "name": "Brent Crude Oil News",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
-      "status": "ok",
-      "new_articles": 19
-    },
-    {
-      "name": "OPEC+ Production and Policy",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
-      "status": "ok",
-      "new_articles": 3
-    },
-    {
-      "name": "Oil Inventories and EIA",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
-      "status": "error: <unknown>:2:252: not well-formed (invalid token)",
-      "new_articles": 0
-    },
-    {
-      "name": "Oil Supply, Geopolitics and Shipping",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 20
     },
     {
+      "name": "OPEC+ Production and Policy",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
+      "status": "ok",
+      "new_articles": 4
+    },
+    {
+      "name": "Oil Inventories and EIA",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
+      "status": "ok",
+      "new_articles": 3
+    },
+    {
+      "name": "Oil Supply, Geopolitics and Shipping",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
+      "status": "ok",
+      "new_articles": 19
+    },
+    {
       "name": "Oil Demand and Refining",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 21
     },
     {
       "name": "Crypto Whole Market",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 27
+      "new_articles": 28
     },
     {
       "name": "Altcoins and Token Markets",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 17
+      "new_articles": 16
     },
     {
       "name": "DeFi and Stablecoins",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 22
+      "new_articles": 24
     },
     {
       "name": "Crypto ETFs and Institutional Flows",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 21
+      "new_articles": 20
     },
     {
       "name": "Crypto Exchanges and Regulation",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 18
     },
     {
       "name": "Crypto Hacks, Liquidations and Systemic Risk",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 12
     },
     {
       "name": "US Stock Market and Indices",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 31
+      "new_articles": 29
     },
     {
       "name": "US Mega-cap Company News",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
-      "status": "ok",
-      "new_articles": 21
-    },
-    {
-      "name": "US Earnings and Guidance",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
-      "status": "ok",
-      "new_articles": 25
-    },
-    {
-      "name": "AI and Semiconductor Stocks",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 23
     },
     {
+      "name": "US Earnings and Guidance",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
+      "status": "ok",
+      "new_articles": 23
+    },
+    {
+      "name": "AI and Semiconductor Stocks",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
+      "status": "ok",
+      "new_articles": 26
+    },
+    {
       "name": "US IPOs, M&A and Corporate Events",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 0
     },
     {
       "name": "OilPrice.com",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "parsed with warning",
-      "new_articles": 11
+      "new_articles": 10
     },
     {
       "name": "EIA Today in Energy",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 14
     },
     {
       "name": "CoinDesk",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
-      "new_articles": 24
+      "new_articles": 23
     },
     {
       "name": "Cointelegraph",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 28
     },
     {
       "name": "Investing.com Economy",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 6
     },
     {
       "name": "Investing.com Commodities",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 10
     },
     {
       "name": "Investing.com Cryptocurrency",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 9
     },
     {
       "name": "Federal Reserve Press Releases",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "parsed with warning",
       "new_articles": 20
     },
     {
       "name": "US Treasury Press Releases",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "error: <unknown>:2:0: syntax error",
       "new_articles": 0
     },
     {
       "name": "SEC Press Releases",
-      "checked_at": "2026-12-06T00:30:58.583670+00:00",
+      "checked_at": "2026-12-06T01:51:38.072433+00:00",
       "status": "ok",
       "new_articles": 25
     }
