@@ -22,10 +22,11 @@ def send_digest(articles, max_items=5):
     for i, article in enumerate(selected, 1):
         markets = " / ".join(article.get("markets", [])).upper() or "MARKET"
         score = int(article.get("impact_score", 0))
+        bias = escape(article.get("sentiment", "Neutral").upper())
         title = escape((article.get("title", "Market headline"))[:180])
         summary = escape((article.get("summary") or "Open the source for details.")[:180])
         url = escape(article.get("url", ""), quote=True)
-        lines.append(f"<b>{i}. [{markets}] {score}/100</b>\n{title}\n{summary}\n<a href=\"{url}\">Open source</a>")
+        lines.append(f"<b>{i}. [{markets}] {score}/100 · {bias}</b>\n{title}\n{summary}\n<a href=\"{url}\">Open source</a>")
         lines.append("")
     body = "\n".join(lines)
     try:
