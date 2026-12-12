@@ -12,7 +12,7 @@ from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 import feedparser
 
 from app.feeds import FEEDS
-from app.analysis import rule_analysis
+from app.analysis import rule_analysis, sentiment_assessment
 from app.telegram import send_digest
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -190,6 +190,8 @@ def main():
                     "published": published_at(entry), "fetched": now, "markets": markets,
                     "impact": analysis["impact"], "impact_score": analysis["impact_score"],
                     "impact_reasons": analysis["impact_reasons"], "sentiment": analysis["sentiment"],
+                    "sentiment_score": analysis["sentiment_score"], "sentiment_reason": analysis["sentiment_reason"],
+                    "sentiment_confidence": analysis["sentiment_confidence"],
                     "analysis": (
                         f"Why it matters: {analysis['why']}\n"
                         f"Impact score: {analysis['impact_score']}/100 ({analysis['impact']})\n"
@@ -220,6 +222,18 @@ def main():
         old_history.append(old_copy)
     clusters = cluster_articles(fresh + old_history)
     new_clusters = [x for x in clusters if x.get("_new_this_run")]
+
+    # Refresh sentiment for old as well as new stories so saved history receives
+    # the new Bullish / Bearish / Neutral labels on this collection cycle.
+    for article in clusters:
+        direction = sentiment_assessment(
+            f"{article.get('title', '')} {article.get('summary', '')}",
+            article.get("markets", []),
+        )
+        article["sentiment"] = direction["label"]
+        article["sentiment_score"] = direction["score"]
+        article["sentiment_reason"] = direction["reason"]
+        article["sentiment_confidence"] = direction["confidence"]
 
     if not baseline_run:
         threshold = {"low": 0, "medium": 40, "high": 65, "critical": 85}.get(os.getenv("ALERT_MIN_IMPACT", "high").lower(), 65)
