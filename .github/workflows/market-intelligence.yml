@@ -38,13 +38,17 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ALERT_MIN_IMPACT: high
           ALERT_MAX_PER_RUN: '5'
+          ALERT_MAX_AGE_HOURS: '48'
         run: python -m app.github_runner
+
+      - name: Refresh weekly market calendar
+        run: python -m app.calendar
 
       - name: Save headline history to repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/news.json docs/data/status.json
+          git add docs/data/news.json docs/data/status.json docs/data/alert_history.json docs/data/calendar.json
           if ! git diff --cached --quiet; then
             git commit -m "Update market news data"
             git push
