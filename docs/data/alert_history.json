@@ -1,5 +1,107 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-19T08:39:07.161651+00:00",
   "retention_days": 45,
-  "articles": []
+  "articles": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
+      "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-19T05:01:21+00:00",
+      "fetched": "2026-12-19T07:12:59.358558+00:00",
+      "alerted_at": "2026-12-19T08:39:33.725383+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MeFNSN1E2U0pOTXppMTEwdGF2RWhVdHhjRFVIM0tDcm5LY3k4cUE1YWgzQnRYVmlmbGp3SFQxdWRPMGNualJ5enB2MUlva1A3X3o5TzBqT09DdHlRNWpVQVM5T3R3LWh5OXpiR0pXQ3FzUkRQalE?oc=5",
+      "title": "Arbitrum Gets Bullish Call Even Amid Crypto Selloff as UK Bank Forecasts Shift Toward Revenue-Focused Valuations - BigGo Finance",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2026-12-19T03:35:00+00:00",
+      "fetched": "2026-12-19T05:36:46.687904+00:00",
+      "alerted_at": "2026-12-19T08:39:33.725383+00:00"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026/12/18/bitcoin-crashes-because-ai-exposed-this-major-flaw-assessing-portfolio-dogs-and-lasting-lessons-from-warren-buffett/?.tsrc=rss",
+      "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2026-12-18T23:05:01+00:00",
+      "fetched": "2026-12-18T23:31:57.275536+00:00",
+      "alerted_at": "2026-12-19T08:39:33.725383+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3ZVWk5yazBTSDhiMUxINU5aLU9oazI5NmVCYW8xc29xNUEtVVFKV2hoaHlDYmFpWXhVZV8wbVpqR3MwZEl2ZUhvSERZb0J6c3ZhZWpscXZwSnZYN0V1R0RrMTY2TEVuVHZBeW5rV21PSUtRdTU0SVpWUWNRTnl2X3IwZjQ4U3NMLWJ2NUZ3UzZsX1oxNk5uaFYyWDM?oc=5",
+      "title": "PIPELINES AND PORTS: Iran War Spurs Gulf Infrastructure Investment - EnergyNow.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-18T22:50:59+00:00",
+      "fetched": "2026-12-19T07:58:31.750702+00:00",
+      "alerted_at": "2026-12-19T08:39:33.725383+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRUoyWnROemxWVUpiYzVCeEZDYlhIUFY2VUFhUmN1Z1FpcXlHcmh4UmNIOTlaZkdrUzlRMEkyUEtUYXVGb1lLTEFBQXQ5MUs3M1R0cjEtQkZkR1RSUW5rZF93LUZzTnl0MHZTdURvY1dDRkJ3NEFoVmE2dDRwXy1yME9NaHNkcUpCRXBiWVVqamVoOEtu?oc=5",
+      "title": "Iran War: The Strait of Hormuz Oil Shock Is Now Heading West - EnergyNow.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-18T22:23:15+00:00",
+      "fetched": "2026-12-19T05:36:46.687904+00:00",
+      "alerted_at": "2026-12-19T08:39:33.725383+00:00"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-18T20:06:55+00:00",
+      "fetched": "2026-12-19T08:39:07.161651+00:00",
+      "alerted_at": "2026-12-19T08:39:34.471193+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmZvNzF0RVhTS0gyWWloZUF3bkt6YkdJVExNQ3V5QkQwWWMzalM5OWx1bVNBMzNDYm9abXk5andoaEsyck1jNkxQOTcwZW9uNVJybmdVcEpwS0x5bG1vb1RLUm13cUVOVG5mWFhDSy1KZ2tkekVkemNvSk9KMExjaFJMSGVtNWdKSGdNX2NCMnhTVk00Z2c?oc=5",
+      "title": "Oil Rises Over 5% Amid Strait of Hormuz Tanker Attacks - grafa.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-18T12:54:00+00:00",
+      "fetched": "2026-12-19T08:39:07.161651+00:00",
+      "alerted_at": "2026-12-19T08:39:34.471193+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdDhCaC1fR202Q2h5Y2lwZFhkOUw1MDRjSmU0ZkhNV0Q4VHZQdlpqVmZ5VS1LS2hZOUJpRVI3YlBFN2xvcmtETUdsMUZkdzg4NmFsU0hGYVdLSnBNYTBLcEdtUTIwVXhCdlV1R0VUY2hGalJLbjF4TXJaVWVLQ2dCWkV6czh5RUhnZDVDRFpTRktGdk5nR0xjSmlZeXh4cG5GYXBoT2NDZVRlOUM0T3dwVTZuNXV6OWVqdzNFb0FaWUNyUHY5ZFdBVQ?oc=5",
+      "title": "Oil Prices Jump as WTI Crude Settles at 81.51 a Barrel on Tanker Attacks Near the Strait of Hormuz - kalkine.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-18T11:16:00+00:00",
+      "fetched": "2026-12-19T08:39:07.161651+00:00",
+      "alerted_at": "2026-12-19T08:39:34.471193+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOWtjSVEwbUNJREVxanlFRzZYV0NFbmFEdUtpelF1MTgxOVluNTQ5dmJFZnVJQWRwaUhpLWVOektSUzZfREVxSmtCRXNjaXl0cE5SOW5NWkdBOXpGdE9sbmFYR25zZHZubG1KbTBJWHo2T2pmNE9wMDZPME9xTWwwVThnRXlRb2ZkTXFzN2xCbjdlX0Q3dWJ2dDdQblVFT0NNUVdsVm56Vno?oc=5",
+      "title": "World Faces Largest-Ever Oil Supply Disruption on Middle East War, IEA Says - EnergyNow.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-18T22:00:27+00:00",
+      "fetched": "2026-12-19T08:39:07.161651+00:00",
+      "alerted_at": "2026-12-19T08:39:34.471193+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbVNtMzJROEhpeDNBYVlvd2o2eVRqdVJLdXoxTUtJU0tNZjlNV2ZqNzVRN1RrOXJzbEpqUEJGSkRrYV93WDBIaFhQcHhDSWRVUmtoNE1zZlE2OE9neEliTEFkUjZsOHBfaVQ5Y3MwN1N5eXQwZHdRS283bHBHU1NMVldMcjdJdE0wT3BEYXRyemxuakUyaElNdTN2R3hYb2lIRFdtbFR2ZmMxYlZtRGVsYV9wR3ZqY1E4UEtrV19tc1YwcHZUX3VyNjZjaVFHYVg2X0drSU9KT2hGT3B0TEg1WTM3dkprT19ock95ZlNKakRuNTAxVVpZQzBsOEw?oc=5",
+      "title": "Crude oil tumbles 6% over the week amid tanker attacks in Middle East; gold, silver prices fall; key factors - Upstox",
+      "markets": [
+        "gold",
+        "oil"
+      ],
+      "published": "2026-12-19T07:42:48+00:00",
+      "fetched": "2026-12-19T08:39:07.161651+00:00",
+      "alerted_at": "2026-12-19T08:39:34.471193+00:00"
+    }
+  ]
 }
