@@ -4,7 +4,7 @@ import html
 import json
 import os
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 NEWS_FILE = DATA / "news.json"
 STATUS_FILE = DATA / "status.json"
+ALERT_HISTORY_FILE = DATA / "alert_history.json"
 TRACKING_PARAMS = {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid", "gclid", "ocid", "cmpid"}
 
 
@@ -113,6 +114,103 @@ def load_previous():
         return payload.get("articles", []) if isinstance(payload, dict) else []
     except Exception:
         return []
+
+
+def parse_item_datetime(item):
+    """Return a UTC timestamp from an article's publisher or fetch time."""
+    raw = item.get("published") or item.get("fetched") or ""
+    try:
+        dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except Exception:
+        return None
+
+
+def load_alert_history(previous):
+    """Load long-lived Telegram de-duplication history, bootstrapping recent items once."""
+    try:
+        payload = json.loads(ALERT_HISTORY_FILE.read_text(encoding="utf-8"))
+        entries = payload.get("articles", []) if isinstance(payload, dict) else []
+    except Exception:
+        entries = []
+
+    # One-time conservative bootstrap: assume recent high-impact stories already in
+    # the working dashboard history may have been alerted by the old system.
+    if not entries:
+        now = datetime.now(timezone.utc)
+        for article in previous:
+            if int(article.get("impact_score", 0)) < 65 or article.get("alert_pending"):
+                continue
+            stamp = parse_item_datetime(article)
+            if stamp and now - stamp <= timedelta(days=7):
+                entries.append({
+                    "url": article.get("url", ""),
+                    "title": article.get("title", ""),
+                    "markets": article.get("markets", []),
+                    "published": article.get("published", ""),
+                    "fetched": article.get("fetched", ""),
+                    "alerted_at": now.isoformat(),
+                })
+    return entries
+
+
+def same_alert_story(article, prior):
+    """Match an already-alerted story by canonical URL or strongly similar headline."""
+    url = canonical_url(article.get("url", ""))
+    prior_url = canonical_url(prior.get("url", ""))
+    if url and prior_url and url == prior_url:
+        return True
+
+    current_title = title_key(article.get("title", ""))
+    prior_title = title_key(prior.get("title", ""))
+    if not current_title or not prior_title:
+        return False
+    if current_title == prior_title:
+        return True
+
+    current_markets = set(article.get("markets", []))
+    prior_markets = set(prior.get("markets", []))
+    if current_markets and prior_markets and not current_markets.intersection(prior_markets):
+        return False
+    return similar_story(article, prior)
+
+
+def already_alerted(article, alert_history):
+    return any(same_alert_story(article, old) for old in alert_history)
+
+
+def remember_alert(article, alert_history, now):
+    alert_history.append({
+        "url": article.get("url", ""),
+        "title": article.get("title", ""),
+        "markets": article.get("markets", []),
+        "published": article.get("published", ""),
+        "fetched": article.get("fetched", ""),
+        "alerted_at": now,
+    })
+
+
+def save_alert_history(alert_history, now):
+    """Retain 45 days of sent-story fingerprints across dashboard history rollovers."""
+    cutoff = datetime.now(timezone.utc) - timedelta(days=45)
+    kept = []
+    for item in alert_history:
+        raw = item.get("alerted_at") or item.get("fetched") or item.get("published") or ""
+        try:
+            stamp = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+            if stamp.tzinfo is None:
+                stamp = stamp.replace(tzinfo=timezone.utc)
+            if stamp.astimezone(timezone.utc) >= cutoff:
+                kept.append(item)
+        except Exception:
+            continue
+    kept = kept[-5000:]
+    ALERT_HISTORY_FILE.write_text(
+        json.dumps({"updated_at": now, "retention_days": 45, "articles": kept}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
 
 
 def cluster_articles(articles):
@@ -235,24 +333,46 @@ def main():
         article["sentiment_reason"] = direction["reason"]
         article["sentiment_confidence"] = direction["confidence"]
 
+    threshold = {"low": 0, "medium": 40, "high": 65, "critical": 85}.get(os.getenv("ALERT_MIN_IMPACT", "high").lower(), 65)
+    max_alerts = max(1, min(10, int(os.getenv("ALERT_MAX_PER_RUN", "5"))))
+    max_age_hours = max(1, min(168, int(os.getenv("ALERT_MAX_AGE_HOURS", "48"))))
+    alert_history = load_alert_history(previous)
+    eligible, seen_in_batch, stale_count, duplicate_count = [], [], 0, 0
+    now_dt = datetime.now(timezone.utc)
+
     if not baseline_run:
-        threshold = {"low": 0, "medium": 40, "high": 65, "critical": 85}.get(os.getenv("ALERT_MIN_IMPACT", "high").lower(), 65)
-        max_alerts = max(1, min(10, int(os.getenv("ALERT_MAX_PER_RUN", "5"))))
-        eligible = [
-            article for article in new_clusters
-            if not article.get("_seen_before")
-            and int(article.get("impact_score", 0)) >= threshold
-        ]
-        eligible.sort(key=lambda item: int(item.get("impact_score", 0)), reverse=True)
-        selected = eligible[:max_alerts]
-        # A single compact digest avoids sending dozens of separate Telegram messages.
-        if selected:
-            delivered = send_digest(selected, max_items=max_alerts)
+        for article in new_clusters:
+            if article.get("_seen_before") or int(article.get("impact_score", 0)) < threshold:
+                continue
+            stamp = parse_item_datetime(article)
+            if stamp and now_dt - stamp > timedelta(hours=max_age_hours):
+                stale_count += 1
+                continue
+            if already_alerted(article, alert_history):
+                duplicate_count += 1
+                continue
+            if any(same_alert_story(article, item) for item in seen_in_batch):
+                duplicate_count += 1
+                continue
+            eligible.append(article)
+            seen_in_batch.append(article)
+
+    eligible.sort(key=lambda item: int(item.get("impact_score", 0)), reverse=True)
+    selected = eligible[:max_alerts]
+    if selected:
+        delivered = send_digest(selected, max_items=max_alerts)
+        if delivered:
+            sent_at = datetime.now(timezone.utc).isoformat()
             for article in selected:
-                article["alert_pending"] = not delivered
-        print(f"Telegram priority stories: {len(selected)} of {len(eligible)} eligible (threshold {threshold}/100).")
-        # Failed digests are not retried automatically: this prevents repeated bursts.
-        # The stories remain in dashboard history, ready for manual review.
+                remember_alert(article, alert_history, sent_at)
+        for article in selected:
+            article["alert_pending"] = not delivered
+    save_alert_history(alert_history, now)
+    print(
+        f"Telegram priority stories: {len(selected)} of {len(eligible)} eligible "
+        f"(threshold {threshold}/100); suppressed duplicates: {duplicate_count}; "
+        f"stale stories skipped: {stale_count}."
+    )
 
     # Remove internal fields and retain a bounded rolling history.
     for article in clusters:
