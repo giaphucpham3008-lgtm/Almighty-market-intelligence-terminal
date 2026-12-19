@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:54:48.272037+00:00",
+  "updated_at": "2026-12-19T10:32:51.454527+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -123,6 +123,18 @@
       "published": "2026-12-18T16:30:00+00:00",
       "fetched": "2026-12-19T09:19:21.387191+00:00",
       "alerted_at": "2026-12-19T09:19:49.352533+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaU5kZ1JwUVprenZfUUdIeHRMMlVXM3I3LUFFWl93cEZTVGI4OVg4MUVqVTRBSmpaT1U3SGdsMFA2RGdmclZNTDJMSVhyenJYX1J6VTFzMEhMbkFFMGhENFlEQ1NqWUZlVDdjbEt3Mmd2MThHTUdMRHhKWWU0RU9sR1N5U1k2Q3J3SklVNU1SM3RtekpPa19kMFRWbEZVU0p3STFQbklDeGJscTh2TnotazdJY0NEbjlhNURLZU5OZ2syZy1fS1dNd3BXYzg?oc=5",
+      "title": "Oil Prices Settle Slightly Higher as Optimism Around US Inflation Data Outweighs OPEC Supply Concerns - EnergyNow.com",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-18T21:08:58+00:00",
+      "fetched": "2026-12-19T10:32:51.454527+00:00",
+      "alerted_at": "2026-12-19T10:33:27.555790+00:00"
     }
   ]
 }
