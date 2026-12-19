@@ -7,10 +7,12 @@ function time(s) {
   return isNaN(d) ? "Time not provided" : d.toLocaleString("en-AU", {timeZone:MARKET_TZ,dateStyle:"medium",timeStyle:"short"}) + " Sydney";
 }
 function calendarTime(event) {
-  if (event.all_day) return "All day";
-  if (!event.date) return "Time TBA";
+  if (!event.date) return event.all_day ? "All day" : "Time TBA";
   const d = new Date(event.date);
-  if (isNaN(d)) return "Time TBA";
+  if (isNaN(d)) return event.all_day ? "All day" : "Time TBA";
+  if (event.all_day) {
+    return d.toLocaleDateString("en-AU", {timeZone:MARKET_TZ,weekday:"short",day:"numeric",month:"short"}) + " · All day";
+  }
   return d.toLocaleString("en-AU", {timeZone:MARKET_TZ,weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}) + " Sydney";
 }
 function render() {
