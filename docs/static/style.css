@@ -7,3 +7,13 @@
 .sentiment-neutral{background:#29374d;color:#c6d2e4;border:1px solid #40526e}
 .sentiment-note{color:#c8d8f2}
 @media(max-width:520px){.story-badges{justify-content:flex-start}}
+
+.week-events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.week-event{padding:15px;border:1px solid var(--line);border-radius:12px;background:#0e1729}
+.week-event h3{font-size:15px;margin:10px 0 6px;line-height:1.4}
+.week-event p{color:#b5c1d3;font-size:13px;line-height:1.45;margin:8px 0}
+.week-event-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.week-event-time{font-size:12px;font-weight:700;color:#dce7fa}
+.week-event-data{font-size:11px;color:var(--muted);margin-top:8px}
+.week-event a{color:#8dbfff;font-size:12px;text-decoration:none}
+@media(max-width:800px){.week-events{grid-template-columns:1fr}}
