@@ -170,10 +170,8 @@ def same_alert_story(article, prior):
     if current_title == prior_title:
         return True
 
-    current_markets = set(article.get("markets", []))
-    prior_markets = set(prior.get("markets", []))
-    if current_markets and prior_markets and not current_markets.intersection(prior_markets):
-        return False
+    # Strongly similar headlines are treated as the same story even when
+    # publishers assign different market tags to the same macro development.
     return similar_story(article, prior)
 
 
