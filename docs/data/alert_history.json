@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:32:51.454527+00:00",
+  "updated_at": "2026-12-19T11:02:01.428597+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -135,6 +135,16 @@
       "published": "2026-12-18T21:08:58+00:00",
       "fetched": "2026-12-19T10:32:51.454527+00:00",
       "alerted_at": "2026-12-19T10:33:27.555790+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU0JWb3NsSGJVZmlwOXZlT0w5dzM0d01GVFdqcmdISTdjZ3l0dG83SVpQYUxsMld5LVZhZDJTT2ZTUGpXOF96QUxFeF9ncG1OYk9OMnI4V3NqVDhoZU9lNWZVandadWpJbGZMZDRXUmZPdnNUT2JBUFVfRlZvWV9nelVldGxlcm56RFZ4Qk5pczZCekdLbXZ5QWpDczNKdHdvdVRR0gFOQVVfeXFMTm5tX2k2TlRXM3hCa2hwQmRDTUJLaktqb0ZYUkR4YjFjQVVMRzNSLWN2WVZJdUxsalY1SFNRRTY1c2RYaldDaFhOZ2JYTVVB?oc=5",
+      "title": "Two Violating Oil Tankers Explode in Strait of Hormuz; IRGC Navy Issues Firm Warning - ISNA News Agency",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-19T08:34:42+00:00",
+      "fetched": "2026-12-19T11:02:01.428597+00:00",
+      "alerted_at": "2026-12-19T11:02:31.065344+00:00"
     }
   ]
 }
