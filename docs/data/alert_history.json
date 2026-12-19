@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:04:38.016342+00:00",
+  "updated_at": "2026-12-19T15:36:07.338545+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -145,6 +145,26 @@
       "published": "2026-12-19T08:34:42+00:00",
       "fetched": "2026-12-19T11:02:01.428597+00:00",
       "alerted_at": "2026-12-19T11:02:31.065344+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-19T14:56:56+00:00",
+      "fetched": "2026-12-19T15:36:07.338545+00:00",
+      "alerted_at": "2026-12-19T15:36:34.352107+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-selloff-puts-palo-alto-150932159.html?.tsrc=rss",
+      "title": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-19T15:09:32+00:00",
+      "fetched": "2026-12-19T15:36:07.338545+00:00",
+      "alerted_at": "2026-12-19T15:36:34.352107+00:00"
     }
   ]
 }
