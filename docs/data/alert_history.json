@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:22:20.199264+00:00",
+  "updated_at": "2026-12-20T17:20:48.817355+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -287,6 +287,18 @@
       "published": "2026-12-20T16:00:00+00:00",
       "fetched": "2026-12-20T16:22:20.199264+00:00",
       "alerted_at": "2026-12-20T16:22:45.004685+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnEyX3g3Q0lTYW5kQXRSeWVlTXBVU1dfa3dIMW5YZG1waElUWnFoeHlYZUpIQ2tiZW9WSTZuSGJKem1hNjFfNTNGZlJDVlBZMkpnaFp4aGNkNDUyQlNfeWNzWXpXYWZCd04wZ3RtNVRUX1NzZFZDRjFKZmdUVEg3Z1ZGaEh2TktxZ092bFBOMXpjbU5CMHQzR3lyTmFXUmRmTVNfd0x4TkdIUDZyMy1HSV9GTDNUOUp5WTA5UjBVQdIBvwFBVV95cUxPNnEyX3g3Q0lTYW5kQXRSeWVlTXBVU1dfa3dIMW5YZG1waElUWnFoeHlYZUpIQ2tiZW9WSTZuSGJKem1hNjFfNTNGZlJDVlBZMkpnaFp4aGNkNDUyQlNfeWNzWXpXYWZCd04wZ3RtNVRUX1NzZFZDRjFKZmdUVEg3Z1ZGaEh2TktxZ092bFBOMXpjbU5CMHQzR3lyTmFXUmRmTVNfd0x4TkdIUDZyMy1HSV9GTDNUOUp5WTA5UjBVQQ?oc=5",
+      "title": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - Social News XYZ",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-20T06:38:51+00:00",
+      "fetched": "2026-12-20T17:20:48.817355+00:00",
+      "alerted_at": "2026-12-20T17:21:18.060072+00:00"
     }
   ]
 }
