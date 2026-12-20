@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:15:07.802763+00:00",
+  "updated_at": "2026-12-20T23:56:00.288661+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -349,6 +349,16 @@
       "published": "2026-12-20T22:00:00+00:00",
       "fetched": "2026-12-20T22:24:19.845319+00:00",
       "alerted_at": "2026-12-20T22:24:50.054353+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMUJvVDBYV2FoeTNmT19RWEd2YVoyZlpZWWlEMUR0WTdQVU9WRkNYMG8zNjhCYXNjSjFyeFZfTGg2dlpiQ2xEVHI1b1A1bFE3MXppMTV2ZndkV1hTdXhNZEd5RjhCWm9SbWVCSmRLVHVlbVJ2ckE0RXFLaGhiNkVaNzhqRXZpdnl2b211dEFYbzh0UnlVMEc5U04waUVNN2Q2X1VYRXJHQXhKQWcxZHoycWlLbm1BRkQ5VWItb0dlREFwRFprbkZsRXBxVl85aW5PZXFLbmgwRTN4ekVOWTdWT2hHSDdVOTZKYjI4VTNB0gH0AUFVX3lxTE5oVjNaVTJwRlR4RF9lSU9QcFlzTkxKMEY1dmI0TENRTVc5eGFzcWkzU183QWVxNjhTLTlFNXNMNGZnZXRvM2gxaXQ2V3gxUTUwOHBtSUplTmJjajl3LUNQOWJsNmxJTFdSMExnZXhiWnF0Z05MUS1jRmhnbTJ4QTFQOFRZOFlpMXNwUVM5dlZOQUFNVl91QldnYzBPaEVFU2VjR2w3eEVXNk5uRUxkSzR0ZHZXMHZobUpmZHp5aUR6VUtSUFFldXBBanhacGlrOWdzNlJnT3lVdXBtclp1czIxbFpPc3E1bHUtbUlYRnczVEw5T3Y?oc=5",
+      "title": "US-Iran War Live Updates: Tehran’s navy says oil tanker struck naval mine in Strait of Hormuz - The Indian Express",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T23:30:41+00:00",
+      "fetched": "2026-12-20T23:56:00.288661+00:00",
+      "alerted_at": "2026-12-20T23:56:23.509940+00:00"
     }
   ]
 }
