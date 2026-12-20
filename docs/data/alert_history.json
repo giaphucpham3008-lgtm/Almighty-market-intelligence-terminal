@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:54:47.758390+00:00",
+  "updated_at": "2026-12-20T21:47:00.420365+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -319,6 +319,26 @@
       "published": "2026-12-20T20:07:31+00:00",
       "fetched": "2026-12-20T20:54:47.758390+00:00",
       "alerted_at": "2026-12-20T20:55:18.215485+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
+      "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T20:36:26+00:00",
+      "fetched": "2026-12-20T21:47:00.420365+00:00",
+      "alerted_at": "2026-12-20T21:47:27.936122+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTVYYXpob0dpMWd1bGtQalJsODFmMFBteXdYNTdVWjhmVWtzbkl6TkpjeEV5ZVl5S3EwcXd4dVRzRGZDLUg4VV9oZmM4QlZUejR0V3JFbWs5MU1VcGZwbVVNM1RPY0ZNQkhMdHlWaG5rR0x4MTBwRTVLZnh1UXJQOHRfOV9MZTVqM2s4?oc=5",
+      "title": "Shafaq News..Houthis claim attacks on Saudi ports, oil pipeline - شفق نيوز",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T19:24:46+00:00",
+      "fetched": "2026-12-20T21:47:00.420365+00:00",
+      "alerted_at": "2026-12-20T21:47:27.936122+00:00"
     }
   ]
 }
