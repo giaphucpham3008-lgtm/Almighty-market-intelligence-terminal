@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:25:32.033063+00:00",
+  "updated_at": "2026-12-20T16:22:20.199264+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -277,6 +277,16 @@
       "published": "2026-12-20T12:25:40+00:00",
       "fetched": "2026-12-20T15:25:32.033063+00:00",
       "alerted_at": "2026-12-20T15:25:57.298490+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
+      "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T16:00:00+00:00",
+      "fetched": "2026-12-20T16:22:20.199264+00:00",
+      "alerted_at": "2026-12-20T16:22:45.004685+00:00"
     }
   ]
 }
