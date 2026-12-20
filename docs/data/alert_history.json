@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:05:04.537499+00:00",
+  "updated_at": "2026-12-20T14:51:28.095406+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -247,6 +247,26 @@
       "published": "2026-12-20T10:05:01+00:00",
       "fetched": "2026-12-20T10:50:37.666554+00:00",
       "alerted_at": "2026-12-20T10:51:04.043874+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
+      "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-20T14:00:01+00:00",
+      "fetched": "2026-12-20T14:51:28.095406+00:00",
+      "alerted_at": "2026-12-20T14:51:58.156460+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-quality-large-cap-stocks-141012991.html?.tsrc=rss",
+      "title": "3 Quality Large Cap Stocks to Watch After the Market Selloff",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-20T14:10:12+00:00",
+      "fetched": "2026-12-20T14:51:28.095406+00:00",
+      "alerted_at": "2026-12-20T14:51:58.156460+00:00"
     }
   ]
 }
