@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:03:06.754240+00:00",
+  "updated_at": "2026-12-20T20:54:47.758390+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -309,6 +309,16 @@
       "published": "2026-12-20T17:13:13+00:00",
       "fetched": "2026-12-20T18:00:21.937002+00:00",
       "alerted_at": "2026-12-20T18:00:53.108079+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbEZVQzlraHl1S0M5a0luSWpRWERsV284Y2dDSDJ3UHFBZy1qZEU5VGFxdndWb09YZjZQU1pMUlhaMDFIYTRRcklYNnYxbzI1MDlHcXdOeklRdUMwNC1LV3pKZGpydkZvZVg4RkJwRWw2cHZUVVRYakpBUEkzaFhYMTZ2WlFhd2prT0Q2aDVlQjhRUDVyWnA3Tk1hb0ZnUFZKbkFFN2lkdm5xN1FZc2NPSVM1Mlcxd2JyeHVN?oc=5",
+      "title": "Doge Token Bridge Exploit Mints 1 Septillion Unbacked Tokens, Attacker Nets $2.08M - The Crypto Times",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2026-12-20T20:07:31+00:00",
+      "fetched": "2026-12-20T20:54:47.758390+00:00",
+      "alerted_at": "2026-12-20T20:55:18.215485+00:00"
     }
   ]
 }
