@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:51:28.095406+00:00",
+  "updated_at": "2026-12-20T15:25:32.033063+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -267,6 +267,16 @@
       "published": "2026-12-20T14:10:12+00:00",
       "fetched": "2026-12-20T14:51:28.095406+00:00",
       "alerted_at": "2026-12-20T14:51:58.156460+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWWtMWlJTX210cy13V2Z0U2pLT1dNTjNsWjVoUTZtNHhVaHhhQUZjTVhCZ0Z2Nzg4aGZlMVVfTExnbTYzNlVBaWpVRGNUYUxxQW9EY3IyUVhHLVBRbjk4d05EYXlMMThhWXdxUTJnQ3IzUDd3d3c2RnJxeW9oSTZ6ejBmS3U0bU9BeWVmbVpySFNQX2xTZDVj?oc=5",
+      "title": "Where Iran has attacked ships in the Strait of Hormuz and the Persian Gulf - وكالة فيديو الإخبارية",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T12:25:40+00:00",
+      "fetched": "2026-12-20T15:25:32.033063+00:00",
+      "alerted_at": "2026-12-20T15:25:57.298490+00:00"
     }
   ]
 }
