@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:57:37.436666+00:00",
+  "updated_at": "2026-12-20T09:35:36.442775+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -217,6 +217,26 @@
       "published": "2026-12-20T08:44:10+00:00",
       "fetched": "2026-12-20T08:57:37.436666+00:00",
       "alerted_at": "2026-12-20T08:58:07.379821+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmVXRUZaY1o3VVpuZVNIbzIwLUhFdmdVMHdHTE1tLTVoRW9HcDRRTmVRUGcxWjdZaGtaaG9DRVdmRjJ0dlBYRDdCaFZ2YzVVeGVnUkJKVy02NEtpYTVteEF5Y1c4amNlZVYtM19FVGhabnlsOUtxVDFPeGJ6c1N4VjItcFJUSG9KY2p5VDcxNGJWTldVMDc3V0tYLVJOUlNaVE5WZE1hWV9NV3paQ3c0WHVpeFNrb3ppU21hY2dfVm96MGs?oc=5",
+      "title": "Oil prices surge over 5 pct weekly as Middle East tanker attacks escalate - 巴士的報",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T08:48:00+00:00",
+      "fetched": "2026-12-20T09:35:36.442775+00:00",
+      "alerted_at": "2026-12-20T09:36:08.650735+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkpwcVNiMjcyXzA5UklSTGJ2UWx0VXlLRFNjUEdaak5PYXVjRlNtcDRjUVg3MnlmQklZSS14T2NobWNrOGZKbDF6WG5YTXZjSW5PRWc4dlZjd2xaVElqOGRNTHJ4UkFWTTZyR1hFbU53QzZoYmg0aTdvbXdEYmk5U2FUTDJ6MWZ6RWlmYlM1ZTdiNFo0TnhzVm56OU00eWJXOElDS1ZZbw?oc=5",
+      "title": "Rubio: No end in sight to Iran war as Strait of Hormuz shipping returns to 80% - صحيفة سبق الإلكترونية",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T09:05:33+00:00",
+      "fetched": "2026-12-20T09:35:36.442775+00:00",
+      "alerted_at": "2026-12-20T09:36:08.650735+00:00"
     }
   ]
 }
