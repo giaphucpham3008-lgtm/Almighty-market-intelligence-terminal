@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:47:00.420365+00:00",
+  "updated_at": "2026-12-20T22:24:19.845319+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -339,6 +339,16 @@
       "published": "2026-12-20T19:24:46+00:00",
       "fetched": "2026-12-20T21:47:00.420365+00:00",
       "alerted_at": "2026-12-20T21:47:27.936122+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
+      "title": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T22:00:00+00:00",
+      "fetched": "2026-12-20T22:24:19.845319+00:00",
+      "alerted_at": "2026-12-20T22:24:50.054353+00:00"
     }
   ]
 }
