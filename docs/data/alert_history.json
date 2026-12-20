@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:14:08.423759+00:00",
+  "updated_at": "2026-12-20T08:57:37.436666+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -197,6 +197,26 @@
       "published": "2026-12-20T07:09:22+00:00",
       "fetched": "2026-12-20T07:29:49.562299+00:00",
       "alerted_at": "2026-12-20T07:30:15.984788+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQXzZ4MXB3SFRfZFkxS0ZrRFpmUlVqRFQxQi1YZS1ycGFEU1pXOVg2UmloekhGREk5clQ0Zl9aWGNSaHlDNVFsNVhFUmFISVAyNk5lU1lSdUVaSnU3Z0E2Q3ZmVjMxSFp1MjJucmFOUU5JSVhuanIwakRwVnVNX3R1a1lUMFo3REtr?oc=5",
+      "title": "Iran Warns US of Greater Risks to American Troops if War Resumes; Oil Tankers Catch Fire in Strait of Hormuz - Hindusthan Samachar English",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T02:02:01+00:00",
+      "fetched": "2026-12-20T08:57:37.436666+00:00",
+      "alerted_at": "2026-12-20T08:58:07.379821+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJjaTk0WjZNb1RmNURLRkg2WUdfbkZlc0FtYWp2WDJvNWxMX0xJLWtJcndZRExOX0hINVEyYXlIRnRCYUhySzdGbmZLMmowUG1BNVkzVXItZkI5UUR4a1BQOVVxeHVGUEhtdFR1WGJ3ck13WHlzNTVDU2tFOEFDQlc2TGNCTnFmRTdWQjF3WDdNY3MxdjhxU09GZEFRWGp0dDBEME5qMWhKbnktZE1zaVhPZ1Fjb0kwWUE?oc=5",
+      "title": "Brent crude climbs as Iran escalates ship attacks, but a crash is still possible - Invezz",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T08:44:10+00:00",
+      "fetched": "2026-12-20T08:57:37.436666+00:00",
+      "alerted_at": "2026-12-20T08:58:07.379821+00:00"
     }
   ]
 }
