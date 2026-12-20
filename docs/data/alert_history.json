@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:23:15.634132+00:00",
+  "updated_at": "2026-12-20T07:29:49.562299+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -185,6 +185,18 @@
       "published": "2026-12-20T05:15:00+00:00",
       "fetched": "2026-12-20T06:23:15.634132+00:00",
       "alerted_at": "2026-12-20T06:23:42.931513+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb29CSEdxT2gwTHhDUmJ2UDFoelJFajZpSWZtUXMyeFlkR0RjLXVhcW43dHNuZUU5bDZoQ0tpNm5QRkFIRS1vTl90SmFqUnJ5WVAzRng5TzR3ZUkyU2hWTy1oMU95UUlBS2R5ajdLaUNYWExhN25LYjlQSENocmczWVU4TzdpT2tpbTVCTkVKT0RLU0pnUlozeTdXTUtwQXZPUl9HZF83bzRBVlNIWHZRQTBOX0h3d2ZYN2JDVXZvOE9kQVdUZmFJZ0ctQThMb0pHSzRQWlMweUNWWU4w0gHiAUFVX3lxTE5rVVVibnJ5WWFrd184VFN2Mk1WVjNfOEdUbnF0LVlNTTF0Q2l1QW1TR19Tb0ZUV0p4aEVkVWQ1OUE1clcyRm1RNE1WalppMjdobDZZdWhMR0VCczJLLU5nMGxTdVM2V0xrWGxtWFF3UWRRRlhmYzJ4cjVDTnpLdldaM0FVSzBLZVBmaUJyYlRaeEs4aDBjOUtTLXJwUi0tOGlRbThqakdZWTRsMnRlblYyMENVckM3Wk4zZ09qWGZJM3gtVzdUR2FMby1QdU0ybWg0eXlvYmQwaEVVVGh3Ykw3dGc?oc=5",
+      "title": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-20T07:09:22+00:00",
+      "fetched": "2026-12-20T07:29:49.562299+00:00",
+      "alerted_at": "2026-12-20T07:30:15.984788+00:00"
     }
   ]
 }
