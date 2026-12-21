@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:24:39.544937+00:00",
+  "updated_at": "2026-12-21T22:15:13.567218+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -689,6 +689,16 @@
       "published": "2026-12-21T14:25:24+00:00",
       "fetched": "2026-12-21T17:45:58.413769+00:00",
       "alerted_at": "2026-12-21T17:46:24.624681+00:00"
+    },
+    {
+      "url": "https://www.tikr.com/blog/cloudflare-soars-6-as-microsoft-ceo-warns-ai-cyber-costs-could-be-a-permanent-tax?ref=yahoofinance&tlnk=yf-261221-4q2f7fh3&.tsrc=rss",
+      "title": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-21T21:50:35+00:00",
+      "fetched": "2026-12-21T22:15:13.567218+00:00",
+      "alerted_at": "2026-12-21T22:15:43.743180+00:00"
     }
   ]
 }
