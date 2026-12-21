@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:24:59.250470+00:00",
+  "updated_at": "2026-12-21T04:32:20.259609+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -451,6 +451,27 @@
       "published": "2026-12-21T02:35:38+00:00",
       "fetched": "2026-12-21T03:24:59.250470+00:00",
       "alerted_at": "2026-12-21T03:25:21.028446+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/energy/articles/oil-rises-iran-tanker-attacks-034057702.html?.tsrc=rss",
+      "title": "Oil rises as Iran tanker attacks fuel supply disruption concerns",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-21T03:40:57+00:00",
+      "fetched": "2026-12-21T04:32:20.259609+00:00",
+      "alerted_at": "2026-12-21T04:32:48.446977+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
+      "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
+      "markets": [
+        "crypto",
+        "stocks"
+      ],
+      "published": "2026-12-21T03:58:53+00:00",
+      "fetched": "2026-12-21T04:32:20.259609+00:00",
+      "alerted_at": "2026-12-21T04:32:48.446977+00:00"
     }
   ]
 }
