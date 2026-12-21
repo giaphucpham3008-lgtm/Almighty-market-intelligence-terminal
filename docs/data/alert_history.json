@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:30:12.265474+00:00",
+  "updated_at": "2026-12-21T07:55:53.721755+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -512,6 +512,36 @@
       "published": "2026-12-21T05:45:00+00:00",
       "fetched": "2026-12-21T06:30:12.265474+00:00",
       "alerted_at": "2026-12-21T06:30:43.531870+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmQ1a2xBMExwaUpwa0dRY2o1Z3hqYTAtellGSGdMekFxXzVFaE52NDJUdlJINk5Cay1BbjVzaV94dUhoQ1RKaktUS3UxSEYxd0dSX3RNanl2cGMxbXJ6cmN0VUNZLVFkQzNfdWdTVl82bkJkTGU3emo1dGNMM20waXg3UHhMVnNtaFEwMGREVG1GN2VNbERWMkdzVFdKUjkwS0lEejFMNzZvTndtV2JraVRVeDNJMFNSQ2pkbw?oc=5",
+      "title": "Oil holds gains as Iran tanker attacks fuel supply disruption concerns - Investing.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-21T03:17:12+00:00",
+      "fetched": "2026-12-21T07:55:53.721755+00:00",
+      "alerted_at": "2026-12-21T07:56:21.175279+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+      "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-21T07:30:00+00:00",
+      "fetched": "2026-12-21T07:55:53.721755+00:00",
+      "alerted_at": "2026-12-21T07:56:21.175279+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZEwteXNCcjlLa1dveThnYmJJMnFFdWNySXl3T19HZThyeUw1Rk52ay1Vak55WFhYNmp4Mk4tbVBjMDBDdUVEVFR0dzFmTmc4MjFKY0NjQXo1eFBicmptSF8tR1NLRUlYQTVjTFZ3UjJSUTdxNExiYUdLNy1tX2pHQS1aS19UUTdVdXF3c3RiU0JmdU9nR1NNb0FycmlxYlZsU2Jhck5WeklVWmRQQjlnT2o0ZmJDQlVv?oc=5",
+      "title": "TEMPORARY DEAL - US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies - EnergyNow",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T23:49:29+00:00",
+      "fetched": "2026-12-21T07:55:53.721755+00:00",
+      "alerted_at": "2026-12-21T07:56:21.175279+00:00"
     }
   ]
 }
