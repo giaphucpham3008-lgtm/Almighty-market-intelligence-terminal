@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:34:21.295499+00:00",
+  "updated_at": "2026-12-21T03:24:59.250470+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -430,6 +430,27 @@
       "published": "2026-12-20T19:57:36+00:00",
       "fetched": "2026-12-21T02:34:21.295499+00:00",
       "alerted_at": "2026-12-21T02:34:47.673159+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYlp6LUJpdU9RX0RSRU84eGdGbUZvd0dnSm4zNGtTcnFnSkw1cDZTQTdHQ1hUajdtdExJNXZjd1BmWHEwWVNHd2QxSk8zTEpQVWppbXd1OVpleVJwVk01azhIQTVBNWNNSFctVTNJaUFHZUxBVXpfb2gyV1FaSWJ0aHdubXN5R2J0V3h3VjdBYzhDenh0cGVySUJQbi1mLUNkaDlMVXI0c183c3RrU0hVU3ZnaGhVeThueGQ3SkhhUDFIempQWlRyWllsYW8yMVFEekprVUJNZ0U1WEFRWC1n0gHkAUFVX3lxTFAwR2w0b2ZQaGRHSHpDRFN6Y0p0VTVUWjZySTB0OURnbzM0NV80SmNkWkhPT0ZHNjdUY2RDS1VZMmwxSDN1NW15aFBBYWRXMmhtT2dYb3V4enVvNVdTQnlrNHZJVTItY29ZU0FlNjE2cFQtRHhiNkNPT1pwQ3VJWmR0eWp5OHExdGJVdGx0RzgzR2xNVTdod1UxcnotUWxVaEluek51NFF4aFkwQTJlcW04d0k2SFVFMTYtQzE1ZTlKOFJZaVdiWElGcVY0U19kOXN3aU92cTB2ZDZTX2J2RDZ5Uk9JTQ?oc=5",
+      "title": "Oil prices rise as West Asia attacks stoke fears over supply disruptions - Business Standard",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-21T02:16:37+00:00",
+      "fetched": "2026-12-21T03:24:59.250470+00:00",
+      "alerted_at": "2026-12-21T03:25:21.028446+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions",
+      "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-21T02:35:38+00:00",
+      "fetched": "2026-12-21T03:24:59.250470+00:00",
+      "alerted_at": "2026-12-21T03:25:21.028446+00:00"
     }
   ]
 }
