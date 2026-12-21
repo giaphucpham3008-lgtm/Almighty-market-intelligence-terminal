@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:24:19.106898+00:00",
+  "updated_at": "2026-12-21T02:34:21.295499+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -390,6 +390,46 @@
       "published": "2026-12-20T18:00:03+00:00",
       "fetched": "2026-12-21T01:24:19.106898+00:00",
       "alerted_at": "2026-12-21T01:24:48.236748+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlk5TzlSeUVTQmEzald5b0w1X3d0U1Y3WFBqZEpnNVptRzZIalhoRm5nZmZqSkNUUWZVeTY3cGg5SEtzOHpuY1J4R1dPeWFZcFBkLW1lQmxwQW9wTGQ2Si1qNkV3UzBCdGhBTWhuNDNhSkdNVTZraXBFdVE1YjJ4M1k3TThKbXBELUVzYzBBVFJxZVJBcWtSWmNZLW44VzlZMmM5by1veUFnSDdxdGg1U1hqdUhaWmF3bTNra0t0b0pqSGpaTlplaUF2TVpLS01kRUluT1FqVm84QUE0SXlqQjhLMWx2ZmphR1E0QVc4amlWUUNHb0hzWlcwOG1xbkpnQ1BsS0JaMFDSAY4CQVVfeXFMTWtkREI0bTA2a0pWZWpmSnAwRmhmUy1VZnE0bjA1ZHBIOGZsd1FpdWxteXJkbWgwTGE0dnVIbjhzNjM5cDJWNkdxaDhKZG1QV3hoeUs1SGZIQ3dfOUhGSlpHd1EtWDF1N0tmWEVwSktGeFdjcjJEVTlHY1M1WGx2OUNIcFFiQk8zV19CYklqTkJiT0V0RE1GZlBEak5zYmJnOG53SWZFdm51OGRsb2ZhLTFDYWg0UjhlY05yVl8td2ExSWJ3UVR5WEtWUFVpcXF5UThTMGhWZmNVcGY1YS16MFJUWFFzTEl0SjBiOVM4RmJkT0FiMTZCdWdxdGZLelprSTFvYVk2MmR1cUZPcEpn?oc=5",
+      "title": "Crude oil continues to rally as attacks on tankers raise supply disruption concerns - The Times of India",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-21T01:50:00+00:00",
+      "fetched": "2026-12-21T02:34:21.295499+00:00",
+      "alerted_at": "2026-12-21T02:34:47.673159+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5VGpleFkzS1o5ek43eVZwRkJQOFpFOUEycDJrOWV0NGU0WnN2QnlLTmhUaUY2QUVxUmdrY0RzUTdMeFUzUTR3dThsc05TVHExTHVVYXEwT3l2M0lJOGxDdDhIcXZxdHdMb1E?oc=5",
+      "title": "Oil Prices Set for Weekly Gain as Iran Expands Attacks Beyond Strait of Hormuz - International Business Times",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-21T01:25:04+00:00",
+      "fetched": "2026-12-21T02:34:21.295499+00:00",
+      "alerted_at": "2026-12-21T02:34:47.673159+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkdsS1JJLUI2bGh4NFZPS0FxRWNfdWU1M01ySGx2eUtUT1lXQ1Q3UFp5SXRHbWx6Y0NxZEMxYW1zd2lpY05iVzZ0aUNmU0wxQXJxTkg4UkI5SV82RXQ5cFo2WW5TdFlXb094YmFzNVVMYVFuM21URnRLX2NNRU5VWVJyaW44cTNtbTIzWF9VZEE5QmRQVWcwVXBXVlNCSUhGX3dHcENrYVE5X1N3ckJxM0kzRUpTOE3SAbwBQVVfeXFMT243MFNxQXcydGIwWGJBNUIwVDMybWRZVlFUanJHakJJbjhpeGoybFJSX3pBblI3ZG9pM1RMR1pJSFgyNlV3QVNjQ3R1ZTVXSUNTZ3lUTXBnRXdnM3hqUEVLczcwWF9SdXlEcW1BWkJiNnYzU1dpQkk1cWx3R2w2UGZRTlpMbFVWOF9rRGhrQWZ5bGZDb3lYMlRsNWJqekpUaWJ1OWdpVnFLdlNnZEJBTk1QMDgwdE5USk53N0U?oc=5",
+      "title": "Oil prices rise as Middle East attacks fuel supply disruption concerns - NST Online",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-21T01:56:26+00:00",
+      "fetched": "2026-12-21T02:34:21.295499+00:00",
+      "alerted_at": "2026-12-21T02:34:47.673159+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdHR3YUdsTFhOU1hIWjgtUXhtRUptY0xDaXM0VUVVcWotSmJxc25vNG1HMWVLdVplTHlGeXRmcENpemI4VHMxVzV5WGF0cjVMTE1qYTloTlVYR2FodW1EbnA3eks5bmVfQzhGUy02S1FWYkk5RnhKUnBuNDFPU3FscW05T2djOVNxN0RydGNvS2pxanlXVmhrWDJZSVlwLTNnM1ZEV2JROUUwNzFvMHc?oc=5",
+      "title": "Oil crashes after Saudi Arabia starts price war amid slumping demand - Yeni Safak English",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-20T19:57:36+00:00",
+      "fetched": "2026-12-21T02:34:21.295499+00:00",
+      "alerted_at": "2026-12-21T02:34:47.673159+00:00"
     }
   ]
 }
