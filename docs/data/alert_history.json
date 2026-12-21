@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:20:09.546825+00:00",
+  "updated_at": "2026-12-21T17:07:05.083412+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -659,6 +659,26 @@
       "published": "2026-12-21T14:24:48+00:00",
       "fetched": "2026-12-21T16:20:09.546825+00:00",
       "alerted_at": "2026-12-21T16:20:39.429736+00:00"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026/12/21/nasdaq-sell-off-regret-not-buying-stocks-trading-below-20-times-forward-earnings-2027/?.tsrc=rss",
+      "title": "Nasdaq Sell-Off: You'll Regret Not Buying These 3 Stocks Trading Below 20 Times Forward Earnings Heading Into 2027",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-21T16:50:02+00:00",
+      "fetched": "2026-12-21T17:07:05.083412+00:00",
+      "alerted_at": "2026-12-21T17:07:35.632569+00:00"
+    },
+    {
+      "url": "https://247wallst.com/investing/2026/12/21/qqq-just-added-kimberly-clark-a-diaper-stock-with-a-5-yield/?.tsrc=rss",
+      "title": "QQQ Just Added Kimberly-Clark, a Diaper Stock With a 5% Yield",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-21T16:42:00+00:00",
+      "fetched": "2026-12-21T17:07:05.083412+00:00",
+      "alerted_at": "2026-12-21T17:07:35.632569+00:00"
     }
   ]
 }
