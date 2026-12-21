@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:32:39.360645+00:00",
+  "updated_at": "2026-12-21T13:38:23.559402+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -618,6 +618,16 @@
       "published": "2026-12-21T11:11:57+00:00",
       "fetched": "2026-12-21T11:46:25.808114+00:00",
       "alerted_at": "2026-12-21T11:46:51.772699+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/holiday-week-market-watchlist-pce-124306440.html?.tsrc=rss",
+      "title": "Holiday-week market watchlist: PCE, thin liquidity, and key S&P 500 levels",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-21T12:43:06+00:00",
+      "fetched": "2026-12-21T13:38:23.559402+00:00",
+      "alerted_at": "2026-12-21T13:38:56.258556+00:00"
     }
   ]
 }
