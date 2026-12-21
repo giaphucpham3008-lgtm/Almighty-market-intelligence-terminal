@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T04:32:20.259609+00:00",
+  "updated_at": "2026-12-21T05:33:28.533402+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -472,6 +472,16 @@
       "published": "2026-12-21T03:58:53+00:00",
       "fetched": "2026-12-21T04:32:20.259609+00:00",
       "alerted_at": "2026-12-21T04:32:48.446977+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaFhDWi10eUVDWmp1WnBaeVF2ZTNtQlJNZjhZQU8tRDNLeHRYcUZ3dHNCdS1rNmt3ZDVOT2lCWHUxM0trT2txb0xpX3YyNTJxRl93bnY1dWRTbHljbHhLa1dwRHkzWDRpS1gtQnpRWFVWRUJPaUF1SWxRc1RBVDFfenRnd0RrMndDLUZfRTA1YklrWkNXMGdiblBia0tTT2dvMzktTS0wUUdiZ1lyek5MRk1QTQ?oc=5",
+      "title": "Iran rejects US sanctions pressure as Strait of Hormuz mines hit ships - Dosya Haber",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-21T02:56:24+00:00",
+      "fetched": "2026-12-21T05:33:28.533402+00:00",
+      "alerted_at": "2026-12-21T05:33:54.993058+00:00"
     }
   ]
 }
