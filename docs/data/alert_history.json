@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:22:59.742729+00:00",
+  "updated_at": "2026-12-21T16:20:09.546825+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -649,6 +649,16 @@
       "published": "2026-12-21T14:02:10+00:00",
       "fetched": "2026-12-21T15:22:59.742729+00:00",
       "alerted_at": "2026-12-21T15:23:29.474395+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSWhGVEtIYjVUaTUtNGx0bC1kMXRVRUFDaHBUMDJvRlBET3JMLUlZcWpPNUhUUGcySTFmRlVGODBjbk5TdkJkZTZTd2JCRHl2WlFLTzExMFB5LWwwMFVPMXByTzdEZ1VGZnN5eERESkFhYzJMRnBIQ0JLMDljQnRXUEcwOEVPRFZ2Y183WUk1S1ZzRUR1NE9jdUk4TGZXdS12ZlRxczdiUjZJcTFPLThKQndMMnVOVTF6TFJoUjhMbnZWUm9iam1hdkFheFg0Zm8wNE1rUXZpTQ?oc=5",
+      "title": "Dogecoin Bridge Exploit: Attacker Mints 2 Septillion Fake DOGE, Steals $4.9 Million - TradingView",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2026-12-21T14:24:48+00:00",
+      "fetched": "2026-12-21T16:20:09.546825+00:00",
+      "alerted_at": "2026-12-21T16:20:39.429736+00:00"
     }
   ]
 }
