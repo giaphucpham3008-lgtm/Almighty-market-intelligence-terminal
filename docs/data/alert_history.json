@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:56:00.288661+00:00",
+  "updated_at": "2026-12-21T01:24:19.106898+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -359,6 +359,37 @@
       "published": "2026-12-20T23:30:41+00:00",
       "fetched": "2026-12-20T23:56:00.288661+00:00",
       "alerted_at": "2026-12-20T23:56:23.509940+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/energy/articles/oil-exports-hormuz-rebounded-cost-000000649.html?.tsrc=rss",
+      "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-21T00:00:00+00:00",
+      "fetched": "2026-12-21T01:24:19.106898+00:00",
+      "alerted_at": "2026-12-21T01:24:48.236748+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNm5TdFJFSTJUcGFlVUY4a0Y1aEZkaVBiamJHSF9qOHZNMDBYVHk1LUUtRXYzX01RQVhieFgxT1NFakZzRDEzUkJIaXRDNU9ud0VZRUdOTGkzSmJuX2tneFBvZFJObDRmYWI4TDhyX0lGNUdQX0lhazlLR3RaUVNXblFQVVMxd3gxMkVocXZUQkc2S0N3NVZhT0dDUkhqU1NvaXhJNmxxYmI4S3dGcjhHaDY2cGZFQzVNTjVrNWRETUVoTndoLTlCZWlleFJHZWNLVkRtMVBIdEVFSzNld0hNQWlXanA2T25jeEFrNjJMekM1RDYyaC1MTWl3?oc=5",
+      "title": "Brent rises to $91, oil surges as Iran steps up tanker attacks, Houthis strike Saudi targets - CNBC TV18",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-21T01:08:02+00:00",
+      "fetched": "2026-12-21T01:24:19.106898+00:00",
+      "alerted_at": "2026-12-21T01:24:48.236748+00:00"
+    },
+    {
+      "url": "https://www.barchart.com/story/news/9372261/santa-rally-ai-bounce-and-other-key-things-to-watch-this-week?.tsrc=rss",
+      "title": "Santa Rally, AI Bounce and Other Key Things to Watch this Week",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-20T18:00:03+00:00",
+      "fetched": "2026-12-21T01:24:19.106898+00:00",
+      "alerted_at": "2026-12-21T01:24:48.236748+00:00"
     }
   ]
 }
