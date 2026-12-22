@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:59:46.539828+00:00",
+  "updated_at": "2026-12-22T14:50:40.335240+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -886,6 +886,16 @@
       "published": "2026-12-22T12:55:00+00:00",
       "fetched": "2026-12-22T13:59:46.539828+00:00",
       "alerted_at": "2026-12-22T14:00:22.565540+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZTcybVFOUzBYSlVsTG01M2Q5VTNDdjJEaGJXZ3pyUWtNcFJiVklGbTg4UlpPR212X3A3UlhQU05qZzA3YzVVVnJDbUhkRGNNVkoyLW9yZFNJRFEzc2lNbXBNblhEMnUxQ1RGeTluRnl4QlUtX2dCMnVBLXZmWVpXdlB2UVFXWlUyQ3hUTWhwT2MwbGduZS0yTjRkN091TUwwTU1LUjJpVDFGcEJzR2tuTWFMeFQ2Ym5oLUVkUmFaZ9IBxAFBVV95cUxOb0cwUHhQel9RTHBKNlBadXZyeTJnc3JBVjNBeVhZRWdXaHFlY0Q3LW81d1VaWm5TT2tvdlRkX1dpaGw0eDI1TG9ycTFIbEE0UzN3M2N1bTFieDNjYVRGREtpdlFCMGtERHA3WjN3d0xYQVR2aEVHUEZIX0xEWWVFQTVRV1QyUV95R0ZKeXRoNHE2OWFDSVRYaWlBaVNqTUIwaml4WTAwNHZ2MUFuZWdyMmNBR0xEWU1PTnNYbE5nT2dDdEFr?oc=5",
+      "title": "Oil prices surge 3% amid fresh escalation in West Asia, attacks on vessels - Livemint",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-22T14:15:46+00:00",
+      "fetched": "2026-12-22T14:50:40.335240+00:00",
+      "alerted_at": "2026-12-22T14:51:06.759840+00:00"
     }
   ]
 }
