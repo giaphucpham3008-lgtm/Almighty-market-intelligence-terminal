@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:24:43.084724+00:00",
+  "updated_at": "2026-12-22T17:20:24.177408+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -906,6 +906,48 @@
       "published": "2026-12-22T16:05:00+00:00",
       "fetched": "2026-12-22T16:24:43.084724+00:00",
       "alerted_at": "2026-12-22T16:25:12.253975+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/video/markets-chartist-mark-newton-deciphers-161953106.html?.tsrc=rss",
+      "title": "Markets Chartist Mark Newton Deciphers Stock Trends to Watch for Entering 2027",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-22T16:19:53+00:00",
+      "fetched": "2026-12-22T17:20:24.177408+00:00",
+      "alerted_at": "2026-12-22T17:20:52.048645+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+      "title": "Brent Surges to $94 in Pre-Christmas Rally",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-22T16:39:00+00:00",
+      "fetched": "2026-12-22T17:20:24.177408+00:00",
+      "alerted_at": "2026-12-22T17:20:52.048645+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGNoU3hiSmdLMjFBb25WVnZqMWZaVFRFMXdYaFg0eDd1elQxcHhrNnVWWTA5cUpsTjZ6NjN3aXBuc210N29qZDNjRUt0OVZ1U1p3dWhVVXV4N3F5N3hJaUdqd1BUU0hSRXdXM3dNWFJhem5PSmJhY01TY1hlUDlxQTMtN1ZVb1N6LTlZbGk2Qi0zdWVjU0ptMFh5VDVfSXlqaTk5YUh1dlQ3VlQ1N0RFVy1tcjhsZw?oc=5",
+      "title": "OPEC forecasts recession and cuts outlook for this year's oil demand to 93 million bpd - oEnergetice.cz",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-22T14:48:00+00:00",
+      "fetched": "2026-12-22T17:20:24.177408+00:00",
+      "alerted_at": "2026-12-22T17:20:52.048645+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/France-Urges-Fuel-Retailers-to-Maintain-Discounts-until-End-of-February.html",
+      "title": "France Urges Fuel Retailers to Maintain Discounts until End of February",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-22T16:30:00+00:00",
+      "fetched": "2026-12-22T17:20:24.177408+00:00",
+      "alerted_at": "2026-12-22T17:20:52.048645+00:00"
     }
   ]
 }
