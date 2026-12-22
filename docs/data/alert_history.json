@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:49:30.470980+00:00",
+  "updated_at": "2026-12-22T19:35:52.102388+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -959,6 +959,48 @@
       "published": "2026-12-22T18:00:00+00:00",
       "fetched": "2026-12-22T18:49:30.470980+00:00",
       "alerted_at": "2026-12-22T18:50:07.686317+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaGhNa2J1LUNQRmZjaW8wd19vY0JnVnJEMndjY3RsN0x5cTJsbFJkczYycU5pbl9sWU1ScU1DdGRGdmRFLWxzOG5vejZZb1FqZ0VmUmxXMXNvWDFOYnJYUG5pak04dEN2TDZEV0piaWNZOGV6dUxtRTdSanNiZDZ0TkZaOA?oc=5",
+      "title": "OPEC+ Set To Keep Oil Output Unchanged As Iran War Persists - https://thefact.ng/",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-22T11:10:22+00:00",
+      "fetched": "2026-12-22T19:35:52.102388+00:00",
+      "alerted_at": "2026-12-22T19:36:20.512279+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcW0ydDhOYVJvdzZKOHVzQTVlSEYyTGQzZWZYQk9aaW5hYUVfdEJBUDFNT3NPQzM5TGlhN1c3OW84QUtzNThmZWZqc3NRTktsQVVtVXl6dEoxd0xvLVRqcWI0dWtteTRaWnozR2pjbUhqM0dFeUlDUWRwaGMzRG14WjlRUVZQa0lEU2RTVGhvZUxOZkNiNmNPb3Z6TEs3SmV0dkhFY0tCZHQ?oc=5",
+      "title": "US-listed tanker shares surge as Iran steps up attacks - TradeWinds News",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-22T19:30:48+00:00",
+      "fetched": "2026-12-22T19:35:52.102388+00:00",
+      "alerted_at": "2026-12-22T19:36:20.512279+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html?.tsrc=rss",
+      "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-22T19:04:46+00:00",
+      "fetched": "2026-12-22T19:35:52.102388+00:00",
+      "alerted_at": "2026-12-22T19:36:20.512279+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORThkRklxSW5RZ3FrTDZFZnNXZkNPajRBdFU4VU1vbXRMTWsyMV92am9SVmNULTVSUFFBUWY2MmRNdEpVRlNOYVhPcjBWbFVoNjgtNnU5MzNmbWNDeEFtcHpsZmprd1U1YlRvOE5Zb2c4Uk1zVFFqbi01QXRxQUs4UXJKYjlHMThNN0NYb3VVS2MxRHhCbFA3YWlCOXNzODduaG1xVVNRQ2ppV1BnNHFzSw?oc=5",
+      "title": "Gold climbs back above $3,600 as US Dollar rally stalls, US PCE inflation looms - FXStreet",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-22T15:32:48+00:00",
+      "fetched": "2026-12-22T19:35:52.102388+00:00",
+      "alerted_at": "2026-12-22T19:36:20.512279+00:00"
     }
   ]
 }
