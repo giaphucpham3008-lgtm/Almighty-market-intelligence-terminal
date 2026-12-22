@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:35:52.102388+00:00",
+  "updated_at": "2026-12-22T20:20:29.872832+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1001,6 +1001,17 @@
       "published": "2026-12-22T15:32:48+00:00",
       "fetched": "2026-12-22T19:35:52.102388+00:00",
       "alerted_at": "2026-12-22T19:36:20.512279+00:00"
+    },
+    {
+      "url": "https://www.thestreet.com/crypto/markets/crypto-stock-surges-30-after-bitcoin-sale-plan?.tsrc=rss",
+      "title": "Crypto stock surges 30% after Bitcoin sale plan",
+      "markets": [
+        "crypto",
+        "stocks"
+      ],
+      "published": "2026-12-22T20:00:00+00:00",
+      "fetched": "2026-12-22T20:20:29.872832+00:00",
+      "alerted_at": "2026-12-22T20:20:58.452821+00:00"
     }
   ]
 }
