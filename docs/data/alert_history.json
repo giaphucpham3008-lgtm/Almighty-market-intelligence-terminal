@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:36:38.685149+00:00",
+  "updated_at": "2026-12-22T00:10:03.621190+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -699,6 +699,17 @@
       "published": "2026-12-21T21:50:35+00:00",
       "fetched": "2026-12-21T22:15:13.567218+00:00",
       "alerted_at": "2026-12-21T22:15:43.743180+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcHJRdDRYX3dRTEtwbk93WG9TNUJnOWd1bzlhMk5zNURqV2xqdzEtNlh0RTdlX21ENjVkWmFreDMtNlI1V19mal9kUG15c054ckhndjBYdllPcGFJSkVheFJ6X1JGZ3E3VVlvNFd0bTVRUEM1WV9kbHFtYkZmcjJELTlqelRJUWxrRExmVG9RLWNwZU1sVXdPb0Z1dnFUOEdjZ0tOWXlib1JzM3VUMzNJUEZxMk1sSkpGM0E?oc=5",
+      "title": "Gold falls to near $3,600 on higher US yields ahead of US PCE inflation data - FXStreet",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-21T23:20:21+00:00",
+      "fetched": "2026-12-22T00:10:03.621190+00:00",
+      "alerted_at": "2026-12-22T00:10:40.486354+00:00"
     }
   ]
 }
