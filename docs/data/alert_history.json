@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:32:45.502608+00:00",
+  "updated_at": "2026-12-22T16:24:43.084724+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -896,6 +896,16 @@
       "published": "2026-12-22T14:15:46+00:00",
       "fetched": "2026-12-22T14:50:40.335240+00:00",
       "alerted_at": "2026-12-22T14:51:06.759840+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xaFVEZWtGbTBOZ3N3TDcxN2d0Skl5X2NWbHNJTnJLVEQyRTQ3SjNFZ0dIY200WFlMZHJVcGZXVkYtV1JIMmdZdlNCcE5VZzJ1dXdVVFpsM3A0WXFUVm1qeEZZSXZhM0hZRGlfbVBLbnJrSVo0M2c?oc=5",
+      "title": "Houthi Rebels Attack Saudi Energy Facilities, International Oil Prices Surge Over 3% in a Single Day - BigGo Finance",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-22T16:05:00+00:00",
+      "fetched": "2026-12-22T16:24:43.084724+00:00",
+      "alerted_at": "2026-12-22T16:25:12.253975+00:00"
     }
   ]
 }
