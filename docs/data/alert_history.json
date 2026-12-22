@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:50:18.225827+00:00",
+  "updated_at": "2026-12-22T10:32:22.322558+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -805,6 +805,26 @@
       "published": "2026-12-22T09:21:01+00:00",
       "fetched": "2026-12-22T09:50:18.225827+00:00",
       "alerted_at": "2026-12-22T09:50:44.355931+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaVBlWG5DSkFCVzhjMTZxbjlfMkxvZXZwdmJrUlZEUkx2Nm8xRnJRZC0zZFhna0p6VHJ3WTFpSEpCbjN4UHBOQ25lTVNaTFh3RmtRNXl4cWpFZzVLNXJhQ0d3MHg4RHNqSWN6V1g0Q2Nhem16ZkhubU1oVjJyME1hakxRUF8xRVJuZHNGQU5NYk0zeWgzNkt4ZlFnR2hoVEVSV0VabXBNcmdBZw?oc=5",
+      "title": "Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says - EnergyNow.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-21T21:49:33+00:00",
+      "fetched": "2026-12-22T10:32:22.322558+00:00",
+      "alerted_at": "2026-12-22T10:32:47.571631+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10SlYwZjluemJiRXNwMlBuNGNNb0RVQmVQNkwzNHpWNzRjV3RtR0JGOEp1NkpldjhsdVZUenZQd04xNWI5Q2hHNXM1ckFDeXlBemtmeFlGNFVIa292T2RMZDEwcFNORkdhNlZ0N29McGhQaFBlWmc?oc=5",
+      "title": "Bullish on AI a Year Ago, Strategist Joachim Klement Now Liquidates Holdings, Warns S&P 500 Could Plunge 30% - BigGo Finance",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-22T03:55:00+00:00",
+      "fetched": "2026-12-22T10:32:22.322558+00:00",
+      "alerted_at": "2026-12-22T10:32:47.571631+00:00"
     }
   ]
 }
