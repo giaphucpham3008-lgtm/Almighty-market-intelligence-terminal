@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:28:25.139486+00:00",
+  "updated_at": "2026-12-22T02:25:55.044157+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -730,6 +730,28 @@
       "published": "2026-12-21T18:02:33+00:00",
       "fetched": "2026-12-22T01:28:25.139486+00:00",
       "alerted_at": "2026-12-22T01:28:57.495367+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/energy/articles/oil-holds-gains-middle-east-020611161.html?.tsrc=rss",
+      "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-22T02:06:11+00:00",
+      "fetched": "2026-12-22T02:25:55.044157+00:00",
+      "alerted_at": "2026-12-22T02:26:30.415196+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qV0Z5eFNDbE5kRzNubXZDNW9BcERSVWR3UXZXSjFRbl8tdFhSMDVvVXJxUlpYemU5NXE0WVlWUURZSVg4cXU4aXVhcFNhamR2ZWdtSW1VYk8wczVhYVZkNV9Lanh4d0VJU2NHdzJNMlpWX3F6ZGc?oc=5",
+      "title": "Dollar-Yen Rises to 161.78, Supported by Crude Oil Surge and Higher U.S. Yields; Market Awaits U.S. PCE - BigGo Finance",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-22T01:25:00+00:00",
+      "fetched": "2026-12-22T02:25:55.044157+00:00",
+      "alerted_at": "2026-12-22T02:26:30.415196+00:00"
     }
   ]
 }
