@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:00:04.629446+00:00",
+  "updated_at": "2026-12-23T08:06:44.949911+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1116,6 +1116,16 @@
       "published": "2026-12-23T05:30:00+00:00",
       "fetched": "2026-12-23T06:03:31.584143+00:00",
       "alerted_at": "2026-12-23T06:04:05.856608+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmZhcGdrM3JSX3hNNGxsWXdmaVZHalhkSVBDZzR5MTBkNzFFbFNFUVZNQjFPbVBYOVNQX2xiN3gyUGlJYUtSUWtFVUVVV0REZFZvZ285SV8tYjR0R05RTmlsQjFBNmFsZFp1WVRSaUVuSlV4NTBPOHNLNXFaQm96d093?oc=5",
+      "title": "OPEC Loses Its Grip on Oil Markets After Iran War - Yahoo Finance Singapore",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-22T21:00:00+00:00",
+      "fetched": "2026-12-23T08:06:44.949911+00:00",
+      "alerted_at": "2026-12-23T08:07:09.177998+00:00"
     }
   ]
 }
