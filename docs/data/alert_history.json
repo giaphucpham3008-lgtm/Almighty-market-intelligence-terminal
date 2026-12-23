@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:14:37.743561+00:00",
+  "updated_at": "2026-12-23T19:58:03.497674+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1359,6 +1359,26 @@
       "published": "2026-12-23T03:15:30+00:00",
       "fetched": "2026-12-23T19:14:37.743561+00:00",
       "alerted_at": "2026-12-23T19:15:06.198349+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnJzd0U4bjdyMWh1djJtNXRFTFZSUm5ZdFI1WkZ0elVhWU9DbzNWLXNtLVkzS1E5QjNQN0J0VzNQSXR6NGJTMlRIcGZtX0p0UmJzOU1IRkQwSjUyc3A4RFpmU2dTTzd1Z3RXc24tUDJzSGhJeUxvWG5PTm43V1FYWVlIalU2SU9Yc2h1ZHZwT1hMSFlOcmFWWWhVYnY4UTExSFV3?oc=5",
+      "title": "OPEC Struggles to Control Oil Markets After Iran War Shock - Dosya Haber",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-23T09:37:54+00:00",
+      "fetched": "2026-12-23T19:58:03.497674+00:00",
+      "alerted_at": "2026-12-23T19:58:34.372950+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdzU0aXItVDhhWUxIcUh1QWFlSHh3M2d0VW83RVoxazNMZkJIWFVsa0Z3bHJMWVFic18tenl4S1NhS2NkYUF0QWFoZ0Q3VkRzYnJfejZYZ1NEM2pjclplcEdrbGkwa0hBaGF3OEVPRVRMTjNReXg4VEk2SzB6WjlGWDYyd0k?oc=5",
+      "title": "OPEC Influence Weakens Amid Iran War and UAE Exit - NewzTodays",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-23T11:42:32+00:00",
+      "fetched": "2026-12-23T19:58:03.497674+00:00",
+      "alerted_at": "2026-12-23T19:58:34.372950+00:00"
     }
   ]
 }
