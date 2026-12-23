@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:58:03.497674+00:00",
+  "updated_at": "2026-12-23T20:40:35.829439+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1379,6 +1379,16 @@
       "published": "2026-12-23T11:42:32+00:00",
       "fetched": "2026-12-23T19:58:03.497674+00:00",
       "alerted_at": "2026-12-23T19:58:34.372950+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjRuTE0yTHBsUVI5Zkw4bkJ6c1ZObjl6aGZmcktHMmU5YU44d3NnQ2x5RE5pVS05LTZQNE5CY0d5bFkwanZpSzF5SXFBOWpIN1ZoSGYxYTVqUnR1cW9GQWRBdk1qTGt1ZEFsejh1cnlBOWRaR3FWcGxEelNyNHR1UkNEcDFxcjNjRTFaQVdSbndlcFk0dFVlNDROb245Q0huV3c?oc=5",
+      "title": "Oil Surges as Tanker Attacks Intensify - Rigzone",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-22T20:45:00+00:00",
+      "fetched": "2026-12-23T20:40:35.829439+00:00",
+      "alerted_at": "2026-12-23T20:41:11.153808+00:00"
     }
   ]
 }
