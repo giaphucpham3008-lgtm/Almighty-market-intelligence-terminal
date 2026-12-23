@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:24:04.447362+00:00",
+  "updated_at": "2026-12-23T17:22:19.618506+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1339,6 +1339,16 @@
       "published": "2026-12-23T15:25:00+00:00",
       "fetched": "2026-12-23T16:24:04.447362+00:00",
       "alerted_at": "2026-12-23T16:24:40.357944+00:00"
+    },
+    {
+      "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-23T16:59:00+00:00",
+      "fetched": "2026-12-23T17:22:19.618506+00:00",
+      "alerted_at": "2026-12-23T17:22:49.364815+00:00"
     }
   ]
 }
