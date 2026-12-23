@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:40:02.001769+00:00",
+  "updated_at": "2026-12-23T23:23:45.438903+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1420,6 +1420,27 @@
       "published": "2026-12-23T21:35:44+00:00",
       "fetched": "2026-12-23T21:58:42.825925+00:00",
       "alerted_at": "2026-12-23T21:59:12.785720+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+      "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-23T23:00:00+00:00",
+      "fetched": "2026-12-23T23:23:45.438903+00:00",
+      "alerted_at": "2026-12-23T23:24:20.761634+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdnhMcmNqYUQzMVlsOFg4MkJ4dm1aOEt1R1RYekw1Y3JmN0xsWlhacThQeXFENmNTNjhjb2JFaXpJRGxRem51WU5oMG44T3Btc1lCeHQzVHNNTDFtS09kYTh1b3pTcHRJMFdsYlZwMi0yZ0wyR3hBVnRVcGRaNFVBMlNrbHF4eEZJaVJZUmlJNE5kV1ZPblprWUQ1UklMVGdzSlpxTHN6VTRpRnZV?oc=5",
+      "title": "Gold ticks higher despite stronger than expected PCE inflation reading (GLD:NYSEARCA) - Seeking Alpha",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-23T22:25:11+00:00",
+      "fetched": "2026-12-23T23:23:45.438903+00:00",
+      "alerted_at": "2026-12-23T23:24:20.761634+00:00"
     }
   ]
 }
