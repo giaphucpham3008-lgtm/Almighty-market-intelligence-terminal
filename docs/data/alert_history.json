@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:22:10.358579+00:00",
+  "updated_at": "2026-12-23T21:58:42.825925+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1410,6 +1410,16 @@
       "published": "2026-12-23T21:00:00+00:00",
       "fetched": "2026-12-23T21:22:10.358579+00:00",
       "alerted_at": "2026-12-23T21:22:40.825874+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wU2VjSnR0N194MUpDdERMMmEyTUFSc0xWYTVjaElUSjI2ekFiS29DSUFwY1o3eHVvMy1NblB5Zk1ZOXp6RXFEa1FRc3VHb0FabTJJNmVhT2k?oc=5",
+      "title": "[International Oil Prices] Plunge in the 3% Range... Trump: \"No Attack on Iran for Now\" - 파이낸셜뉴스",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-23T21:35:44+00:00",
+      "fetched": "2026-12-23T21:58:42.825925+00:00",
+      "alerted_at": "2026-12-23T21:59:12.785720+00:00"
     }
   ]
 }
