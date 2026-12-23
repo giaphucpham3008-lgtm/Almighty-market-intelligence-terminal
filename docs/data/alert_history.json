@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:55:52.105100+00:00",
+  "updated_at": "2026-12-23T09:50:52.276166+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1149,6 +1149,41 @@
       "published": "2026-12-23T08:13:43+00:00",
       "fetched": "2026-12-23T08:55:52.105100+00:00",
       "alerted_at": "2026-12-23T08:56:24.335074+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html?.tsrc=rss",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq slip ahead of PCE inflation data",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-23T09:06:42+00:00",
+      "fetched": "2026-12-23T09:50:52.276166+00:00",
+      "alerted_at": "2026-12-23T09:51:17.829928+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html?.tsrc=rss",
+      "title": "Trump on chip-export controls; PCE data ahead - what’s moving markets",
+      "markets": [
+        "crypto",
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-23T09:28:23+00:00",
+      "fetched": "2026-12-23T09:50:52.276166+00:00",
+      "alerted_at": "2026-12-23T09:51:17.829928+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmdVWDl3X3BJOW04U0YwWlZjQnZkRGRBRFo1VzcwLTdlRjVwNXB5M2N6OENrbXFGWkVGTF83ZUd3Qmtlal9vSUJKSHVtWXFKOTJ0NHEwa0d5ajZzTk1PZk5SWGQySEJnMGNvdlBIOVhsSGxJZnA3OU41bDZnb3E2UkFrSjE3bGhKSnFDMGU3MWkyNUJFeWtBQ01hVzBXSXJMam13SkhVb2ZPMDQ?oc=5",
+      "title": "Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30. - 富途牛牛",
+      "markets": [
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-23T09:15:00+00:00",
+      "fetched": "2026-12-23T09:50:52.276166+00:00",
+      "alerted_at": "2026-12-23T09:51:17.829928+00:00"
     }
   ]
 }
