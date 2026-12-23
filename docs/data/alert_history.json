@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:33:47.264379+00:00",
+  "updated_at": "2026-12-23T11:17:44.287641+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1184,6 +1184,17 @@
       "published": "2026-12-23T09:15:00+00:00",
       "fetched": "2026-12-23T09:50:52.276166+00:00",
       "alerted_at": "2026-12-23T09:51:17.829928+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0FOdXlpYzFhLUdUM1VjRmN0ZlN1aXRtRUR0aWdDRTA1X2VFaVk0Q3RnT0tja3NzOENocW1IckZmZjJjaGRkaWFzQkc4S1V3NzhRYjRRcGNZbXFvUEtwR1RjMWY1Q1oya2EyaVBfSzBvZFY0cjNXQnZkaF95NWtmUkZCQXZPdmJ5bF83RTRZaUZCWjAyTVpEMVNlNlB6V2NBN1ZQdS1GTmdjWUtJWHYwUkFXZFBXYm82aml4dEQ2TV9VUXVZX1ZnSXk5WWE0Zw?oc=5",
+      "title": "Gold Price Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation data - FXStreet",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-23T03:23:39+00:00",
+      "fetched": "2026-12-23T11:17:44.287641+00:00",
+      "alerted_at": "2026-12-23T11:18:11.143388+00:00"
     }
   ]
 }
