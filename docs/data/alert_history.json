@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:30:56.028554+00:00",
+  "updated_at": "2026-12-23T02:23:43.755670+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1074,6 +1074,16 @@
       "published": "2026-12-22T23:55:03+00:00",
       "fetched": "2026-12-23T01:30:56.028554+00:00",
       "alerted_at": "2026-12-23T01:31:23.795938+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlZWdnl1dXhXRjNEbHlfNVAwcnN2TGFJY3dVUF9LNlJxTENjQkZjNjI1eFNsTFdLMTBEaGdWTm9SLURSLXZOQ1lvSC1xUEJ6aXUwd3dvLXR3RGhzZmYyLXVOTV9SQ3NnMDRLMTRQbjB3elBTZjN5dXFDQW84M0dpOWp6Wmt1NGpKcWQzY0M3WnV5TUMxM3JHc0JhdmItdw?oc=5",
+      "title": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies - Bloomberg.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-23T01:13:00+00:00",
+      "fetched": "2026-12-23T02:23:43.755670+00:00",
+      "alerted_at": "2026-12-23T02:24:10.625857+00:00"
     }
   ]
 }
