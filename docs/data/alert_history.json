@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:33:39.709109+00:00",
+  "updated_at": "2026-12-23T16:24:04.447362+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1328,6 +1328,17 @@
       "published": "2026-12-23T14:49:00+00:00",
       "fetched": "2026-12-23T15:33:39.709109+00:00",
       "alerted_at": "2026-12-23T15:34:13.873681+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00QUxOdUlUWThkSmZDcFpYVFZzRHc4Z3JqLVZEZUFPX0RBNEl5X1d1LVBnSjZVaDdwRnpXUHZRU2J5cXVtSS1PaElpS1B4a2c1cmlUNG12dlZCLWR0S2ZQWEw3bVphRmRZYTh2Q2t2cmtBWGRXVHc?oc=5",
+      "title": "Wall Street Banks Turn Bearish on 2027 Oil Prices as Gulf Output Surge May Push Brent Toward $70 - BigGo Finance",
+      "markets": [
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-23T15:25:00+00:00",
+      "fetched": "2026-12-23T16:24:04.447362+00:00",
+      "alerted_at": "2026-12-23T16:24:40.357944+00:00"
     }
   ]
 }
