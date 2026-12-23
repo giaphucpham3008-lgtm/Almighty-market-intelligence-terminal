@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:58:49.185875+00:00",
+  "updated_at": "2026-12-23T14:51:51.957037+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1272,6 +1272,40 @@
       "published": "2026-12-23T13:10:42+00:00",
       "fetched": "2026-12-23T13:58:49.185875+00:00",
       "alerted_at": "2026-12-23T13:59:16.964021+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html",
+      "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-23T14:00:00+00:00",
+      "fetched": "2026-12-23T14:51:51.957037+00:00",
+      "alerted_at": "2026-12-23T14:52:21.981459+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
+      "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
+      "markets": [
+        "crypto",
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-23T13:53:40+00:00",
+      "fetched": "2026-12-23T14:51:51.957037+00:00",
+      "alerted_at": "2026-12-23T14:52:21.981459+00:00"
+    },
+    {
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
+      "title": "Gold Slips as PCE Inflation Lands Above Expectations",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-23T14:25:00+00:00",
+      "fetched": "2026-12-23T14:51:51.957037+00:00",
+      "alerted_at": "2026-12-23T14:52:21.981459+00:00"
     }
   ]
 }
