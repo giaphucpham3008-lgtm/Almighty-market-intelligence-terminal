@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:14:58.825992+00:00",
+  "updated_at": "2026-12-23T19:14:37.743561+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1349,6 +1349,16 @@
       "published": "2026-12-23T16:59:00+00:00",
       "fetched": "2026-12-23T17:22:19.618506+00:00",
       "alerted_at": "2026-12-23T17:22:49.364815+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObFduV3pfMWVrc2kwdDFObGdDNTZOVGV6YU16bGZGNl9kMFdXYVd6NnE2Y2VNNVcteFU0OHRTTElKNnZxVkgtelpqNmNia0hfU3BMYTZwcjBsaWxzeG8zczg0dUhoWXRYamtNSnNyNFlFOWk3cjEyZ2hIVWNjd0JYVkZB?oc=5",
+      "title": "Strait of Hormuz Latest News Update: Rubio Says War Not Close to Ending as Iran Tightens Grip on Key Waterway - International Business Times Australia",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-23T03:15:30+00:00",
+      "fetched": "2026-12-23T19:14:37.743561+00:00",
+      "alerted_at": "2026-12-23T19:15:06.198349+00:00"
     }
   ]
 }
