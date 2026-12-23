@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:17:44.287641+00:00",
+  "updated_at": "2026-12-23T11:58:03.092500+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1195,6 +1195,18 @@
       "published": "2026-12-23T03:23:39+00:00",
       "fetched": "2026-12-23T11:17:44.287641+00:00",
       "alerted_at": "2026-12-23T11:18:11.143388+00:00"
+    },
+    {
+      "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-ahead-of-key-inflation-data-nvda-pltr-ant-csco-in-focus/cNdKle0Raef?.tsrc=rss",
+      "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-23T11:08:50+00:00",
+      "fetched": "2026-12-23T11:58:03.092500+00:00",
+      "alerted_at": "2026-12-23T11:58:34.757352+00:00"
     }
   ]
 }
