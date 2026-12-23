@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:23:43.755670+00:00",
+  "updated_at": "2026-12-23T03:20:16.823896+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1084,6 +1084,16 @@
       "published": "2026-12-23T01:13:00+00:00",
       "fetched": "2026-12-23T02:23:43.755670+00:00",
       "alerted_at": "2026-12-23T02:24:10.625857+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU1IyNElXUkRyemNwbWpXX0JPVHAxb2dYU1kydDhxQ3JfUjhwYmV4RndfZUhnSlZiNHA4ZVhCYU9MeTgyNm9PRkRZRXE0UW1pam1JVm1tUlM5VmFiYlZzWFFlSTlfaXhCSzl5a1NPRTVqc19NWDZ5N3NvUUdxbzFIZGxhc0xEV0dx?oc=5",
+      "title": "Altcoin Selloff Warning After 204% Jump in Deposit Address Count - CryptoRank",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2026-12-22T21:03:39+00:00",
+      "fetched": "2026-12-23T03:20:16.823896+00:00",
+      "alerted_at": "2026-12-23T03:20:52.829349+00:00"
     }
   ]
 }
