@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:06:44.949911+00:00",
+  "updated_at": "2026-12-23T08:55:52.105100+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1126,6 +1126,29 @@
       "published": "2026-12-22T21:00:00+00:00",
       "fetched": "2026-12-23T08:06:44.949911+00:00",
       "alerted_at": "2026-12-23T08:07:09.177998+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/pce-to-reinforce-dollar-g10-advantage-3-min-mliv-video",
+      "title": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-23T08:34:28+00:00",
+      "fetched": "2026-12-23T08:55:52.105100+00:00",
+      "alerted_at": "2026-12-23T08:56:24.335074+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
+      "title": "European Gas Fluctuates",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-23T08:13:43+00:00",
+      "fetched": "2026-12-23T08:55:52.105100+00:00",
+      "alerted_at": "2026-12-23T08:56:24.335074+00:00"
     }
   ]
 }
