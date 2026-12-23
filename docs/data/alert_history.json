@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:51:51.957037+00:00",
+  "updated_at": "2026-12-23T15:33:39.709109+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1306,6 +1306,28 @@
       "published": "2026-12-23T14:25:00+00:00",
       "fetched": "2026-12-23T14:51:51.957037+00:00",
       "alerted_at": "2026-12-23T14:52:21.981459+00:00"
+    },
+    {
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+      "title": "Stock Market Today: Stocks Advance After Trump Casts Uncertainty Over Chip Bill",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-23T09:52:56+00:00",
+      "fetched": "2026-12-23T15:33:39.709109+00:00",
+      "alerted_at": "2026-12-23T15:34:13.873681+00:00"
+    },
+    {
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_markets_main",
+      "title": "Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-23T14:49:00+00:00",
+      "fetched": "2026-12-23T15:33:39.709109+00:00",
+      "alerted_at": "2026-12-23T15:34:13.873681+00:00"
     }
   ]
 }
