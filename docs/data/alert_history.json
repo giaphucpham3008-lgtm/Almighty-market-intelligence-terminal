@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:09:51.326464+00:00",
+  "updated_at": "2026-12-23T06:03:31.584143+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1106,6 +1106,16 @@
       "published": "2026-12-22T07:46:53+00:00",
       "fetched": "2026-12-23T04:13:17.269267+00:00",
       "alerted_at": "2026-12-23T04:13:48.587159+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2lBMUJxaG5WOHltNVNFeVFCNjhVbHlqWk1kYk53VTVlT3BkcHdvR3VxV01mX1JmbWNzNVl0YlVyanBRU1ZBeTZVcmZRbFg4UkFyU2R1dEtEa0hwUWJvYVRKMkNEUGtoMklYSGZvWENVbTdMVTNVaHRBRlBtX3pLLWllNkZkVUItVVZEY29uazZzWVBzdzMxLXp0VUF6N2hXLTgybEROY25sdFVTTHJ2QWd2d2N6RWVnZEE?oc=5",
+      "title": "Oil climbs as tanker attacks escalate near Strait of Hormuz - Irish Independent",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-23T05:30:00+00:00",
+      "fetched": "2026-12-23T06:03:31.584143+00:00",
+      "alerted_at": "2026-12-23T06:04:05.856608+00:00"
     }
   ]
 }
