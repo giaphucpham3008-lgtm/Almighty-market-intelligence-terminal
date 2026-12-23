@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:54:53.977396+00:00",
+  "updated_at": "2026-12-23T13:58:49.185875+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1218,6 +1218,60 @@
       "published": "2026-12-23T12:11:08+00:00",
       "fetched": "2026-12-23T12:54:53.977396+00:00",
       "alerted_at": "2026-12-23T12:55:23.540226+00:00"
+    },
+    {
+      "url": "https://247wallst.com/investing/2026/12/23/we-told-you-to-sell-exxon-the-stock-kept-climbing-buy-sell-or-hold-now/?.tsrc=rss",
+      "title": "We Told You to Sell Exxon. The Stock Kept Climbing. Buy, Sell or Hold Now?",
+      "markets": [
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-23T13:07:54+00:00",
+      "fetched": "2026-12-23T13:58:49.185875+00:00",
+      "alerted_at": "2026-12-23T13:59:16.964021+00:00"
+    },
+    {
+      "url": "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially/?.tsrc=rss",
+      "title": "Trump Says the China Chip Bill Could Send Chip Stocks “Down Very Substantially.”",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-23T13:33:15+00:00",
+      "fetched": "2026-12-23T13:58:49.185875+00:00",
+      "alerted_at": "2026-12-23T13:59:16.964021+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
+      "title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-23T13:22:28+00:00",
+      "fetched": "2026-12-23T13:58:49.185875+00:00",
+      "alerted_at": "2026-12-23T13:59:16.964021+00:00"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-23T13:58:37+00:00",
+      "fetched": "2026-12-23T13:58:49.185875+00:00",
+      "alerted_at": "2026-12-23T13:59:16.964021+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131042716.html?.tsrc=rss",
+      "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-23T13:10:42+00:00",
+      "fetched": "2026-12-23T13:58:49.185875+00:00",
+      "alerted_at": "2026-12-23T13:59:16.964021+00:00"
     }
   ]
 }
