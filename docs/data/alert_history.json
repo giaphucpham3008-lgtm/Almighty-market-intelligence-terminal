@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:21:36.678871+00:00",
+  "updated_at": "2026-12-24T07:36:45.624298+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1493,6 +1493,17 @@
       "published": "2026-12-24T05:17:28+00:00",
       "fetched": "2026-12-24T06:21:36.678871+00:00",
       "alerted_at": "2026-12-24T06:22:09.404069+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/diverging-outlooks-for-european-equities-in-2027-video",
+      "title": "Diverging Outlooks for European Equities in 2027",
+      "markets": [
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-24T06:40:41+00:00",
+      "fetched": "2026-12-24T07:36:45.624298+00:00",
+      "alerted_at": "2026-12-24T07:37:11.570094+00:00"
     }
   ]
 }
