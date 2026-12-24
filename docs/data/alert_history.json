@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:59:20.274408+00:00",
+  "updated_at": "2026-12-24T12:54:17.697758+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1504,6 +1504,16 @@
       "published": "2026-12-24T06:40:41+00:00",
       "fetched": "2026-12-24T07:36:45.624298+00:00",
       "alerted_at": "2026-12-24T07:37:11.570094+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/video/why-crash-worst-time-crypto-120000744.html?.tsrc=rss",
+      "title": "Why the crash is the worst time to give up on crypto: Fmr CFTC Chair",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2026-12-24T12:00:00+00:00",
+      "fetched": "2026-12-24T12:54:17.697758+00:00",
+      "alerted_at": "2026-12-24T12:54:48.667617+00:00"
     }
   ]
 }
