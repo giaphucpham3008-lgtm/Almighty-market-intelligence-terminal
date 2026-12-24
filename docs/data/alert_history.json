@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:01:34.066314+00:00",
+  "updated_at": "2026-12-24T01:59:38.851459+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1452,6 +1452,17 @@
       "published": "2026-12-24T00:15:08+00:00",
       "fetched": "2026-12-24T01:01:34.066314+00:00",
       "alerted_at": "2026-12-24T01:02:00.539144+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-bearish-outlook-202912872.html?.tsrc=rss",
+      "title": "XRP Price Prediction: Bearish Outlook Persists After Rejected Climb Above $0.80",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-23T20:29:12+00:00",
+      "fetched": "2026-12-24T01:59:38.851459+00:00",
+      "alerted_at": "2026-12-24T02:00:14.458007+00:00"
     }
   ]
 }
