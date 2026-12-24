@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:06:20.862195+00:00",
+  "updated_at": "2026-12-24T01:01:34.066314+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1441,6 +1441,17 @@
       "published": "2026-12-23T22:25:11+00:00",
       "fetched": "2026-12-23T23:23:45.438903+00:00",
       "alerted_at": "2026-12-23T23:24:20.761634+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-linked-rising-rate-001508568.html?.tsrc=rss",
+      "title": "3 Stocks Linked To Rising Rate Demand For Short Term Bond ETFs",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-24T00:15:08+00:00",
+      "fetched": "2026-12-24T01:01:34.066314+00:00",
+      "alerted_at": "2026-12-24T01:02:00.539144+00:00"
     }
   ]
 }
