@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:20:00.093043+00:00",
+  "updated_at": "2026-12-24T17:06:39.601782+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1547,6 +1547,16 @@
       "published": "2026-12-24T13:08:45+00:00",
       "fetched": "2026-12-24T13:58:38.406025+00:00",
       "alerted_at": "2026-12-24T13:59:10.600425+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3BsUDJ6TjlhVk1ZbFgxMmlpRUdLdFpCYlE0TkVzTWxhYlZ6cFdUN0RzYTFvTnAta0hzbjR5WG1rRVZvOHZ5NUcybjM1NTJ0VEdqdGxEc0ZQNWtDZnU2SW43LTlDR3FxSWxodFNIMlhZWll1Z2taVTRJNHhwY3UzY2s4MHRxV2RmWE9VQU05MUc4VUhCbXlwS3Z3T2owNjI1LUVYcFZDSWhNYlk1UGxCeGdlbjJjcExYWWV1aUxUdTh3cGZMSldFa3N6dw?oc=5",
+      "title": "The Brewing Turf War In Crypto Regulation (CoinDesk TV) (Video) - Legal 500",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2026-12-24T00:57:00+00:00",
+      "fetched": "2026-12-24T17:06:39.601782+00:00",
+      "alerted_at": "2026-12-24T17:07:07.378457+00:00"
     }
   ]
 }
