@@ -1,23 +1,585 @@
 {
-  "last_updated": "2026-12-24T01:59:38.851459+00:00",
+  "last_updated": "2026-12-24T02:51:10.782591+00:00",
   "timezone": "Australia/Sydney",
   "articles": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action - Reuters",
-      "summary": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action Reuters",
-      "source": "Reuters Energy",
+      "url": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot?.tsrc=rss",
+      "title": "Nvidia stumbled in China; now Intel wants its spot",
+      "summary": "Intel already has big buyers interested. One production figure shows how hard the job could be to fill.",
+      "source": "Yahoo Finance US Mega-cap Stocks",
       "sources": [
+        "Yahoo Finance US Mega-cap Stocks"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance US Mega-cap Stocks",
+          "url": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot?.tsrc=rss"
+        }
+      ],
+      "published": "2026-12-24T02:37:00+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 15,
+      "impact_reasons": [
+        "No strong urgency keywords detected"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/?.tsrc=rss",
+      "title": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+      "summary": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could have made money by morning.",
+      "source": "Yahoo Finance US Indices",
+      "sources": [
+        "Yahoo Finance US Indices"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance US Indices",
+          "url": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/?.tsrc=rss"
+        }
+      ],
+      "published": "2026-12-24T02:36:51+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 23,
+      "impact_reasons": [
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/?.tsrc=rss",
+      "title": "Here's Where Nvidia Will Be by 2030",
+      "summary": "Nvidia's business could triple to quadruple if its projection is right.",
+      "source": "Yahoo Finance US Mega-cap Stocks",
+      "sources": [
+        "Yahoo Finance US Mega-cap Stocks"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance US Mega-cap Stocks",
+          "url": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/?.tsrc=rss"
+        }
+      ],
+      "published": "2026-12-24T02:35:01+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 15,
+      "impact_reasons": [
+        "No strong urgency keywords detected"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/india-stock-turnover-trails-record-as-retail-investors-stay-wary",
+      "title": "India Stock Turnover Trails Record as Retail Investors Stay Wary",
+      "summary": "Retail investors have been using rallies to take profits in their favored mid- and small-cap stocks.",
+      "source": "Bloomberg Markets",
+      "sources": [
+        "Bloomberg Markets"
+      ],
+      "source_links": [
+        {
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/india-stock-turnover-trails-record-as-retail-investors-stay-wary"
+        }
+      ],
+      "published": "2026-12-24T02:34:18+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "stocks"
+      ],
+      "impact": "medium",
+      "impact_score": 51,
+      "impact_reasons": [
+        "Geopolitical or systemic risk event",
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 51/100 (medium)\nImpact factors: Geopolitical or systemic risk event, Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://finance.yahoo.com/energy/articles/oil-holds-losses-traders-weigh-023224747.html?.tsrc=rss",
+      "title": "Oil holds losses as traders weigh Middle East risks against resilient supply",
+      "summary": "Investing.com-- Oil prices were little changed in Asian trading Thursday after falling more than 3% in the previous session, as investors weighed persistent concerns over shipping security in the Middle East against signs that crude flows through the Strait of Hormuz remained resilient.",
+      "source": "Yahoo Finance Gold and Oil",
+      "sources": [
+        "Yahoo Finance Gold and Oil",
+        "Investing.com Commodities"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance Gold and Oil",
+          "url": "https://finance.yahoo.com/energy/articles/oil-holds-losses-traders-weigh-023224747.html?.tsrc=rss"
+        },
+        {
+          "source": "Investing.com Commodities",
+          "url": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605"
+        }
+      ],
+      "published": "2026-12-24T02:32:24+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "oil"
+      ],
+      "impact": "medium",
+      "impact_score": 45,
+      "impact_reasons": [
+        "Potential supply or policy shock",
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Bullish",
+      "sentiment_score": 2,
+      "sentiment_reason": "oil: strait of hormuz",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 45/100 (medium)\nImpact factors: Potential supply or policy shock, Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: The reported development may support prices in the affected market. Confirmation is needed from price action and related markets.\nBearish scenario: The initial positive interpretation may fade if follow-through is absent, positioning is crowded, or new information contradicts the headline.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.investing.com/news/economy-news/openai-resumes-internal-experiment-after-agent-incident-5103628",
+      "title": "OpenAI resumes internal experiment after agent incident",
+      "summary": "",
+      "source": "Investing.com Economy",
+      "sources": [
+        "Investing.com Economy"
+      ],
+      "source_links": [
+        {
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/openai-resumes-internal-experiment-after-agent-incident-5103628"
+        }
+      ],
+      "published": "2026-12-24T02:30:25+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 15,
+      "impact_reasons": [
+        "No strong urgency keywords detected"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+      "title": "Gold Falls; Prices May Remain Weighed by Elevated Yields",
+      "summary": "Gold edged lower in thin pre-holiday trading. Tighter monetary policy across major economies could keep global yields elevated and continue to favor interest-bearing assets over gold, Kudo.com said.",
+      "source": "WSJ Markets (Dow Jones)",
+      "sources": [
+        "WSJ Markets (Dow Jones)"
+      ],
+      "source_links": [
+        {
+          "source": "WSJ Markets (Dow Jones)",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main"
+        }
+      ],
+      "published": "2026-12-24T02:29:00+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold"
+      ],
+      "impact": "low",
+      "impact_score": 23,
+      "impact_reasons": [
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Bearish",
+      "sentiment_score": -3,
+      "sentiment_reason": "gold: gold falls",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: gold. Verify the underlying facts and compare with market expectations.\nBullish scenario: The negative headline may already be priced in; a reversal is possible if follow-up details are less severe than feared.\nBearish scenario: If the development is confirmed and spreads into related markets, downside pressure may persist.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026/12/23/why-united-states-antimony-stock-wilted-on-wedensday/?.tsrc=rss",
+      "title": "Why United States Antimony Stock Wilted on Wedensday",
+      "summary": "The stock moved along with developments in the latest U.S. and China trade discussions.",
+      "source": "Yahoo Finance US Mega-cap Stocks",
+      "sources": [
+        "Yahoo Finance US Mega-cap Stocks"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance US Mega-cap Stocks",
+          "url": "https://www.fool.com/investing/2026/12/23/why-united-states-antimony-stock-wilted-on-wedensday/?.tsrc=rss"
+        }
+      ],
+      "published": "2026-12-24T02:25:58+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 15,
+      "impact_reasons": [
+        "No strong urgency keywords detected"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.investing.com/news/economy-news/china-says-us-violated-wto-obligations-in-annual-compliance-report-5103612",
+      "title": "China says US violated WTO obligations in annual compliance report",
+      "summary": "",
+      "source": "Investing.com Economy",
+      "sources": [
+        "Investing.com Economy"
+      ],
+      "source_links": [
+        {
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/china-says-us-violated-wto-obligations-in-annual-compliance-report-5103612"
+        }
+      ],
+      "published": "2026-12-24T02:24:20+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 15,
+      "impact_reasons": [
+        "No strong urgency keywords detected"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/how-rare-could-owning-one-whole-bitcoin-eventually-become/?.tsrc=rss",
+      "title": "How Rare Could Owning One Whole Bitcoin Eventually Become?",
+      "summary": "Bitcoin has slid far from its highs, yet a halving, a government reserve, and corporate vaults keep pulling coins off the market. Who will actually be able to hold a whole one, and what would have to happen first?",
+      "source": "Yahoo Finance Crypto",
+      "sources": [
+        "Yahoo Finance Crypto"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance Crypto",
+          "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/how-rare-could-owning-one-whole-bitcoin-eventually-become/?.tsrc=rss"
+        }
+      ],
+      "published": "2026-12-24T02:23:11+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "crypto"
+      ],
+      "impact": "low",
+      "impact_score": 23,
+      "impact_reasons": [
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html?.tsrc=rss",
+      "title": "Asian stocks track Wall Street higher as tech enjoys bounce",
+      "summary": "Asian stocks rose Thursday, tracking a rally across Wall Street as Donald Trump weighs using his veto on a bipartisan chip export bill that has sparked threats of retaliation from China and fanned fears of a trade war.With the fragile truce with China in mind, Trump said Tuesday he was still deciding whether to veto the legislation.",
+      "source": "Yahoo Finance US Indices",
+      "sources": [
+        "Yahoo Finance US Indices"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance US Indices",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html?.tsrc=rss"
+        }
+      ],
+      "published": "2026-12-24T02:20:51+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "crypto",
+        "stocks"
+      ],
+      "impact": "medium",
+      "impact_score": 51,
+      "impact_reasons": [
+        "Geopolitical or systemic risk event",
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 51/100 (medium)\nImpact factors: Geopolitical or systemic risk event, Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+      "title": "US, China trade truce lends Christmas lift to stocks",
+      "summary": "",
+      "source": "Investing.com Economy",
+      "sources": [
+        "Investing.com Economy"
+      ],
+      "source_links": [
+        {
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603"
+        }
+      ],
+      "published": "2026-12-24T02:18:53+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 23,
+      "impact_reasons": [
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/bok-relocation-plan-prompts-head-shaving-protest-video",
+      "title": "BOK Relocation Plan Prompts Head-Shaving Protest",
+      "summary": "The Bank of Korea’s union held a head-shaving demonstration and is considering a strike vote to protest the government’s plans to move the central bank away from Seoul. Bloomberg's Denny Thomas says the government appears committed to following through with the central bank's relocation. (Source: Bloomberg)",
+      "source": "Bloomberg Economics",
+      "sources": [
+        "Bloomberg Economics"
+      ],
+      "source_links": [
+        {
+          "source": "Bloomberg Economics",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bok-relocation-plan-prompts-head-shaving-protest-video"
+        }
+      ],
+      "published": "2026-12-24T02:17:34+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 15,
+      "impact_reasons": [
+        "No strong urgency keywords detected"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/?.tsrc=rss",
+      "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
+      "summary": "The biggest payoff from reusing Starship may ultimately come from how often SpaceX can fly it.",
+      "source": "Yahoo Finance US Indices",
+      "sources": [
+        "Yahoo Finance US Indices"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance US Indices",
+          "url": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/?.tsrc=rss"
+        }
+      ],
+      "published": "2026-12-24T02:13:02+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 15,
+      "impact_reasons": [
+        "No strong urgency keywords detected"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I?.tsrc=rss",
+      "title": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
+      "summary": "Piper Sandler’s Chief Market Technician Craig Johnson cited a heavy concentration in technology, the recent rout in the semiconductor sector, slower earnings growth, and further rate hikes from the Federal Reserve as reasons for his bearish stance.",
+      "source": "Yahoo Finance US Mega-cap Stocks",
+      "sources": [
+        "Yahoo Finance US Mega-cap Stocks"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance US Mega-cap Stocks",
+          "url": "https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I?.tsrc=rss"
+        }
+      ],
+      "published": "2026-12-24T02:11:11+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 23,
+      "impact_reasons": [
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Bearish",
+      "sentiment_score": -2,
+      "sentiment_reason": "gold: rate hike; stocks: rate hike",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: gold, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: The negative headline may already be priced in; a reversal is possible if follow-up details are less severe than feared.\nBearish scenario: If the development is confirmed and spreads into related markets, downside pressure may persist.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://247wallst.com/personal-finance/social-security/2026/12/23/he-leases-his-ranch-near-cheyenne-for-70-years-at-64-as-data-center-builders-bid-up-pasture-then-sells-the-herd-one-line-on-his-tax-return-decides-whether-social-security-keeps-paying/?.tsrc=rss",
+      "title": "He Leases His Ranch Near Cheyenne for 70 Years at 64 as Data Center Builders Bid Up Pasture, Then Sells the Herd. One Line on His Tax Return Decides Whether Social Security Keeps Paying",
+      "summary": "A Wyoming rancher sells his herd for a $300,000 profit, then files for Social Security a month later. Data center money is reshaping his land, but a quirky rule about how the government counts his months of retirement could save or sink his first-year checks.",
+      "source": "Yahoo Finance US Mega-cap Stocks",
+      "sources": [
+        "Yahoo Finance US Mega-cap Stocks"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance US Mega-cap Stocks",
+          "url": "https://247wallst.com/personal-finance/social-security/2026/12/23/he-leases-his-ranch-near-cheyenne-for-70-years-at-64-as-data-center-builders-bid-up-pasture-then-sells-the-herd-one-line-on-his-tax-return-decides-whether-social-security-keeps-paying/?.tsrc=rss"
+        }
+      ],
+      "published": "2026-12-24T02:02:51+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "crypto"
+      ],
+      "impact": "low",
+      "impact_score": 23,
+      "impact_reasons": [
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711?mod=pls_whats_news_us_business_f",
+      "title": "The Benefits of Private Jet Travel Are Obvious—the Safety Records Aren’t",
+      "summary": "Even the most conscientious customers are left to rely on sometimes unreliable claims from operators, charter brokers and for-profit inspection firms.",
+      "source": "WSJ Business (Dow Jones)",
+      "sources": [
+        "WSJ Business (Dow Jones)"
+      ],
+      "source_links": [
+        {
+          "source": "WSJ Business (Dow Jones)",
+          "url": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711?mod=pls_whats_news_us_business_f"
+        }
+      ],
+      "published": "2026-12-24T02:00:00+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 15,
+      "impact_reasons": [
+        "No strong urgency keywords detected"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+      "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
+      "summary": "Oil prices were mixed in holiday-thinned trade. Prices have been easing after President Trump signaled that the U.S. doesn’t intend to escalate the conflict with Iran, XS.com said.",
+      "source": "WSJ Markets (Dow Jones)",
+      "sources": [
+        "WSJ Markets (Dow Jones)"
+      ],
+      "source_links": [
+        {
+          "source": "WSJ Markets (Dow Jones)",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main"
+        }
+      ],
+      "published": "2026-12-24T01:58:00+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "oil"
+      ],
+      "impact": "low",
+      "impact_score": 23,
+      "impact_reasons": [
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+      "summary": "",
+      "source": "Investing.com Commodities",
+      "sources": [
+        "Investing.com Commodities",
         "Reuters Energy"
       ],
       "source_links": [
+        {
+          "source": "Investing.com Commodities",
+          "url": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601"
+        },
         {
           "source": "Reuters Energy",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
         }
       ],
-      "published": "2026-12-24T01:52:47+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
+      "published": "2026-12-24T01:54:21+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
       "markets": [
         "oil"
       ],
@@ -587,6 +1149,38 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 43/100 (medium)\nImpact factors: Geopolitical or systemic risk event\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
+      "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+      "title": "Is this the end for Nvidia in China?",
+      "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+      "source": "Financial Times Global Economy",
+      "sources": [
+        "Financial Times Global Economy"
+      ],
+      "source_links": [
+        {
+          "source": "Financial Times Global Economy",
+          "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1"
+        }
+      ],
+      "published": "2026-12-24T01:04:15+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 15,
+      "impact_reasons": [
+        "No strong urgency keywords detected"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbWVCbWRoN1lIOVFtaVV3RVF5b290bU9EUXlCbXlPY1pZUEZjY2l4MUpfQXpzT0l1c05GbnF6S2xnTm9Pd1J2SlNkX2NibXpuUUxvQXRETWExRnA2TllDUXYtTG94NlFTZGtldkltdkRraDRSX1gyQ3dUa0dtU0dqRm1US3hIaUZDbnJtZ1loS3MzNkZicnVValF2ajJxS3M?oc=5",
       "title": "What Apple’s Stock Ascendancy Signals for AI Devices - The Information",
       "summary": "What Apple’s Stock Ascendancy Signals for AI Devices The Information",
@@ -891,6 +1485,38 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "source": "MarketWatch Top Stories (Dow Jones)",
+      "sources": [
+        "MarketWatch Top Stories (Dow Jones)"
+      ],
+      "source_links": [
+        {
+          "source": "MarketWatch Top Stories (Dow Jones)",
+          "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+        }
+      ],
+      "published": "2026-12-24T00:45:00+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "impact": "medium",
+      "impact_score": 43,
+      "impact_reasons": [
+        "Geopolitical or systemic risk event"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 43/100 (medium)\nImpact factors: Geopolitical or systemic risk event\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
       "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
       "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
       "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
@@ -952,6 +1578,42 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
+      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+      "summary": "",
+      "source": "Investing.com Economy",
+      "sources": [
+        "Investing.com Economy",
+        "Reuters Business"
+      ],
+      "source_links": [
+        {
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071"
+        },
+        {
+          "source": "Reuters Business",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
+        }
+      ],
+      "published": "2026-12-24T00:36:45+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 27,
+      "impact_reasons": [
+        "Macro, rates or financial-stability relevance"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 27/100 (low)\nImpact factors: Macro, rates or financial-stability relevance\nCatalyst: Potential catalyst for: gold, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
       "url": "https://www.investing.com/news/economy-news/japans-key-services-inflation-stays-elevated-in-november-5103460",
       "title": "Japan’s key services inflation stays elevated in November",
       "summary": "",
@@ -983,39 +1645,39 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 27/100 (low)\nImpact factors: Macro, rates or financial-stability relevance\nCatalyst: Potential catalyst for: gold, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQV3lIQ0V2SXRDTXhubVlBdms1RDdRamZBQ20wbGwwTklndVZaNlpubS1CdXZGU0ktdE9TcExDNnUzOE9FbmJwSnA0Yk1lcGJFOHoxa2wwcDVmUDlrbU5VWGg3RXJLa1pRUDZTc1A2ci05WEstT1NsLU1WOV9ZMHpvSVRwUEpldi10cnRXdzQ3RXJsTzZIbEs2UmNhaGdxVE5DR0RLYmFUbm9MZkZrWTR0bnlyQmhTRUw2N1VUNGozbkVWaUk2NE54MjIwYWU4OWNlUU1Uc184NFdqSFdQWGl4dkMwNWxhUnc?oc=5",
-      "title": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View? - The Globe and Mail",
-      "summary": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View? The Globe and Mail",
-      "source": "Altcoins and Token Markets",
+      "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
+      "summary": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia. Is another sell-off coming, or is this a buying opportunity?",
+      "source": "Yahoo Finance US Mega-cap Stocks",
       "sources": [
-        "Altcoins and Token Markets",
-        "Yahoo Finance Crypto"
+        "Yahoo Finance US Mega-cap Stocks",
+        "US Mega-cap Company News"
       ],
       "source_links": [
         {
-          "source": "Altcoins and Token Markets",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQV3lIQ0V2SXRDTXhubVlBdms1RDdRamZBQ20wbGwwTklndVZaNlpubS1CdXZGU0ktdE9TcExDNnUzOE9FbmJwSnA0Yk1lcGJFOHoxa2wwcDVmUDlrbU5VWGg3RXJLa1pRUDZTc1A2ci05WEstT1NsLU1WOV9ZMHpvSVRwUEpldi10cnRXdzQ3RXJsTzZIbEs2UmNhaGdxVE5DR0RLYmFUbm9MZkZrWTR0bnlyQmhTRUw2N1VUNGozbkVWaUk2NE54MjIwYWU4OWNlUU1Uc184NFdqSFdQWGl4dkMwNWxhUnc?oc=5"
+          "source": "Yahoo Finance US Mega-cap Stocks",
+          "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
         },
         {
-          "source": "Yahoo Finance Crypto",
-          "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/charles-schwab-calls-xrp-a-show-me-story-what-would-change-its-view/?.tsrc=rss"
+          "source": "US Mega-cap Company News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFVwWEs4RGVqbTBqNHRzbEFTSHRvc0JNa1ZuZ2pRcXRVSEQ5RmdZUHZxRkpUZC1OeER5UlRrYVBELURKbURpVGszYjNQT1M5MXR0YllRb1BLQnB6d1phR1VHRW45Y3A2eGxXSm9PSV9GX0ZhNjVXQm5KWGV5UU00dlZxX1RhVm9RNjlHbDVRR19OTGZMY29IbWltMA?oc=5"
         }
       ],
-      "published": "2026-12-24T00:32:25+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
+      "published": "2026-12-24T00:31:33+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
       "markets": [
-        "crypto"
+        "stocks"
       ],
       "impact": "low",
-      "impact_score": 23,
+      "impact_score": 31,
       "impact_reasons": [
-        "Directly mentions a tracked market"
+        "Large market move or extreme-price language"
       ],
       "sentiment": "Neutral",
       "sentiment_score": 0,
       "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
       "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 31/100 (low)\nImpact factors: Large market move or extreme-price language\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://www.fool.com/investing/2026/12/23/why-hub-group-stock-dived-by-almost-12-today/?.tsrc=rss",
@@ -1046,41 +1708,6 @@
       "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
       "sentiment_confidence": "Low",
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFVwWEs4RGVqbTBqNHRzbEFTSHRvc0JNa1ZuZ2pRcXRVSEQ5RmdZUHZxRkpUZC1OeER5UlRrYVBELURKbURpVGszYjNQT1M5MXR0YllRb1BLQnB6d1phR1VHRW45Y3A2eGxXSm9PSV9GX0ZhNjVXQm5KWGV5UU00dlZxX1RhVm9RNjlHbDVRR19OTGZMY29IbWltMA?oc=5",
-      "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia - Yahoo Finance",
-      "summary": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia Yahoo Finance",
-      "source": "US Mega-cap Company News",
-      "sources": [
-        "US Mega-cap Company News",
-        "Yahoo Finance US Mega-cap Stocks"
-      ],
-      "source_links": [
-        {
-          "source": "US Mega-cap Company News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFVwWEs4RGVqbTBqNHRzbEFTSHRvc0JNa1ZuZ2pRcXRVSEQ5RmdZUHZxRkpUZC1OeER5UlRrYVBELURKbURpVGszYjNQT1M5MXR0YllRb1BLQnB6d1phR1VHRW45Y3A2eGxXSm9PSV9GX0ZhNjVXQm5KWGV5UU00dlZxX1RhVm9RNjlHbDVRR19OTGZMY29IbWltMA?oc=5"
-        },
-        {
-          "source": "Yahoo Finance US Mega-cap Stocks",
-          "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-        }
-      ],
-      "published": "2026-12-24T00:31:00+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
-      "markets": [
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 31,
-      "impact_reasons": [
-        "Large market move or extreme-price language"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 31/100 (low)\nImpact factors: Large market move or extreme-price language\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdTM5Q1Rxa25zMklwYXA1bHpjdzZLRXBaemVRcV9scHZlZEFsMnF0VE8yczBiQklXZHZRLVVQVDBGTi1jN0RnNEhnT3Z1Wmdnb2JSUEVVQzhoUU1LdzBoUFFfTWh0U2pWWFhxMklIVm1rT0hvRUQ3UXQ2RlIwVFNISHN6QllsNGxtRnNPbVViWWJCdWYzSFJNVWRIUmttd2lqNG5qTGd4d3BCaTg0ZEZZdlY2LVFJV1FHNmprZTlrbW1WbXpENVQzaGEwdHEyVFdJVUhDd21pNldlZw?oc=5",
@@ -1975,6 +2602,44 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 51/100 (medium)\nImpact factors: Geopolitical or systemic risk event, Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
+      "url": "https://www.investing.com/news/commodities-news/us-drivers-face-highest-prechristmas-fuel-prices-since-y2k-data-shows-5102859",
+      "title": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows",
+      "summary": "",
+      "source": "Investing.com Commodities",
+      "sources": [
+        "Investing.com Commodities",
+        "Reuters Business",
+        "Reuters Energy"
+      ],
+      "source_links": [
+        {
+          "source": "Investing.com Commodities",
+          "url": "https://www.investing.com/news/commodities-news/us-drivers-face-highest-prechristmas-fuel-prices-since-y2k-data-shows-5102859"
+        },
+        {
+          "source": "Reuters Business",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5"
+        }
+      ],
+      "published": "2026-12-23T23:48:58+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 15,
+      "impact_reasons": [
+        "No strong urgency keywords detected"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
       "url": "https://www.investing.com/news/commodities-news/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain-5102731",
       "title": "South America battles deadly floods as El Niño threatens more heavy rain",
       "summary": "",
@@ -2041,44 +2706,6 @@
       "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
       "sentiment_confidence": "Low",
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 51/100 (medium)\nImpact factors: Geopolitical or systemic risk event, Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5",
-      "title": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
-      "summary": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows Reuters",
-      "source": "Reuters Business",
-      "sources": [
-        "Reuters Business",
-        "Investing.com Commodities",
-        "Reuters Energy"
-      ],
-      "source_links": [
-        {
-          "source": "Reuters Business",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5"
-        },
-        {
-          "source": "Investing.com Commodities",
-          "url": "https://www.investing.com/news/commodities-news/us-drivers-face-highest-prechristmas-fuel-prices-since-y2k-data-shows-5102859"
-        }
-      ],
-      "published": "2026-12-23T23:43:20+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
-      "markets": [
-        "gold",
-        "oil",
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 15,
-      "impact_reasons": [
-        "No strong urgency keywords detected"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://www.investing.com/news/economy-news/monthly-us-inflation-slows-as-expected-in-november-5102424",
@@ -2795,6 +3422,41 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 51/100 (medium)\nImpact factors: Geopolitical or systemic risk event, Directly mentions a tracked market\nCatalyst: Potential catalyst for: gold. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+      "title": "Latest Oil Market News and Analysis for Dec. 24",
+      "summary": "Oil steadied — following a slump of more than 3% on Wednesday — as traders assessed threats to shipping in the Middle East and a US claim that crude shipments through the Strait of Hormuz remained robust.",
+      "source": "Bloomberg Markets",
+      "sources": [
+        "Bloomberg Markets"
+      ],
+      "source_links": [
+        {
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23"
+        }
+      ],
+      "published": "2026-12-23T23:10:41+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "oil"
+      ],
+      "impact": "medium",
+      "impact_score": 45,
+      "impact_reasons": [
+        "Potential supply or policy shock",
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Bullish",
+      "sentiment_score": 2,
+      "sentiment_reason": "oil: strait of hormuz",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 45/100 (medium)\nImpact factors: Potential supply or policy shock, Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: The reported development may support prices in the affected market. Confirmation is needed from price action and related markets.\nBearish scenario: The initial positive interpretation may fade if follow-through is absent, positioning is crowded, or new information contradicts the headline.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
       "url": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce?.tsrc=rss",
       "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
       "summary": "Key TakeawaysThe Dow Jones Industrial Average rose 0. 65% to 50,106.",
@@ -2856,26 +3518,26 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 51/100 (medium)\nImpact factors: Geopolitical or systemic risk event, Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaHJWQW5ha0FETjBwQ0NpRktUd0Y4OV92bjR0Nk8zRnpjRWdUd01qLXlQa250bEJMNmRvOW9PN3BCcDFHY1BTbkhnQ1VPSXJwbzlpbjc4Mi1GVm44dGYtTE9JRS1RV1NEbEZRMUROTlJMbE1kX2pHcVNVX0s4aUtqSmVlQ3lXdzEtQ01VZnRPYU4yMmRE?oc=5",
-      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - Yahoo Finance",
-      "summary": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order Yahoo Finance",
-      "source": "US Mega-cap Company News",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss",
+      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+      "summary": "On Dec. 23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.",
+      "source": "Yahoo Finance US Indices",
       "sources": [
-        "US Mega-cap Company News",
-        "Yahoo Finance US Indices"
+        "Yahoo Finance US Indices",
+        "US Mega-cap Company News"
       ],
       "source_links": [
         {
-          "source": "US Mega-cap Company News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaHJWQW5ha0FETjBwQ0NpRktUd0Y4OV92bjR0Nk8zRnpjRWdUd01qLXlQa250bEJMNmRvOW9PN3BCcDFHY1BTbkhnQ1VPSXJwbzlpbjc4Mi1GVm44dGYtTE9JRS1RV1NEbEZRMUROTlJMbE1kX2pHcVNVX0s4aUtqSmVlQ3lXdzEtQ01VZnRPYU4yMmRE?oc=5"
-        },
-        {
           "source": "Yahoo Finance US Indices",
           "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss"
+        },
+        {
+          "source": "US Mega-cap Company News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaHJWQW5ha0FETjBwQ0NpRktUd0Y4OV92bjR0Nk8zRnpjRWdUd01qLXlQa250bEJMNmRvOW9PN3BCcDFHY1BTbkhnQ1VPSXJwbzlpbjc4Mi1GVm44dGYtTE9JRS1RV1NEbEZRMUROTlJMbE1kX2pHcVNVX0s4aUtqSmVlQ3lXdzEtQ01VZnRPYU4yMmRE?oc=5"
         }
       ],
       "published": "2026-12-23T23:10:10+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
       "markets": [
         "stocks"
       ],
@@ -4028,26 +4690,26 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGVvVWJOa0I4dG5vU2s4WUxjQ09KYjVYM1YyeDAxbTBZZlo1UU5hb2xTbFFjeU12SXVQejZUSUJtc3lWNGNKVUxDeGVrUjBqbGU2d1g4NV96dzVKdnhmUjduUk1SN2thdVBmS1FHdnA5SmRYODVENjB3ZG1qcW9pdkxad2k4R1JGZ2JGVDlDOTBBRk95YzM1dDV0TVFUQWQzc3JXTkNKaFA1YUo5R1Z0THJNLUduRkpXZEM1Mw?oc=5",
-      "title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks - Nasdaq",
-      "summary": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks Nasdaq",
-      "source": "US Mega-cap Company News",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/?.tsrc=rss",
+      "title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+      "summary": "Shares climbed as the Starship full recovery and a fresh analyst upgrade kept the spotlight on reusability, today, Dec. 23, 2026.",
+      "source": "Yahoo Finance US Indices",
       "sources": [
-        "US Mega-cap Company News",
-        "Yahoo Finance US Indices"
+        "Yahoo Finance US Indices",
+        "US Mega-cap Company News"
       ],
       "source_links": [
         {
-          "source": "US Mega-cap Company News",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGVvVWJOa0I4dG5vU2s4WUxjQ09KYjVYM1YyeDAxbTBZZlo1UU5hb2xTbFFjeU12SXVQejZUSUJtc3lWNGNKVUxDeGVrUjBqbGU2d1g4NV96dzVKdnhmUjduUk1SN2thdVBmS1FHdnA5SmRYODVENjB3ZG1qcW9pdkxad2k4R1JGZ2JGVDlDOTBBRk95YzM1dDV0TVFUQWQzc3JXTkNKaFA1YUo5R1Z0THJNLUduRkpXZEM1Mw?oc=5"
-        },
-        {
           "source": "Yahoo Finance US Indices",
           "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/?.tsrc=rss"
+        },
+        {
+          "source": "US Mega-cap Company News",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGVvVWJOa0I4dG5vU2s4WUxjQ09KYjVYM1YyeDAxbTBZZlo1UU5hb2xTbFFjeU12SXVQejZUSUJtc3lWNGNKVUxDeGVrUjBqbGU2d1g4NV96dzVKdnhmUjduUk1SN2thdVBmS1FHdnA5SmRYODVENjB3ZG1qcW9pdkxad2k4R1JGZ2JGVDlDOTBBRk95YzM1dDV0TVFUQWQzc3JXTkNKaFA1YUo5R1Z0THJNLUduRkpXZEM1Mw?oc=5"
         }
       ],
       "published": "2026-12-23T22:29:00+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
       "markets": [
         "stocks"
       ],
@@ -4056,11 +4718,11 @@
       "impact_reasons": [
         "Directly mentions a tracked market"
       ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment": "Bullish",
+      "sentiment_score": 2,
+      "sentiment_reason": "stocks: upgrade",
       "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: The reported development may support prices in the affected market. Confirmation is needed from price action and related markets.\nBearish scenario: The initial positive interpretation may fade if follow-through is absent, positioning is crowded, or new information contradicts the headline.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/?.tsrc=rss",
@@ -4155,6 +4817,38 @@
       "sentiment_confidence": "Low",
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 65/100 (high)\nImpact factors: Major scheduled macro or policy catalyst, Macro, rates or financial-stability relevance, Directly mentions a tracked market\nCatalyst: Potential catalyst for: gold, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast",
       "alert_pending": false
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/fortescue-concludes-iron-ore-sales-negotiations-with-china",
+      "title": "Fortescue Strikes Deal to End Iron Ore Standoff With China",
+      "summary": "Fortescue Ltd. has struck a supply deal with China’s state-backed iron ore buyer, ending a monthslong standoff between the fourth-largest miner of the steelmaking staple and the biggest consumer.",
+      "source": "Bloomberg Markets",
+      "sources": [
+        "Bloomberg Markets"
+      ],
+      "source_links": [
+        {
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/fortescue-concludes-iron-ore-sales-negotiations-with-china"
+        }
+      ],
+      "published": "2026-12-23T22:24:15+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 15,
+      "impact_reasons": [
+        "No strong urgency keywords detected"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1BZU1JVZVNPSE12MmNMVkh5UXNaeTVMRDdYNzhVWHVjMVppTjJPamk0M25HRjRjVk84SldmS295cldXY3VQYVRteldwTlRRX2JScHU0Q1EyaTFuUnBBeEZfVjFhaGs0ZThYYnBsNy12V1VwVldSeWtJem5wYmF0YlZxMHdwS0YzY056V1MxaW1WU3lQWnFEZnFhZ3lYYlNxX095VWRVUnBWVXdSWW5ySUFBZTFZd2dK?oc=5",
@@ -4468,6 +5162,41 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
+      "url": "https://finance.yahoo.com/video/stocks-end-2027-significantly-morgan-221901173.html?.tsrc=rss",
+      "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+      "summary": "Morgan Stanley Private Wealth Adviser Kathy Entwistle says the stock market is resetting and predicts the S&P 500 Index will end 2027 at 8,700.",
+      "source": "Yahoo Finance US Indices",
+      "sources": [
+        "Yahoo Finance US Indices",
+        "Bloomberg Markets"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance US Indices",
+          "url": "https://finance.yahoo.com/video/stocks-end-2027-significantly-morgan-221901173.html?.tsrc=rss"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video"
+        }
+      ],
+      "published": "2026-12-23T22:19:01+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 23,
+      "impact_reasons": [
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMTlWSU82WTRxbFVzTUVCNXRERnJJU2txMFR4T3J0cWpuS1Z2Sk12ZXZ3dDZ2Vm16MXJ2QzIzY20teWJxMWtheUY0eHJwQ3BXQVUwZEdzUHVKb2pQaE5ZR1QweXp0SWc1bGwyamxkTWNoc2hrdmVvOHQwNmNMSkRvQlBWZTJQR0VDYktDNDVwelZuRWFuaEpXWnpZanlIUWItem0zN1I3V3ltTzQ?oc=5",
       "title": "US Natgas Output to Hit Record High in 2026, While Demand Declines, EIA Says - EnergyNow.com",
       "summary": "US Natgas Output to Hit Record High in 2026, While Demand Declines, EIA Says EnergyNow.com",
@@ -4558,41 +5287,6 @@
       "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
       "sentiment_confidence": "Low",
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
-      "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
-      "summary": "Morgan Stanley Private Wealth Adviser Kathy Entwistle says the stock market is resetting and predicts the S&P 500 Index will end 2027 at 8,700. (Source: Bloomberg)",
-      "source": "Bloomberg Markets",
-      "sources": [
-        "Bloomberg Markets",
-        "Yahoo Finance US Indices"
-      ],
-      "source_links": [
-        {
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video"
-        },
-        {
-          "source": "Yahoo Finance US Indices",
-          "url": "https://finance.yahoo.com/video/stocks-end-2027-significantly-morgan-221901173.html?.tsrc=rss"
-        }
-      ],
-      "published": "2026-12-23T22:16:06+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
-      "markets": [
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=pls_whats_news_us_business_f",
@@ -5178,6 +5872,43 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
+      "url": "https://www.investing.com/news/economy-news/traders-bet-on-further-fed-rate-hikes-in-2027-5102429",
+      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+      "summary": "",
+      "source": "Investing.com Economy",
+      "sources": [
+        "Investing.com Economy",
+        "Reuters Markets",
+        "US Inflation and Jobs"
+      ],
+      "source_links": [
+        {
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/traders-bet-on-further-fed-rate-hikes-in-2027-5102429"
+        },
+        {
+          "source": "Reuters Markets",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5"
+        }
+      ],
+      "published": "2026-12-23T22:06:36+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 27,
+      "impact_reasons": [
+        "Macro, rates or financial-stability relevance"
+      ],
+      "sentiment": "Bearish",
+      "sentiment_score": -2,
+      "sentiment_reason": "gold: rate hike; stocks: rate hike",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 27/100 (low)\nImpact factors: Macro, rates or financial-stability relevance\nCatalyst: Potential catalyst for: gold, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: The negative headline may already be priced in; a reversal is possible if follow-up details are less severe than feared.\nBearish scenario: If the development is confirmed and spreads into related markets, downside pressure may persist.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN3Y1MVB3RUk0OFhpLWdlR1I2YlQwc21jQWRFdnNBakh3SGhVZ2ZPZU1rNVZwNWxBMHpOcHZIRjBNalZNXzMya2xraFN6cDNCYlBKUVp0TDFockxGbThyMmhEWWZJNTdkcUxIb2ttQnZCZk1pNnVrUWgwWWMyLXpxYWlodFdnVUpqZWdaUVFESy1RY1lDLVZ5a2JjS1pKZk5tWEZ5U1BqWl9ydVNPOFRv?oc=5",
       "title": "Goldman Sachs Says Global Oil Demand Takes Big Hit, Sees Risks to Price Forecast - EnergyNow.com",
       "summary": "Goldman Sachs Says Global Oil Demand Takes Big Hit, Sees Risks to Price Forecast EnergyNow.com",
@@ -5393,40 +6124,6 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
-      "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-217ad817?mod=pls_whats_news_us_business_f",
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "summary": "Find insight on oil and more in the latest Market Talks covering Energy and Utilities.",
-      "source": "WSJ Business (Dow Jones)",
-      "sources": [
-        "WSJ Business (Dow Jones)"
-      ],
-      "source_links": [
-        {
-          "source": "WSJ Business (Dow Jones)",
-          "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-217ad817?mod=pls_whats_news_us_business_f"
-        },
-        {
-          "source": "WSJ Business (Dow Jones)",
-          "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-f4f6f71c?mod=pls_whats_news_us_business_f"
-        }
-      ],
-      "published": "2026-12-23T22:02:00+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
-      "markets": [
-        "oil"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
       "url": "https://www.trefis.com/stock/be/articles/637912/what-needs-to-be-true-to-buy-bloom-energy-stock/2026-12-23?.tsrc=rss",
       "title": "What Needs To Be True To Buy Bloom Energy Stock?",
       "summary": "Bloom Energy has gone from a loss two years ago to a solid profit, and its sales more than doubled over the past year. That's what makes it hard to call a smart buy, because the price you pay today already assumes much more of the same. What you're really deciding is how long that growth has to last, and whether the cash keeps up with it.",
@@ -5487,47 +6184,6 @@
       "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
       "sentiment_confidence": "Low",
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 51/100 (medium)\nImpact factors: Geopolitical or systemic risk event, Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
-      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-      "summary": "Sticky US inflation keeps Fed on track for 2027 rate hikes Reuters",
-      "source": "Reuters Markets",
-      "sources": [
-        "Reuters Markets",
-        "Investing.com Economy",
-        "US Inflation and Jobs"
-      ],
-      "source_links": [
-        {
-          "source": "Reuters Markets",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5"
-        },
-        {
-          "source": "Investing.com Economy",
-          "url": "https://www.investing.com/news/economy-news/traders-bet-on-further-fed-rate-hikes-in-2027-5102429"
-        },
-        {
-          "source": "US Inflation and Jobs",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXFUNjFwZk5DWWQ5dlNuVjNLcmhoekdfMGJnVFhkNFNoNUNQVHllVHpCODk2UzJqRWJNZXVMb3FxZzhtbnMwZFNKamVNeWdZMFA2Z013SjZEM2N4ZWxTVHZrSEViMkQtRTJ4dEIxZVh3dEVBX2VUOEJnclUwdF9wdHFwal9MLUhjc05hTVcyVkI5UQ?oc=5"
-        }
-      ],
-      "published": "2026-12-23T22:00:38+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
-      "markets": [
-        "gold",
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 27,
-      "impact_reasons": [
-        "Macro, rates or financial-stability relevance"
-      ],
-      "sentiment": "Bearish",
-      "sentiment_score": -2,
-      "sentiment_reason": "gold: rate hike; stocks: rate hike",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 27/100 (low)\nImpact factors: Macro, rates or financial-stability relevance\nCatalyst: Potential catalyst for: gold, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: The negative headline may already be priced in; a reversal is possible if follow-up details are less severe than feared.\nBearish scenario: If the development is confirmed and spreads into related markets, downside pressure may persist.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkNjVVV5NGxDc0FoMnRrRDJqdWFFQ2VVdjhsMXFWeXNMdTlaT0Y3ZXVVZUdORWI5LXdHbUxjYWxMc3Q4eC1qalROUkpjb3RIWDZvYUhWbTRqTHNUMmUtYVBHSUp2cmN0TkRvOEp1OFZWTTNFa1kyM2tPQnJHM2V1bE1XSUlKTUZpdzhScXFuV0lCZVZfX1RjZGFIbDJzaFgzdnlxTTNWTjB6X3d4ZUh2eDBzVjJOb0NTTHJ2Ynl3?oc=5",
@@ -6811,6 +7467,37 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "source": "CNBC World",
+      "sources": [
+        "CNBC World"
+      ],
+      "source_links": [
+        {
+          "source": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
+        }
+      ],
+      "published": "2026-12-23T21:37:12+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 39,
+      "impact_reasons": [
+        "Large market move or extreme-price language",
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 39/100 (low)\nImpact factors: Large market move or extreme-price language, Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
       "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/bitcoin-is-recovering-why-is-crypto-market-sentiment-still-in-extreme-fear/?.tsrc=rss",
       "title": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear?",
       "summary": "Bitcoin (CRYPTO: BTC) is trading at $47,075, up 7.0% over the past week. Crypto investors remain tense, with the market mood registered at just 10 on Alternative.me's Crypto Fear & Greed Index. This index ranges from 0 to 100, with a score of 10 placing it firmly in the \"Extreme Fear\" category. This score has […]",
@@ -7056,40 +7743,39 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-      "summary": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution Reuters",
-      "source": "Reuters Business",
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/charles-schwab-calls-xrp-a-show-me-story-what-would-change-its-view/?.tsrc=rss",
+      "title": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View?",
+      "summary": "Ripple keeps signing banks like BNY and BBVA, yet XRP's price refuses to follow. Schwab sees a gap between the company's growth and the token's fate, and four missing milestones could decide whether that gap closes.",
+      "source": "Yahoo Finance Crypto",
       "sources": [
-        "Reuters Business",
-        "Investing.com Economy"
+        "Yahoo Finance Crypto",
+        "Altcoins and Token Markets"
       ],
       "source_links": [
         {
-          "source": "Reuters Business",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
+          "source": "Yahoo Finance Crypto",
+          "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/charles-schwab-calls-xrp-a-show-me-story-what-would-change-its-view/?.tsrc=rss"
         },
         {
-          "source": "Investing.com Economy",
-          "url": "https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071"
+          "source": "Altcoins and Token Markets",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQV3lIQ0V2SXRDTXhubVlBdms1RDdRamZBQ20wbGwwTklndVZaNlpubS1CdXZGU0ktdE9TcExDNnUzOE9FbmJwSnA0Yk1lcGJFOHoxa2wwcDVmUDlrbU5VWGg3RXJLa1pRUDZTc1A2ci05WEstT1NsLU1WOV9ZMHpvSVRwUEpldi10cnRXdzQ3RXJsTzZIbEs2UmNhaGdxVE5DR0RLYmFUbm9MZkZrWTR0bnlyQmhTRUw2N1VUNGozbkVWaUk2NE54MjIwYWU4OWNlUU1Uc184NFdqSFdQWGl4dkMwNWxhUnc?oc=5"
         }
       ],
-      "published": "2026-12-23T21:31:43+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
+      "published": "2026-12-23T21:32:46+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
       "markets": [
-        "gold",
-        "stocks"
+        "crypto"
       ],
       "impact": "low",
-      "impact_score": 27,
+      "impact_score": 23,
       "impact_reasons": [
-        "Macro, rates or financial-stability relevance"
+        "Directly mentions a tracked market"
       ],
       "sentiment": "Neutral",
       "sentiment_score": 0,
       "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
       "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 27/100 (low)\nImpact factors: Macro, rates or financial-stability relevance\nCatalyst: Potential catalyst for: gold, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16eG40Uzl0NmQ4c3pqX3Bpc0wzWDBmbnhCZnptd2gzOTdoRlpFRUFKMUxHWHcydC01bnRCZFRlS0c0VFVvbTBjeURBOXI4R1NUeHRqMnlIanRENjlmcXNCMHBBNF9WQQ?oc=5",
@@ -7675,6 +8361,42 @@
       "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
       "sentiment_confidence": "Low",
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/crypto/articles/zcash-co-founder-says-bitcoin-212621070.html?.tsrc=rss",
+      "title": "Zcash co-founder says Bitcoin must adapt to quantum threat or risk going obsolete",
+      "summary": "Investing.com -- Eli Ben-Sasson, co-founder of Zcash and CEO of StarkWare, said Bitcoin and Zcash must accelerate efforts to address the threat posed by quantum computing and artificial intelligence, warning that networks that fail to adapt could see their underlying investment theses undermined.",
+      "source": "Yahoo Finance Crypto",
+      "sources": [
+        "Yahoo Finance Crypto",
+        "Investing.com Cryptocurrency"
+      ],
+      "source_links": [
+        {
+          "source": "Yahoo Finance Crypto",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/zcash-co-founder-says-bitcoin-212621070.html?.tsrc=rss"
+        },
+        {
+          "source": "Investing.com Cryptocurrency",
+          "url": "https://www.investing.com/news/cryptocurrency-news/zcash-cofounder-says-bitcoin-must-adapt-to-quantum-threat-or-risk-going-obsolete-5102854"
+        }
+      ],
+      "published": "2026-12-23T21:26:21+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "crypto"
+      ],
+      "impact": "medium",
+      "impact_score": 51,
+      "impact_reasons": [
+        "Geopolitical or systemic risk event",
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 51/100 (medium)\nImpact factors: Geopolitical or systemic risk event, Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
@@ -8747,6 +9469,37 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+      "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+      "source": "CNBC World",
+      "sources": [
+        "CNBC World"
+      ],
+      "source_links": [
+        {
+          "source": "CNBC World",
+          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+        }
+      ],
+      "published": "2026-12-23T21:10:57+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "impact": "low",
+      "impact_score": 27,
+      "impact_reasons": [
+        "Macro, rates or financial-stability relevance"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 27/100 (low)\nImpact factors: Macro, rates or financial-stability relevance\nCatalyst: Potential catalyst for: gold, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
       "url": "https://www.thestreet.com/crypto/markets/bitcoin-bulls-face-a-9-billion-options-expiry-on-christmas-day?.tsrc=rss",
       "title": "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
       "summary": "Traders bet Bitcoin would be far higher by Christmas morning, but data shows most of those bets are now out of reach.",
@@ -9603,42 +10356,6 @@
       "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
       "sentiment_confidence": "Low",
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://www.investing.com/news/cryptocurrency-news/zcash-cofounder-says-bitcoin-must-adapt-to-quantum-threat-or-risk-going-obsolete-5102854",
-      "title": "Zcash co-founder says Bitcoin must adapt to quantum threat or risk going obsolete",
-      "summary": "",
-      "source": "Investing.com Cryptocurrency",
-      "sources": [
-        "Investing.com Cryptocurrency",
-        "Yahoo Finance Crypto"
-      ],
-      "source_links": [
-        {
-          "source": "Investing.com Cryptocurrency",
-          "url": "https://www.investing.com/news/cryptocurrency-news/zcash-cofounder-says-bitcoin-must-adapt-to-quantum-threat-or-risk-going-obsolete-5102854"
-        },
-        {
-          "source": "Yahoo Finance Crypto",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/zcash-co-founder-says-bitcoin-212621070.html?.tsrc=rss"
-        }
-      ],
-      "published": "2026-12-23T20:56:21+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
-      "markets": [
-        "crypto"
-      ],
-      "impact": "medium",
-      "impact_score": 51,
-      "impact_reasons": [
-        "Geopolitical or systemic risk event",
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 51/100 (medium)\nImpact factors: Geopolitical or systemic risk event, Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sZGR4MzNScHNpck9iYUtPTXJCUnh3akJ1RGtacmlQdER4OXZ4WmkycGZZUXN6YS1UOUc4ZmxiUUI0SVhhQWdtNjZBQVNoT3ZYOUNfR2k5X21lSGM?oc=5",
@@ -10780,6 +11497,41 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
+      "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
+      "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
+      "summary": "",
+      "source": "Investing.com Commodities",
+      "sources": [
+        "Investing.com Commodities",
+        "Reuters Business"
+      ],
+      "source_links": [
+        {
+          "source": "Investing.com Commodities",
+          "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838"
+        },
+        {
+          "source": "Reuters Business",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5"
+        }
+      ],
+      "published": "2026-12-23T20:24:16+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
+      "markets": [
+        "oil"
+      ],
+      "impact": "low",
+      "impact_score": 23,
+      "impact_reasons": [
+        "Directly mentions a tracked market"
+      ],
+      "sentiment": "Neutral",
+      "sentiment_score": 0,
+      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
+      "sentiment_confidence": "Low",
+      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
+    },
+    {
       "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
       "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
       "summary": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
@@ -10931,41 +11683,6 @@
       "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
       "sentiment_confidence": "Low",
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-      "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
-      "summary": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters",
-      "source": "Reuters Business",
-      "sources": [
-        "Reuters Business",
-        "Investing.com Commodities"
-      ],
-      "source_links": [
-        {
-          "source": "Reuters Business",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5"
-        },
-        {
-          "source": "Investing.com Commodities",
-          "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838"
-        }
-      ],
-      "published": "2026-12-23T20:20:57+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
-      "markets": [
-        "oil"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NZVdqeGl4S2c4MmlVUVdIaElRQkEyMTFoYUR6akJ3QWVQdDRxY05Ub2M1ZG1xR1NybTlhNmlXcmxHSGpSUXdXNWkwU3p3cHVtOEs5Z3lXMExWYktub3ljOEg4b3RXb0c5a3lVT19ScWZkYmhXQjlsY042cXlYZXM?oc=5",
@@ -11270,27 +11987,27 @@
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 43/100 (medium)\nImpact factors: Geopolitical or systemic risk event\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: The negative headline may already be priced in; a reversal is possible if follow-up details are less severe than feared.\nBearish scenario: If the development is confirmed and spreads into related markets, downside pressure may persist.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
-      "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ",
-      "summary": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran WSJ",
-      "source": "Brent Crude Oil News",
+      "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52?mod=pls_whats_news_us_business_f",
+      "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
+      "summary": "Oil prices fell, reversing the previous session’s gains after President Trump said there were no plans for imminent military action against Iran, despite continued threats to energy shipments from the Middle East.",
+      "source": "WSJ Business (Dow Jones)",
       "sources": [
-        "Brent Crude Oil News",
         "WSJ Business (Dow Jones)",
+        "Brent Crude Oil News",
         "Reuters Business"
       ],
       "source_links": [
         {
-          "source": "Brent Crude Oil News",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5"
-        },
-        {
           "source": "WSJ Business (Dow Jones)",
           "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52?mod=pls_whats_news_us_business_f"
+        },
+        {
+          "source": "Brent Crude Oil News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5"
         }
       ],
       "published": "2026-12-23T20:13:00+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
+      "fetched": "2026-12-24T02:51:10.782591+00:00",
       "markets": [
         "oil"
       ],
@@ -12286,41 +13003,6 @@
       "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
       "sentiment_confidence": "Low",
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tMnBHcmVOaDR6TTBRUFA1TG43SVZhd3ZjakJ2bC1GRFpZci14clVvUW1fbU05bVE1RF96WHU5TWFBaW15LUFQRG1TRHo1WTlqZ2RlN1pn?oc=5",
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout - Cryptonews.net",
-      "summary": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout Cryptonews.net",
-      "source": "DeFi and Stablecoins",
-      "sources": [
-        "DeFi and Stablecoins",
-        "Cointelegraph"
-      ],
-      "source_links": [
-        {
-          "source": "DeFi and Stablecoins",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tMnBHcmVOaDR6TTBRUFA1TG43SVZhd3ZjakJ2bC1GRFpZci14clVvUW1fbU05bVE1RF96WHU5TWFBaW15LUFQRG1TRHo1WTlqZ2RlN1pn?oc=5"
-        },
-        {
-          "source": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
-      "published": "2026-12-23T19:52:27+00:00",
-      "fetched": "2026-12-24T01:59:38.851459+00:00",
-      "markets": [
-        "crypto"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3VqeXE4WnhjVjA5cXFhVUpjaWhrdTA0b21oa2JkclNqZG5GekNacTlzOVJPVnVwMlZNMEZwUFBvaklEMlpwRVJqV1NhcVY1Zk9TSWQ1Q3NPSmFBbE00YVpZY1cxZ0lEZGIxWkpMVGpPbEtRMlhRVTZuemJGVk91Y1pwUklRazJVb1Nn?oc=5",
@@ -14867,695 +15549,6 @@
       "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
       "sentiment_confidence": "Low",
       "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
-      "title": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "source": "CNBC Top News",
-      "sources": [
-        "CNBC Top News"
-      ],
-      "source_links": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
-        }
-      ],
-      "published": "2026-12-23T19:04:58+00:00",
-      "fetched": "2026-12-23T19:58:03.497674+00:00",
-      "markets": [
-        "gold",
-        "oil",
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 15,
-      "impact_reasons": [
-        "No strong urgency keywords detected"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://www.investing.com/news/economy-news/us-durable-goods-manufacturing-grew-in-49-states-in-past-year-5102760",
-      "title": "US durable goods manufacturing grew in 49 states in past year",
-      "summary": "",
-      "source": "Investing.com Economy",
-      "sources": [
-        "Investing.com Economy"
-      ],
-      "source_links": [
-        {
-          "source": "Investing.com Economy",
-          "url": "https://www.investing.com/news/economy-news/us-durable-goods-manufacturing-grew-in-49-states-in-past-year-5102760"
-        }
-      ],
-      "published": "2026-12-23T19:04:38+00:00",
-      "fetched": "2026-12-23T19:14:37.743561+00:00",
-      "markets": [
-        "gold",
-        "oil",
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 15,
-      "impact_reasons": [
-        "No strong urgency keywords detected"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDVwWnNZWW9zRE9QcXc5QWhJbExmNU9UREZ3SFlWQ2x2OWFDSTN5Sk5HVEFEOWRmdTByLWUwTzJyWC1tWTlZM25tRTd6a042MWVCckcwa2hfaEI2bXJJenhESU5uY2Q2V25ld0ZTZy0ydjJoa2lldVpmOEktUTR3NkNDZDcwX202dExYbUFSVDNPWnBCbFZKSFBOQ3ZoQy1O?oc=5",
-      "title": "Treasury Sets Rules for State-Licensed Stablecoin Issuers - The Defiant",
-      "summary": "Treasury Sets Rules for State-Licensed Stablecoin Issuers The Defiant",
-      "source": "DeFi and Stablecoins",
-      "sources": [
-        "DeFi and Stablecoins"
-      ],
-      "source_links": [
-        {
-          "source": "DeFi and Stablecoins",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDVwWnNZWW9zRE9QcXc5QWhJbExmNU9UREZ3SFlWQ2x2OWFDSTN5Sk5HVEFEOWRmdTByLWUwTzJyWC1tWTlZM25tRTd6a042MWVCckcwa2hfaEI2bXJJenhESU5uY2Q2V25ld0ZTZy0ydjJoa2lldVpmOEktUTR3NkNDZDcwX202dExYbUFSVDNPWnBCbFZKSFBOQ3ZoQy1O?oc=5"
-        }
-      ],
-      "published": "2026-12-23T19:03:11+00:00",
-      "fetched": "2026-12-23T19:14:37.743561+00:00",
-      "markets": [
-        "crypto"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://www.fool.com/investing/2026/12/23/nvidia-broadcom-and-micron-are-each-down-big-from-their-highs-here-s-the-one-i-d-buy-for-2027/?.tsrc=rss",
-      "title": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027.",
-      "summary": "All three of these chipmakers are great buys, but one stock stands out.",
-      "source": "Yahoo Finance US Mega-cap Stocks",
-      "sources": [
-        "Yahoo Finance US Mega-cap Stocks"
-      ],
-      "source_links": [
-        {
-          "source": "Yahoo Finance US Mega-cap Stocks",
-          "url": "https://www.fool.com/investing/2026/12/23/nvidia-broadcom-and-micron-are-each-down-big-from-their-highs-here-s-the-one-i-d-buy-for-2027/?.tsrc=rss"
-        }
-      ],
-      "published": "2026-12-23T19:03:02+00:00",
-      "fetched": "2026-12-23T19:14:37.743561+00:00",
-      "markets": [
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 15,
-      "impact_reasons": [
-        "No strong urgency keywords detected"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5",
-      "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes is soon to become law - AP News",
-      "summary": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes is soon to become law AP News",
-      "source": "Associated Press Business",
-      "sources": [
-        "Associated Press Business"
-      ],
-      "source_links": [
-        {
-          "source": "Associated Press Business",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5"
-        }
-      ],
-      "published": "2026-12-23T19:03:00+00:00",
-      "fetched": "2026-12-23T19:58:03.497674+00:00",
-      "markets": [
-        "crypto",
-        "oil"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto, oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://finance.yahoo.com/energy/articles/robust-free-cash-flow-growing-190237791.html?.tsrc=rss",
-      "title": "Robust Free Cash Flow and Growing Dividend Trajectory Lifted Plains GP Holdings, L.P. (PAGP) in Q3",
-      "summary": "PGIM, an investment management company, released its “PGIM Jennison Energy Infrastructure Strategy” third-quarter 2026 investor letter. The letter can be downloaded here. Energy infrastructure equities faced slight Q3 2026 pressure from weaker natural gas prices, despite resilient fundamentals and favorable long-term demand. The Alerian Midstream Energy Select Index fell 2.6%, trailing the S&P 500’s 2.3% […]",
-      "source": "Yahoo Finance US Indices",
-      "sources": [
-        "Yahoo Finance US Indices"
-      ],
-      "source_links": [
-        {
-          "source": "Yahoo Finance US Indices",
-          "url": "https://finance.yahoo.com/energy/articles/robust-free-cash-flow-growing-190237791.html?.tsrc=rss"
-        }
-      ],
-      "published": "2026-12-23T19:02:37+00:00",
-      "fetched": "2026-12-23T19:14:37.743561+00:00",
-      "markets": [
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOXpVWWFMa0VWQ3VoZmNEZktMYVZRRDVWekI0ZzgxU2NyekYzZ3lmQ3E1MjR1aFcwX0VIRVh4RER3Wm5LWUk4Q0MtS3pCY2RqUzJVc1RGMWlXTkJkeXVTVmh5WnBmRXMtVlpKVVRpZUxrMnRWWGxBMks2S25hYkNablR0OGVtUFg0blFjcUdDS3E?oc=5",
-      "title": "Galiano Gold: Higher Production, But Less Upside (NYSE:GAU) - Seeking Alpha",
-      "summary": "Galiano Gold: Higher Production, But Less Upside (NYSE:GAU) Seeking Alpha",
-      "source": "Gold XAUUSD and Bullion News",
-      "sources": [
-        "Gold XAUUSD and Bullion News"
-      ],
-      "source_links": [
-        {
-          "source": "Gold XAUUSD and Bullion News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOXpVWWFMa0VWQ3VoZmNEZktMYVZRRDVWekI0ZzgxU2NyekYzZ3lmQ3E1MjR1aFcwX0VIRVh4RER3Wm5LWUk4Q0MtS3pCY2RqUzJVc1RGMWlXTkJkeXVTVmh5WnBmRXMtVlpKVVRpZUxrMnRWWGxBMks2S25hYkNablR0OGVtUFg0blFjcUdDS3E?oc=5"
-        }
-      ],
-      "published": "2026-12-23T19:02:16+00:00",
-      "fetched": "2026-12-23T19:58:03.497674+00:00",
-      "markets": [
-        "gold"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: gold. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWTJCUHR1ZGdSd1JkbWJYUkR4M0VfS0czblZIRlZhS1V4Tnh0VW1wc0h5Q19YQVFMeGE4MU1mQ3M2TkJPQ1dQUVZranB3ZlhDLV82NXZaM1JFcW9fNG45ZG5sS09MUTluV2hXT3BfcngycDRYZW9qMlJoS1FDbDIybnpLbmpJdjR2Rm1oRUU1ZHpKbXN6Qzl6RERYSEk1dXdiZkxsSk5Wb1dPTmN3RzdEcUh2UWRRR3FRY2JTNGhhS3dNY0hQWk9ueHBZVkVkR0hxNnVDem9HSjZfcU0za1lQczhCd1VwdXptSEN0aEdMQzBrbUZqazhaQ3JuNHpIa2tTeFJ6YlRUWDJzUnRrQUNWaVZ3VQ?oc=5",
-      "title": "Flowers Foods Stock Costs About $5. An Activist Says It Could Trade at Several Times That Within a Few Years - 24/7 Wall St.",
-      "summary": "Flowers Foods Stock Costs About $5. An Activist Says It Could Trade at Several Times That Within a Few Years 24/7 Wall St.",
-      "source": "US Earnings and Guidance",
-      "sources": [
-        "US Earnings and Guidance"
-      ],
-      "source_links": [
-        {
-          "source": "US Earnings and Guidance",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWTJCUHR1ZGdSd1JkbWJYUkR4M0VfS0czblZIRlZhS1V4Tnh0VW1wc0h5Q19YQVFMeGE4MU1mQ3M2TkJPQ1dQUVZranB3ZlhDLV82NXZaM1JFcW9fNG45ZG5sS09MUTluV2hXT3BfcngycDRYZW9qMlJoS1FDbDIybnpLbmpJdjR2Rm1oRUU1ZHpKbXN6Qzl6RERYSEk1dXdiZkxsSk5Wb1dPTmN3RzdEcUh2UWRRR3FRY2JTNGhhS3dNY0hQWk9ueHBZVkVkR0hxNnVDem9HSjZfcU0za1lQczhCd1VwdXptSEN0aEdMQzBrbUZqazhaQ3JuNHpIa2tTeFJ6YlRUWDJzUnRrQUNWaVZ3VQ?oc=5"
-        },
-        {
-          "source": "US Earnings and Guidance",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaUs2ZTZzT2ItTmV2UXA1ODBSMWlsN3B1a3ZFOVo0VTFKc3M4bXlXbDNfV0RQb1U2U0Nya1MtUW5HVXRnRW1Sb1RKcDhBWkdvQ3JHLVZIR1JmWXhNN3pGYlFZdU1OV1VLS2tLSXJxREdEX3lpMlpCWXRYMF8wUHJfd0dSQWNFZFp5emRuUnl6RFpLOEpmeHJRTDFZa3JIU1pPbG0tb0ZQRmNZd2dCQkpBTHBuZHhoYVFVUGRKLUEzRkZyUUZBTTZ5cjlGaFRDd2Z5V19QY0U0T3R3ZUlFcHNMOHVRLTI?oc=5"
-        }
-      ],
-      "published": "2026-12-23T19:02:00+00:00",
-      "fetched": "2026-12-23T21:22:10.358579+00:00",
-      "markets": [
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 15,
-      "impact_reasons": [
-        "No strong urgency keywords detected"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekhWcFhCRkJQbEhvMEQzT3VrazBqYXZ4dWVwT2RkOXdtMF9HRHdoclN6M2hxQlRMdnFhTngwcDdEeGN4U3RtaTBBdXV6cUxhTnZHMFBSYUtyVWg1QjR2eERWLXdpaVhvRC15WEoyakhBOVhhTktXSGNoR0xTMEttWF93YUs?oc=5",
-      "title": "Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy? - Barron's",
-      "summary": "Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy? Barron's",
-      "source": "Barron's (Google News)",
-      "sources": [
-        "Barron's (Google News)"
-      ],
-      "source_links": [
-        {
-          "source": "Barron's (Google News)",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekhWcFhCRkJQbEhvMEQzT3VrazBqYXZ4dWVwT2RkOXdtMF9HRHdoclN6M2hxQlRMdnFhTngwcDdEeGN4U3RtaTBBdXV6cUxhTnZHMFBSYUtyVWg1QjR2eERWLXdpaVhvRC15WEoyakhBOVhhTktXSGNoR0xTMEttWF93YUs?oc=5"
-        }
-      ],
-      "published": "2026-12-23T19:01:00+00:00",
-      "fetched": "2026-12-23T22:40:02.001769+00:00",
-      "markets": [
-        "crypto"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUdxRVppR25ZajNobTkyd2pyaUZ1V3VaLW9JX0d3TE5Ybk02SEt3ckV5b0Z4UUNRZWJpeXB2c05iTnA4Tk4tTjl0OWpXOFFsck9YVldxanlrazhBSGM3bUFRZk1LQ2ZBOHdBLVRCOGtidlE0TUZsckc5bjlvV2RkV2NlekU1YlJoekFnMlZPSm9aUQ?oc=5",
-      "title": "Crypto ETFs Turning into \"Zombies\" - Fund Exodus - Briefs Finance",
-      "summary": "Crypto ETFs Turning into \"Zombies\" - Fund Exodus Briefs Finance",
-      "source": "Crypto ETFs and Institutional Flows",
-      "sources": [
-        "Crypto ETFs and Institutional Flows"
-      ],
-      "source_links": [
-        {
-          "source": "Crypto ETFs and Institutional Flows",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUdxRVppR25ZajNobTkyd2pyaUZ1V3VaLW9JX0d3TE5Ybk02SEt3ckV5b0Z4UUNRZWJpeXB2c05iTnA4Tk4tTjl0OWpXOFFsck9YVldxanlrazhBSGM3bUFRZk1LQ2ZBOHdBLVRCOGtidlE0TUZsckc5bjlvV2RkV2NlekU1YlJoekFnMlZPSm9aUQ?oc=5"
-        }
-      ],
-      "published": "2026-12-23T19:01:00+00:00",
-      "fetched": "2026-12-23T19:14:37.743561+00:00",
-      "markets": [
-        "crypto"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://www.trefis.com/stock/biv/articles/638102/what-a-slice-of-biv-bond-etf-did-for-stocks/2026-12-23?.tsrc=rss",
-      "title": "BIV Softened Every Big Stock Fall, At A Cost",
-      "summary": "Many people who run their own money keep part of it in the Vanguard Intermediate-Term Bond ETF (BIV) beside stocks. In the week to December 22, BIV slipped almost 1%. The S&P 500 fund SPY, which holds 500 large US companies, rose about 6%, a strong week for stocks. Weeks like that make a bond fund feel like dead weight, but its job shows when stocks fall. Since 2007 BIV has done better than stocks in every big fall but cost growth. The right amount depends on the fall you can live with.",
-      "source": "Yahoo Finance US Indices",
-      "sources": [
-        "Yahoo Finance US Indices"
-      ],
-      "source_links": [
-        {
-          "source": "Yahoo Finance US Indices",
-          "url": "https://www.trefis.com/stock/biv/articles/638102/what-a-slice-of-biv-bond-etf-did-for-stocks/2026-12-23?.tsrc=rss"
-        }
-      ],
-      "published": "2026-12-23T19:00:22+00:00",
-      "fetched": "2026-12-23T19:58:03.497674+00:00",
-      "markets": [
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Bearish",
-      "sentiment_score": -2,
-      "sentiment_reason": "stocks: stocks fall",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: The negative headline may already be priced in; a reversal is possible if follow-up details are less severe than feared.\nBearish scenario: If the development is confirmed and spreads into related markets, downside pressure may persist.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-      "source": "Cointelegraph",
-      "sources": [
-        "Cointelegraph"
-      ],
-      "source_links": [
-        {
-          "source": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
-      "published": "2026-12-23T19:00:13+00:00",
-      "fetched": "2026-12-23T19:14:37.743561+00:00",
-      "markets": [
-        "crypto",
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China",
-      "summary": "The U.S. is “hamstringing” itself in the AI race with China by worrying about chip sales to Beijing while resisting the data centers it needs, Neurophos CEO Patrick Bowen told Benzinga on Monday. “Everyone’s extremely alarmed about selling chips to...",
-      "source": "Yahoo Finance US Mega-cap Stocks",
-      "sources": [
-        "Yahoo Finance US Mega-cap Stocks"
-      ],
-      "source_links": [
-        {
-          "source": "Yahoo Finance US Mega-cap Stocks",
-          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
-        }
-      ],
-      "published": "2026-12-23T19:00:11+00:00",
-      "fetched": "2026-12-23T19:14:37.743561+00:00",
-      "markets": [
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 15,
-      "impact_reasons": [
-        "No strong urgency keywords detected"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeHlVZ3Q0SDNjQjNfMEFJalRWQnBTdE4taUhaMnl4Yi1pV1R4UVRFWE1DU21GbXpFOWVvVU5PblpOOHdUTnB0QlhOZ3VibVZLOTRXaE5RTFFiX2NKY2dpdmRUeTBzOW1veGJfeElfRmJqUklCVGdEV1FvRjhlaldJVDVCdXBJN0h4V1E?oc=5",
-      "title": "2 Sectors Poised for a Boom in 2027 With 4 Top-Ranked Stocks to Buy - Nasdaq",
-      "summary": "2 Sectors Poised for a Boom in 2027 With 4 Top-Ranked Stocks to Buy Nasdaq",
-      "source": "AI and Semiconductor Stocks",
-      "sources": [
-        "AI and Semiconductor Stocks"
-      ],
-      "source_links": [
-        {
-          "source": "AI and Semiconductor Stocks",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeHlVZ3Q0SDNjQjNfMEFJalRWQnBTdE4taUhaMnl4Yi1pV1R4UVRFWE1DU21GbXpFOWVvVU5PblpOOHdUTnB0QlhOZ3VibVZLOTRXaE5RTFFiX2NKY2dpdmRUeTBzOW1veGJfeElfRmJqUklCVGdEV1FvRjhlaldJVDVCdXBJN0h4V1E?oc=5"
-        }
-      ],
-      "published": "2026-12-23T19:00:00+00:00",
-      "fetched": "2026-12-24T00:06:20.862195+00:00",
-      "markets": [
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZTl5X2oxSEp1SHJodlQwU2RMYVhWMGZGY21KbEtqZV9wZEVuclByeGYwbGJzY2Z6SUF4NW5rUm9Pd0FsWm84amhkQ3JMMGFZUWN2WWhQV3RTRmQ0dlhTT2M4VWZkb09BTHdPUnBvb3NTZER3X1RUWldoWnI2OHFxbVhHTHljVGVFaU9weFRhdEdia1M1YU80dGdjUnV1T2dFVVRRNW5rN1RUNjVpMXE5NkxJaEdMbXlsNEV1ZFBGVkFwUlVGa1ljUU0ya0RoSFN0d2ZyMGhCendCd29wYzhNMDlRVUotN241RS1obHk0dw?oc=5",
-      "title": "Equator Opens Private Beta Applications for Perp-Backed Lending on Hyperliquid - Business Insider",
-      "summary": "Equator Opens Private Beta Applications for Perp-Backed Lending on Hyperliquid Business Insider",
-      "source": "DeFi and Stablecoins",
-      "sources": [
-        "DeFi and Stablecoins"
-      ],
-      "source_links": [
-        {
-          "source": "DeFi and Stablecoins",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZTl5X2oxSEp1SHJodlQwU2RMYVhWMGZGY21KbEtqZV9wZEVuclByeGYwbGJzY2Z6SUF4NW5rUm9Pd0FsWm84amhkQ3JMMGFZUWN2WWhQV3RTRmQ0dlhTT2M4VWZkb09BTHdPUnBvb3NTZER3X1RUWldoWnI2OHFxbVhHTHljVGVFaU9weFRhdEdia1M1YU80dGdjUnV1T2dFVVRRNW5rN1RUNjVpMXE5NkxJaEdMbXlsNEV1ZFBGVkFwUlVGa1ljUU0ya0RoSFN0d2ZyMGhCendCd29wYzhNMDlRVUotN241RS1obHk0dw?oc=5"
-        }
-      ],
-      "published": "2026-12-23T19:00:00+00:00",
-      "fetched": "2026-12-23T20:40:35.829439+00:00",
-      "markets": [
-        "crypto"
-      ],
-      "impact": "low",
-      "impact_score": 15,
-      "impact_reasons": [
-        "No strong urgency keywords detected"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "summary": "“Her employer does not offer any retirement plan.”",
-      "source": "MarketWatch Top Stories (Dow Jones)",
-      "sources": [
-        "MarketWatch Top Stories (Dow Jones)"
-      ],
-      "source_links": [
-        {
-          "source": "MarketWatch Top Stories (Dow Jones)",
-          "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
-        }
-      ],
-      "published": "2026-12-23T19:00:00+00:00",
-      "fetched": "2026-12-23T19:58:03.497674+00:00",
-      "markets": [
-        "gold",
-        "oil",
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 15,
-      "impact_reasons": [
-        "No strong urgency keywords detected"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-      "summary": "“We’re both married, and over the decades we’ve raised children.”",
-      "source": "MarketWatch Top Stories (Dow Jones)",
-      "sources": [
-        "MarketWatch Top Stories (Dow Jones)"
-      ],
-      "source_links": [
-        {
-          "source": "MarketWatch Top Stories (Dow Jones)",
-          "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
-        }
-      ],
-      "published": "2026-12-23T19:00:00+00:00",
-      "fetched": "2026-12-23T19:14:37.743561+00:00",
-      "markets": [
-        "gold",
-        "oil",
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 15,
-      "impact_reasons": [
-        "No strong urgency keywords detected"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: gold, oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
-      "title": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
-      "summary": "Construction of the China–Kyrgyzstan–Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced. Limited railway operations are expected to begin in 2031, while the overall target completion date is late 2033, Mombekov added. Kyrgyzstan’s state railway company separately reported that 26.6 kilometers of tunnels had been excavated, with construction continuing on 28 of 29 tunnels and 48 of 50 bridges. Meanwhile, a consortium…",
-      "source": "OilPrice.com",
-      "sources": [
-        "OilPrice.com"
-      ],
-      "source_links": [
-        {
-          "source": "OilPrice.com",
-          "url": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html"
-        }
-      ],
-      "published": "2026-12-23T19:00:00+00:00",
-      "fetched": "2026-12-23T19:14:37.743561+00:00",
-      "markets": [
-        "oil"
-      ],
-      "impact": "low",
-      "impact_score": 15,
-      "impact_reasons": [
-        "No strong urgency keywords detected"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 15/100 (low)\nImpact factors: No strong urgency keywords detected\nCatalyst: Potential catalyst for: oil. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
-      "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
-      "summary": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year. Even a sharp recovery in tax receipts during the final months of 2026 has failed to make up for falling production and a record bill for domestic fuel subsidies. According to Reuters calculations released Wednesday, Russia will collect an estimated 7.94 trillion rubles ($96 billion) in oil and gas revenue this year, down 6% from 2025 and nearly 1 trillion rubles short of what Moscow originally budgeted. This is despite…",
-      "source": "OilPrice.com",
-      "sources": [
-        "OilPrice.com"
-      ],
-      "source_links": [
-        {
-          "source": "OilPrice.com",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html"
-        }
-      ],
-      "published": "2026-12-23T19:00:00+00:00",
-      "fetched": "2026-12-23T19:14:37.743561+00:00",
-      "markets": [
-        "oil",
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 39,
-      "impact_reasons": [
-        "Large market move or extreme-price language",
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 39/100 (low)\nImpact factors: Large market move or extreme-price language, Directly mentions a tracked market\nCatalyst: Potential catalyst for: oil, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hbkd2ZUx0aXl0NmkyY3h1d1dtYmE2S3NHbmpWcU16aTNuTG5xLURybUlKN0FnVjRPMWEtOUVBbFdnU1RobUNOVmRzZm1FdENIaFFCWjRadEN1QQ?oc=5",
-      "title": "Grayscale Reveals 5 Ways to Generate Income from Cryptocurrencies! Here Are the Prominent Altcoins and Their Return Rates! - Cryptonews.net",
-      "summary": "Grayscale Reveals 5 Ways to Generate Income from Cryptocurrencies! Here Are the Prominent Altcoins and Their Return Rates! Cryptonews.net",
-      "source": "Crypto Whole Market",
-      "sources": [
-        "Crypto Whole Market",
-        "Crypto ETFs and Institutional Flows"
-      ],
-      "source_links": [
-        {
-          "source": "Crypto Whole Market",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hbkd2ZUx0aXl0NmkyY3h1d1dtYmE2S3NHbmpWcU16aTNuTG5xLURybUlKN0FnVjRPMWEtOUVBbFdnU1RobUNOVmRzZm1FdENIaFFCWjRadEN1QQ?oc=5"
-        },
-        {
-          "source": "Crypto ETFs and Institutional Flows",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVTkxbEk0TTNTbFZqU2Nlek5wQzBZQURFQl9nV3ZZdnpSaU9PdS1tVWduaktiUmdJMXFWaGdFWFFoVmQ3SmVicksyR1RzWGpXME5VN3BvXzFqb1ZRZGt4NXlhN2pQXzk4dUMtektyYWhKMDlZM3cyRUVsbDR1NkhUWG1DeTg0VGcxdWwzUk5kc2premFfVzA0WHh5dE0yMlFFSFFfZmZESXRETlMwZUJtUzZXbHRfbFZkR1M4YUFyMTlxYTI0ZzZRYWhGdw?oc=5"
-        }
-      ],
-      "published": "2026-12-23T18:59:38+00:00",
-      "fetched": "2026-12-23T21:22:10.358579+00:00",
-      "markets": [
-        "crypto"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: crypto. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://finance.yahoo.com/energy/articles/global-lng-demand-petrobras-22-185900196.html?.tsrc=rss",
-      "title": "Global LNG Demand and Petrobras 22-Year Supply Agreement Lifted Cheniere Energy (LNG)",
-      "summary": "PGIM, an investment management company, released its “PGIM Jennison Energy Infrastructure Strategy” third-quarter 2026 investor letter. The letter can be downloaded here. Energy infrastructure equities faced slight Q3 2026 pressure from weaker natural gas prices, despite resilient fundamentals and favorable long-term demand. The Alerian Midstream Energy Select Index fell 2.6%, trailing the S&P 500’s 2.3% […]",
-      "source": "Yahoo Finance US Indices",
-      "sources": [
-        "Yahoo Finance US Indices"
-      ],
-      "source_links": [
-        {
-          "source": "Yahoo Finance US Indices",
-          "url": "https://finance.yahoo.com/energy/articles/global-lng-demand-petrobras-22-185900196.html?.tsrc=rss"
-        }
-      ],
-      "published": "2026-12-23T18:59:00+00:00",
-      "fetched": "2026-12-23T19:14:37.743561+00:00",
-      "markets": [
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 23,
-      "impact_reasons": [
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 23/100 (low)\nImpact factors: Directly mentions a tracked market\nCatalyst: Potential catalyst for: stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
-    },
-    {
-      "url": "https://finance.yahoo.com/markets/stocks/articles/correction-us-equity-indexes-rise-185826035.html?.tsrc=rss",
-      "title": "Correction: Update: US Equity Indexes Rise Despite AI Trade Volatility as November Inflation Cools",
-      "summary": "(Corrects the Dow Jones Industrial Average index in the fourth paragraph.) US equity indexes rose",
-      "source": "Yahoo Finance US Indices",
-      "sources": [
-        "Yahoo Finance US Indices",
-        "Yahoo Finance Gold and Oil"
-      ],
-      "source_links": [
-        {
-          "source": "Yahoo Finance US Indices",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/correction-us-equity-indexes-rise-185826035.html?.tsrc=rss"
-        },
-        {
-          "source": "Yahoo Finance Gold and Oil",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-despite-172933532.html?.tsrc=rss"
-        }
-      ],
-      "published": "2026-12-23T18:58:26+00:00",
-      "fetched": "2026-12-23T20:40:35.829439+00:00",
-      "markets": [
-        "gold",
-        "oil",
-        "stocks"
-      ],
-      "impact": "low",
-      "impact_score": 35,
-      "impact_reasons": [
-        "Macro, rates or financial-stability relevance",
-        "Directly mentions a tracked market"
-      ],
-      "sentiment": "Neutral",
-      "sentiment_score": 0,
-      "sentiment_reason": "No clear directional catalyst detected in the headline or summary.",
-      "sentiment_confidence": "Low",
-      "analysis": "Why it matters: Assess the surprise versus expectations, the source's credibility, whether the information is new, and the transmission channel into USD, yields, liquidity, supply or earnings.\nImpact score: 35/100 (low)\nImpact factors: Macro, rates or financial-stability relevance, Directly mentions a tracked market\nCatalyst: Potential catalyst for: gold, stocks. Verify the underlying facts and compare with market expectations.\nBullish scenario: A constructive interpretation could emerge if follow-up data, policy comments or price action confirm improving conditions.\nBearish scenario: A negative interpretation could dominate if yields, USD, liquidity, supply or earnings move against the affected market.\nConfidence: low — headline-based screening, not a verified causal forecast"
     }
   ]
 }
