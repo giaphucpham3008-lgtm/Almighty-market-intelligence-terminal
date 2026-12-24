@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:54:17.697758+00:00",
+  "updated_at": "2026-12-24T13:58:38.406025+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1514,6 +1514,39 @@
       "published": "2026-12-24T12:00:00+00:00",
       "fetched": "2026-12-24T12:54:17.697758+00:00",
       "alerted_at": "2026-12-24T12:54:48.667617+00:00"
+    },
+    {
+      "url": "http://www.intellinews.com/halligan-which-way-global-oil-prices-in-2027/?.tsrc=rss",
+      "title": "HALLIGAN: Which way global oil prices in 2027?",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-24T12:51:31+00:00",
+      "fetched": "2026-12-24T13:58:38.406025+00:00",
+      "alerted_at": "2026-12-24T13:59:10.600425+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
+      "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-24T13:23:26+00:00",
+      "fetched": "2026-12-24T13:58:38.406025+00:00",
+      "alerted_at": "2026-12-24T13:59:10.600425+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130845939.html?.tsrc=rss",
+      "title": "US Stock Market Today: S&P 500 Futures Edge Up On Steady Core PCE And Fed Path",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-24T13:08:45+00:00",
+      "fetched": "2026-12-24T13:58:38.406025+00:00",
+      "alerted_at": "2026-12-24T13:59:10.600425+00:00"
     }
   ]
 }
