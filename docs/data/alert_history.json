@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:45:26.691743+00:00",
+  "updated_at": "2026-12-24T18:20:44.727271+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1557,6 +1557,16 @@
       "published": "2026-12-24T00:57:00+00:00",
       "fetched": "2026-12-24T17:06:39.601782+00:00",
       "alerted_at": "2026-12-24T17:07:07.378457+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQejE2ckRVdEhMTlM1dExrQlhHTjIwdk11M24waFF4VV9oSTNxRVBFMGNwYW9fTVhLcXVsd21VaUR0QVFackNpWVluc1I0MWZSdmZpTWpTM0JWTFNSZVh0d3pZYTNRMWRGeEQ4amlsM29kb01KZC01WHJnYW0waTlPbHZ3TDdnV21od0k5QVB0Q1hWSGZvbXc1YUtlNl8xZXJQandFS2otQ3dzMDdsUzRvTGZ3MzJVYUxwRFE?oc=5",
+      "title": "TEMPORARY DEAL – US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies - EnergyNow.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-24T16:04:12+00:00",
+      "fetched": "2026-12-24T18:20:44.727271+00:00",
+      "alerted_at": "2026-12-24T18:21:20.083471+00:00"
     }
   ]
 }
