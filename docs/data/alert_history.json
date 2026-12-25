@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:32:11.204569+00:00",
+  "updated_at": "2026-12-25T10:19:25.272017+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1587,6 +1587,17 @@
       "published": "2026-12-24T22:55:00+00:00",
       "fetched": "2026-12-25T04:30:39.476458+00:00",
       "alerted_at": "2026-12-25T04:31:08.777785+00:00"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026/12/25/donald-trump-told-fed-there-is-no-inflation-economists-link-2-of-3-biggest-inflation-drivers-to-president/?.tsrc=rss",
+      "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-25T09:26:02+00:00",
+      "fetched": "2026-12-25T10:19:25.272017+00:00",
+      "alerted_at": "2026-12-25T10:23:03.211399+00:00"
     }
   ]
 }
