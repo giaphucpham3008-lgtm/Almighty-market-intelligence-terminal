@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:39:51.548940+00:00",
+  "updated_at": "2026-12-25T12:23:14.349047+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1598,6 +1598,18 @@
       "published": "2026-12-25T09:26:02+00:00",
       "fetched": "2026-12-25T10:19:25.272017+00:00",
       "alerted_at": "2026-12-25T10:23:03.211399+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CWWtncDJHeU03Y0lzQWUzcE4tZm1vZzFsWmY3UzM1RUVnbkY5a2QzcHlmdDVuc0U0VXhrT2FkU1picmRsbVJkUGNXWkttbFFfb3VleHRkN3UxN1I5ZWMwQ2Itc1h1NHg5UWNCYXVoU3QtVzNMQmc?oc=5",
+      "title": "U.S. Treasury Market Braces for Twin Events: Buyback Expansion and CPI Set Up Tug-of-War Between Short and Long End - BigGo Finance",
+      "markets": [
+        "crypto",
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-24T13:07:03+00:00",
+      "fetched": "2026-12-25T12:23:14.349047+00:00",
+      "alerted_at": "2026-12-25T12:23:43.087450+00:00"
     }
   ]
 }
