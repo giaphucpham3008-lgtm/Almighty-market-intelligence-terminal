@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:23:14.349047+00:00",
+  "updated_at": "2026-12-25T13:28:54.084864+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1610,6 +1610,16 @@
       "published": "2026-12-24T13:07:03+00:00",
       "fetched": "2026-12-25T12:23:14.349047+00:00",
       "alerted_at": "2026-12-25T12:23:43.087450+00:00"
+    },
+    {
+      "url": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/?.tsrc=rss",
+      "title": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-25T12:17:15+00:00",
+      "fetched": "2026-12-25T13:28:54.084864+00:00",
+      "alerted_at": "2026-12-25T13:29:25.266964+00:00"
     }
   ]
 }
