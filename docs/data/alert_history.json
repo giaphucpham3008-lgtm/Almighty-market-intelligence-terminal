@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:35:01.005794+00:00",
+  "updated_at": "2026-12-25T04:30:39.476458+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1567,6 +1567,26 @@
       "published": "2026-12-24T16:04:12+00:00",
       "fetched": "2026-12-24T18:20:44.727271+00:00",
       "alerted_at": "2026-12-24T18:21:20.083471+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sitime-257-revenue-surge-offers-034636643.html?.tsrc=rss",
+      "title": "SiTime’s 257% Revenue Surge Offers Another Perspective on Jim Cramer’s Valuation Concerns",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-25T03:46:36+00:00",
+      "fetched": "2026-12-25T04:30:39.476458+00:00",
+      "alerted_at": "2026-12-25T04:31:08.777785+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEWlkzSlN3NEQ4VWc1X3djYy10WWI3X19aVS1RYWVQOFRteURIeFp3UnNWM0g0VGFXeWQ2ZUhlMVI1MjE2d1Qxdk9Tc1NFZkZGLXMxRXgtMnBaalFKaExjb2trSW5nV3E1R2x3VnF3SVVJN0d5OXc?oc=5",
+      "title": "Taiwan Stocks Surge 768 Points Before Year-End Close; E.SUN Securities Investment Trust Warns \"Aftershocks\" to Persist Into Q1 2027, With Three Resistance Zones Still to Be Absorbed - BigGo Finance",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-24T22:55:00+00:00",
+      "fetched": "2026-12-25T04:30:39.476458+00:00",
+      "alerted_at": "2026-12-25T04:31:08.777785+00:00"
     }
   ]
 }
