@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:00:17.149091+00:00",
+  "updated_at": "2026-12-25T15:42:16.829319+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1620,6 +1620,16 @@
       "published": "2026-12-25T12:17:15+00:00",
       "fetched": "2026-12-25T13:28:54.084864+00:00",
       "alerted_at": "2026-12-25T13:29:25.266964+00:00"
+    },
+    {
+      "url": "https://247wallst.com/investing/2026/12/25/supermicro-is-shipping-more-ai-systems-than-ever-could-its-stock-follow/?.tsrc=rss",
+      "title": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-25T15:03:19+00:00",
+      "fetched": "2026-12-25T15:42:16.829319+00:00",
+      "alerted_at": "2026-12-25T15:42:45.695539+00:00"
     }
   ]
 }
