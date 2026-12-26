@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:14:58.922041+00:00",
+  "updated_at": "2026-12-26T23:48:41.898905+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1650,6 +1650,16 @@
       "published": "2026-12-26T10:12:56+00:00",
       "fetched": "2026-12-26T10:34:27.022635+00:00",
       "alerted_at": "2026-12-26T10:34:53.978841+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUWUwY2tDSjNZWUs3QTY2ZjJWVnZrZFVfVGU4a3pvRFQ0LWo1Z2RjbnhoR1dPaDItdlo5MVZZZzByWG0zZnhneXZMR0czQk1IM21vNm1tdXRBWmNDLUpDTkc2dU1RZ2s0cElORjZHekF3aDJSQXY0bDJ6RjJMbjBRQUhpaUdDUFFVVmF1UGVVeDlIMWdySXJkem9LRW9LbDBRZUx2LWpoVQ?oc=5",
+      "title": "Global Oil Output to Return to Pre-Iran War Level by Year’s End, US EIA Says - EnergyNow",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-26T06:53:30+00:00",
+      "fetched": "2026-12-26T23:48:41.898905+00:00",
+      "alerted_at": "2026-12-26T23:49:04.235197+00:00"
     }
   ]
 }
