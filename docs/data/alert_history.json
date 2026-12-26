@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:56:54.869514+00:00",
+  "updated_at": "2026-12-26T10:34:27.022635+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1640,6 +1640,16 @@
       "published": "2026-12-25T16:04:58+00:00",
       "fetched": "2026-12-25T16:26:32.626241+00:00",
       "alerted_at": "2026-12-25T16:26:57.426373+00:00"
+    },
+    {
+      "url": "https://www.ccn.com/news/crypto/bitcoins-crash-peter-schiff-within-december-low/?.tsrc=rss",
+      "title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming?",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2026-12-26T10:12:56+00:00",
+      "fetched": "2026-12-26T10:34:27.022635+00:00",
+      "alerted_at": "2026-12-26T10:34:53.978841+00:00"
     }
   ]
 }
