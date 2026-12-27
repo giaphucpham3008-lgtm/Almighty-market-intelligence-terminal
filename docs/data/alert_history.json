@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:58:20.155183+00:00",
+  "updated_at": "2026-12-27T14:34:30.438683+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1691,6 +1691,16 @@
       "published": "2026-12-27T10:51:28+00:00",
       "fetched": "2026-12-27T13:13:47.766788+00:00",
       "alerted_at": "2026-12-27T13:14:10.094540+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUFwZWZtaEp6SE0zN1U2OGdCTVFpa2dWaUJGTkFfSlRRUnFERnNTS3RXLWZ0a0c4WHlGT09SaUVyUVZmTk9iZ2tfdTJ0SFFuMVBwU0FvZzNZM0stQkxMTjRidk9QNGw4bmNXdXRBQkRXRmZuSWhQUUxac3AxUS0zcG1fM09qVFRDWkxwZGxtUnpGLWN2OWdRMzVoUVdfNDFxeUpzMW0wWDFlNktlbkRMbQ?oc=5",
+      "title": "Canada Oil and Gas Profits to Surge on Iran War, but Firms Hold off New Investment - EnergyNow",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-27T11:27:34+00:00",
+      "fetched": "2026-12-27T14:34:30.438683+00:00",
+      "alerted_at": "2026-12-27T14:34:52.730878+00:00"
     }
   ]
 }
