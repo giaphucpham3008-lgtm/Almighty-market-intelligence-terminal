@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:29:20.768721+00:00",
+  "updated_at": "2026-12-27T06:13:14.170184+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1660,6 +1660,17 @@
       "published": "2026-12-26T06:53:30+00:00",
       "fetched": "2026-12-26T23:48:41.898905+00:00",
       "alerted_at": "2026-12-26T23:49:04.235197+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html?.tsrc=rss",
+      "title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-27T05:09:54+00:00",
+      "fetched": "2026-12-27T06:13:14.170184+00:00",
+      "alerted_at": "2026-12-27T06:14:06.403189+00:00"
     }
   ]
 }
