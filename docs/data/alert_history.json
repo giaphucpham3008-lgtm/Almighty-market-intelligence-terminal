@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:51:23.666282+00:00",
+  "updated_at": "2026-12-27T22:19:08.503176+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1721,6 +1721,16 @@
       "published": "2026-12-27T20:22:54+00:00",
       "fetched": "2026-12-27T20:36:19.955765+00:00",
       "alerted_at": "2026-12-27T20:36:47.329415+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRiUWZsSm5BSUtPQXJleVNIbHpSYmwzcm54WUxNVVRSZjNNNERSdDZJWURKcUdHWkw4anF3TDc0NnhKOWNqUldEdEJ6ajBnS3JtbTNyNUNwLW53YVNUTzVNcVdycnFtSGtqUWZQZHlEMzVhOU16SllGaW5xQWFlWndIQU05c3RQV1FBeTZOMGRQMzJFRE9aZUFFSm5NcWpnaGFHendSVmg?oc=5",
+      "title": "Report: Tanker Attacks in Strait of Hormuz Threaten Gulf With ‘Catastrophic’ Oil Spills - سبق",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-27T11:05:17+00:00",
+      "fetched": "2026-12-27T22:19:08.503176+00:00",
+      "alerted_at": "2026-12-27T22:19:30.619917+00:00"
     }
   ]
 }
