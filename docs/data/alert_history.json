@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:07:22.050887+00:00",
+  "updated_at": "2026-12-27T15:51:58.483434+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1701,6 +1701,16 @@
       "published": "2026-12-27T11:27:34+00:00",
       "fetched": "2026-12-27T14:34:30.438683+00:00",
       "alerted_at": "2026-12-27T14:34:52.730878+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOODRrdGFsSmNMbzhOV2hvRFVmTTJkTDR0YWlpN3NTRWlXSGlLN0x3SXNwNG1CNnZNbFdTakF6XzlJZmd5bTIxUmc0Yk9fT1hwZHJzbnBNbjlrc2tCUkdmVm8yTm9WR3ZLUjlBSGhneS1rMmRtdUN0WDZDeXNKNHJIcGhuZnlXTGIzMWowZg?oc=5",
+      "title": "Iran war diplomacy turns toward reopening Strait of Hormuz - DD News",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-26T18:51:48+00:00",
+      "fetched": "2026-12-27T15:51:58.483434+00:00",
+      "alerted_at": "2026-12-27T15:52:19.298612+00:00"
     }
   ]
 }
