@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:20:14.987656+00:00",
+  "updated_at": "2026-12-27T10:53:49.165139+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1671,6 +1671,16 @@
       "published": "2026-12-27T05:09:54+00:00",
       "fetched": "2026-12-27T06:13:14.170184+00:00",
       "alerted_at": "2026-12-27T06:14:06.403189+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOGF6NGcyTlVLMExXcFV0S2EzU0hYcjl6SWh4SExqYWEwaW8wbmlNX0dCRjYzUjcyU2g5LVVlcEVzOVlOa3dSRlJlTEp0OHBpbE9ZLUlVN0FxU1RxVjJNeXlvTnViTnFidzAyd3JEQlNURDcxWWlnUFVpYXAzV3NYUUJ3OWxjTkJ6V1NSOFNTb1RPSDNBZDdlMk9LUnRiMHJyMXYxUUlmdVpuZ3dZVGZsR1VfVEN0ZnZaanZYT3Uyazh1NW1tQmM0LUMtTDNvSDZ2c1FGLWc0cw?oc=5",
+      "title": "Attacks on tankers in Strait of Hormuz causing 'catastrophic' oil spills: Report - Hindustan Times",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-27T09:03:05+00:00",
+      "fetched": "2026-12-27T10:53:49.165139+00:00",
+      "alerted_at": "2026-12-27T10:54:12.978678+00:00"
     }
   ]
 }
