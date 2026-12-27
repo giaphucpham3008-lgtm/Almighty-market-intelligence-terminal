@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:18:21.832401+00:00",
+  "updated_at": "2026-12-27T13:13:47.766788+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1681,6 +1681,16 @@
       "published": "2026-12-27T09:03:05+00:00",
       "fetched": "2026-12-27T10:53:49.165139+00:00",
       "alerted_at": "2026-12-27T10:54:12.978678+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yUm1wRk05VmpBekJxUmNTZFczaDdNS3RWVldQdm1nNDhDcVIwaGQ5Z3dDMXhHbUM2T051S2YzNHVaLThtUlhwc2FNWXA3QWJ3bTZjNDJ2RWN4eVp6LVFacUlOTHF5UVE?oc=5",
+      "title": "Iran War Spreads Ship Attacks Beyond Strait of Hormuz - Demokratis.co.id",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-27T10:51:28+00:00",
+      "fetched": "2026-12-27T13:13:47.766788+00:00",
+      "alerted_at": "2026-12-27T13:14:10.094540+00:00"
     }
   ]
 }
