@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:03:28.538425+00:00",
+  "updated_at": "2026-12-27T20:36:19.955765+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1711,6 +1711,16 @@
       "published": "2026-12-26T18:51:48+00:00",
       "fetched": "2026-12-27T15:51:58.483434+00:00",
       "alerted_at": "2026-12-27T15:52:19.298612+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX3dPVHBnU3AzMTRkNEdDUk9BblN5bVJVRHhIVTZiSEpWdm9wUzJfS3F3NFltYzlxSWEzclNPX01CT0NwbFlJU2h3bVFSZ2ZXaGU2RU1nUzNoZkZjcTRGNmJ2bVAtUVZ2QTJqZ0tSWWIyQ1ZQY1EzNElaM0IzdGlfYk5WMFJiV1lKOEw0OGh2b3ZJeTg3cUU1VE9zcDN6eVo3NmpCNWdUazgySzEtN2FQQU5rOWJzS3VadmZvazRYTkNqbWkxdnNkZ1Q3cERWdzFrTnp3SWZKSU9RUdIB3wFBVV95cUxNVHZDalNISEhXRm9NMzEyYUJpQUdqa2pQWVQ1bjlvZFFhSG1WSFpCdHFoMVViQmY4Mlc4Nk5Gc0N6RDUzNjRvWDBBX1NsMk4tX3dFeTBmc0Ftd1pfb0JxbFFkeDU3R24zN0J4eXFkY2hBalJHYWhmRUM4Z1hFaUZoaXdGU2ZfVWdzQkZ3dmd4ZWVkVFgzVGZNTDl4SzBZb2wxcTVwM0lxYkxyemwxSkI3TGNlRGVBNmdGRkk0M2EtWS1CNVplTmszR2FtVnF4cmlXT09XOWFRVEluN19peTRr?oc=5",
+      "title": "Strait of Hormuz: Why are vessels under attack as commercial traffic remains low? - The Economic Times",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-27T20:22:54+00:00",
+      "fetched": "2026-12-27T20:36:19.955765+00:00",
+      "alerted_at": "2026-12-27T20:36:47.329415+00:00"
     }
   ]
 }
