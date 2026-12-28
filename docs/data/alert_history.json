@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:44:40.873877+00:00",
+  "updated_at": "2026-12-28T09:42:43.878542+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1791,6 +1791,16 @@
       "published": "2026-12-27T19:09:42+00:00",
       "fetched": "2026-12-28T08:44:40.873877+00:00",
       "alerted_at": "2026-12-28T08:45:06.926073+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html",
+      "title": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T08:50:25+00:00",
+      "fetched": "2026-12-28T09:42:43.878542+00:00",
+      "alerted_at": "2026-12-28T09:43:06.746012+00:00"
     }
   ]
 }
