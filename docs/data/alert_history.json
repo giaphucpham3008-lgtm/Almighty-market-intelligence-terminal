@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:32:14.699868+00:00",
+  "updated_at": "2026-12-28T12:20:47.846746+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1821,6 +1821,16 @@
       "published": "2026-12-28T10:25:00+00:00",
       "fetched": "2026-12-28T10:37:39.939749+00:00",
       "alerted_at": "2026-12-28T10:38:02.401394+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMDJwaVRWaVBMclpCejF3SkJaR19wQldQTmdYSm9zMHczN09tb2F1bFJvRHd1clJTNjhJNnRXMkZEN0lCYmE4dV9qRWFRTjVtbEZlMjlMZl9NWlIwWG5yXzc2ZWFtd2lsS2NWN2U2Q0VWOWF5am1XX0x2aGpNeVpDSHMwSVNwczNPZk9MQy1iTEh6RUNJSEx4UVQwNks4dXNlb3FLZE1XVU1BZjFKUy1WM18yZzVObWE3UTVrSUxVc3A2SG0xVU5NNWtsc01tRUEtNlE?oc=5",
+      "title": "WTI rises towards $81.00 amid port blockade and attacks in the Strait of Hormuz - www.tmgm.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T03:08:20+00:00",
+      "fetched": "2026-12-28T12:20:47.846746+00:00",
+      "alerted_at": "2026-12-28T12:21:10.330080+00:00"
     }
   ]
 }
