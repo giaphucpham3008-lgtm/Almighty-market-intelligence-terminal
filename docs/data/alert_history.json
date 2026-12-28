@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:33:06.595241+00:00",
+  "updated_at": "2026-12-28T20:12:43.095697+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1906,6 +1906,16 @@
       "published": "2026-12-28T16:56:11+00:00",
       "fetched": "2026-12-28T17:58:59.875084+00:00",
       "alerted_at": "2026-12-28T17:59:31.542710+00:00"
+    },
+    {
+      "url": "https://nypost.com/2026/12/28/business/gold-prices-on-track-for-worst-year-in-over-a-decade-heres-where-they-could-go-in-2027/?.tsrc=rss",
+      "title": "Gold prices on track for worst year in over a decade — here’s where they could go in 2027",
+      "markets": [
+        "gold"
+      ],
+      "published": "2026-12-28T19:38:14+00:00",
+      "fetched": "2026-12-28T20:12:43.095697+00:00",
+      "alerted_at": "2026-12-28T20:13:12.491630+00:00"
     }
   ]
 }
