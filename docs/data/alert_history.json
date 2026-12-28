@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:20:47.846746+00:00",
+  "updated_at": "2026-12-28T13:32:38.638570+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1831,6 +1831,27 @@
       "published": "2026-12-28T03:08:20+00:00",
       "fetched": "2026-12-28T12:20:47.846746+00:00",
       "alerted_at": "2026-12-28T12:21:10.330080+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zMzFZMHlsYlR6a2s1TmhzcEN3SmJCeWZsaUNTZlF4X3JxQXdDU05sVHV5UGNnZHJjazNPZjI1R2g0elozeTl3VkFtMWs2UjBoS0pXQWpiQzlxeXFvbTRBbzAweWpoZTFqdFdpYnNzYkZHdGpqWXc?oc=5",
+      "title": "Brent Crude Crowned With 105% Annual Surge, Silver Plunges 42% at the Bottom, 2027 Allocation Shifts Toward \"Rebalancing\" - BigGo Finance",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T13:05:00+00:00",
+      "fetched": "2026-12-28T13:32:38.638570+00:00",
+      "alerted_at": "2026-12-28T13:33:07.725900+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130732748.html?.tsrc=rss",
+      "title": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Temper Risk Appetite",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-28T13:07:32+00:00",
+      "fetched": "2026-12-28T13:32:38.638570+00:00",
+      "alerted_at": "2026-12-28T13:33:07.725900+00:00"
     }
   ]
 }
