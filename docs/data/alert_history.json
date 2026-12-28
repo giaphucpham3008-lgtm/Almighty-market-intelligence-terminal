@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:09:07.019239+00:00",
+  "updated_at": "2026-12-28T17:10:14.872004+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1872,6 +1872,28 @@
       "published": "2026-12-28T13:50:02+00:00",
       "fetched": "2026-12-28T14:27:58.687610+00:00",
       "alerted_at": "2026-12-28T14:28:24.395731+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/video/path-trading-partners-co-founder-165612082.html?.tsrc=rss",
+      "title": "Path Trading Partners Co-founder Bob Iaccino on Market Momentum Entering 2027",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-28T16:56:12+00:00",
+      "fetched": "2026-12-28T17:10:14.872004+00:00",
+      "alerted_at": "2026-12-28T17:10:39.765247+00:00"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026/12/28/warren-buffetts-playbook-for-stock-market-crashes-how-to-apply-it-to-ai-stocks/?.tsrc=rss",
+      "title": "Warren Buffett's Playbook for Stock Market Crashes: How to Apply It to AI Stocks",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-28T16:50:01+00:00",
+      "fetched": "2026-12-28T17:10:14.872004+00:00",
+      "alerted_at": "2026-12-28T17:10:39.765247+00:00"
     }
   ]
 }
