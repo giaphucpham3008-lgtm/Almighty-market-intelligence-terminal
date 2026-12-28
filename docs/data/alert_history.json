@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:42:43.878542+00:00",
+  "updated_at": "2026-12-28T10:37:39.939749+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1801,6 +1801,26 @@
       "published": "2026-12-28T08:50:25+00:00",
       "fetched": "2026-12-28T09:42:43.878542+00:00",
       "alerted_at": "2026-12-28T09:43:06.746012+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html",
+      "title": "$80 Oil Could Be the New Normal in 2027",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T10:00:00+00:00",
+      "fetched": "2026-12-28T10:37:39.939749+00:00",
+      "alerted_at": "2026-12-28T10:38:02.401394+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
+      "title": "Iran Steps Up Attacks on Ships in the Middle East",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T10:25:00+00:00",
+      "fetched": "2026-12-28T10:37:39.939749+00:00",
+      "alerted_at": "2026-12-28T10:38:02.401394+00:00"
     }
   ]
 }
