@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:03:16.169360+00:00",
+  "updated_at": "2026-12-28T07:24:34.257766+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1771,6 +1771,16 @@
       "published": "2026-12-28T01:40:53+00:00",
       "fetched": "2026-12-28T03:56:48.197043+00:00",
       "alerted_at": "2026-12-28T03:57:11.899618+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaG5WckpDcFlfSlFjODF3dU9XMXJsUUVseTdzaHh0SkdqY3M4b05WdjZZRjF4QWpjRlVxa3JGLWlYWTVucTdIT3lqVU5RVmJPR0hBYlREcFFqT245T21KVHBGUkItYW1CUEJNOWFGMTFjc2lFa0ZvOG1lMXkxQ2wwTFREYW53Nms4b3BxLVgtTDFWQXlDb0FHVDV4SnRNbzJQdERfZ3hR?oc=5",
+      "title": "Tanker struck in Strait of Hormuz in latest round of attacks - Quantum Commodity Intelligence",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T06:40:34+00:00",
+      "fetched": "2026-12-28T07:24:34.257766+00:00",
+      "alerted_at": "2026-12-28T07:24:56.548431+00:00"
     }
   ]
 }
