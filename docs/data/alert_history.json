@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:12:43.095697+00:00",
+  "updated_at": "2026-12-28T20:58:25.183766+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1916,6 +1916,16 @@
       "published": "2026-12-28T19:38:14+00:00",
       "fetched": "2026-12-28T20:12:43.095697+00:00",
       "alerted_at": "2026-12-28T20:13:12.491630+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/technology/ai/articles/does-broadcom-avgo-joining-ai-200740597.html?.tsrc=rss",
+      "title": "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-28T20:07:40+00:00",
+      "fetched": "2026-12-28T20:58:25.183766+00:00",
+      "alerted_at": "2026-12-28T20:58:56.863987+00:00"
     }
   ]
 }
