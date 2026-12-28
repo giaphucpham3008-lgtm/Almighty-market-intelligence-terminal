@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:05:14.262764+00:00",
+  "updated_at": "2026-12-28T02:52:58.934387+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1731,6 +1731,36 @@
       "published": "2026-12-27T11:05:17+00:00",
       "fetched": "2026-12-27T22:19:08.503176+00:00",
       "alerted_at": "2026-12-27T22:19:30.619917+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTC1EY01IamJzMlNQTzRMT2JONVc2Z3RWb0N4cHV5UjVyWWVPS0xzdnVTVVRTSERkVlRYRGJDZkgwMjhMX0RkX1hkMHduQW50ZkViRFdwZVl2MTVKUHZpUU5mcUQxakRZVVMwamJ4SzJRejVnYmJaMllqVVRxZXFycTJ1bEJLNEY5QTRLZFlOTkhoc3BKaFFuYXNFQ3ozV1NLallGOUJtSjJOLUdxbEhTeWN5bmtiaUdjLUxMSC0yeElRX0VNenpTdWpQU1RSU3h6N1E?oc=5",
+      "title": "WTI climbs to near $81.00 amid Strait of Hormuz attacks, port blockade - www.tmgm.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T02:50:17+00:00",
+      "fetched": "2026-12-28T02:52:58.934387+00:00",
+      "alerted_at": "2026-12-28T02:53:24.841281+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3RHMWFWUHRLc2I2dElGaHU1YnNudWxxUWhDcllpcE1XbDF1ZmhncXh6REtINEtTdUIyMjl2dmRhQ3hUZUxkZzRUN3pHU1FLa3ZwQnJJQnNYYnVNV1ZCMEFUVVdYbGluZmJScjFqOExCNnV0LWxxbXdEVEUyTzJTdzZNdXpMc3hYRmUzUTlQTGotWWs4bVhab2czaWJobmtiZE9pNDJtc29jWEFEcWN2RUxmS0dGQTRsOGhyckJTT0tNT2VUTExyaVp6Y09VMnc?oc=5",
+      "title": "Near $81.00: WTI gains amid Strait of Hormuz attacks, port blockade - www.tmgm.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T02:52:19+00:00",
+      "fetched": "2026-12-28T02:52:58.934387+00:00",
+      "alerted_at": "2026-12-28T02:53:24.841281+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHU5OXppaWFQSnJ5R2E4WFVmRnljcVAxTW9zSjVVSDUxT0JtTVBrbjB2RUFsZ2o3ZkpUZnplbGw5dmx6Rk5hb2JTR1R1MUgyTkN0NEpEVzFzU2RUekJGZE1TMVhjNWdCTWVNZ2E1NG85TDlBZDVDZUx6RVpJa0lvSXJmMzF1UUppMmxwSHI3SENyaXdINDh3QnY0OGtNeG54X3RNMW41eFdnZw?oc=5",
+      "title": "US Oil Exports Surge, Draining Domestic Crude Inventories Toward Rock Bottom - EnergyNow.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-27T19:07:38+00:00",
+      "fetched": "2026-12-28T02:52:58.934387+00:00",
+      "alerted_at": "2026-12-28T02:53:24.841281+00:00"
     }
   ]
 }
