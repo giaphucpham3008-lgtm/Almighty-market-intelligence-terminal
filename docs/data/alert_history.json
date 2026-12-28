@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:52:58.934387+00:00",
+  "updated_at": "2026-12-28T03:56:48.197043+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1761,6 +1761,16 @@
       "published": "2026-12-27T19:07:38+00:00",
       "fetched": "2026-12-28T02:52:58.934387+00:00",
       "alerted_at": "2026-12-28T02:53:24.841281+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/energy/articles/oil-slips-below-90-iran-014053436.html?.tsrc=rss",
+      "title": "Oil slips as global surplus fears outweigh renewed Middle East tensions",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T01:40:53+00:00",
+      "fetched": "2026-12-28T03:56:48.197043+00:00",
+      "alerted_at": "2026-12-28T03:57:11.899618+00:00"
     }
   ]
 }
