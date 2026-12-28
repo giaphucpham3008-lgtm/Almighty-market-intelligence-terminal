@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:32:38.638570+00:00",
+  "updated_at": "2026-12-28T14:27:58.687610+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1852,6 +1852,26 @@
       "published": "2026-12-28T13:07:32+00:00",
       "fetched": "2026-12-28T13:32:38.638570+00:00",
       "alerted_at": "2026-12-28T13:33:07.725900+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
+      "title": "Asia Bargains for Better Term Oil Supply Deals for 2027",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T14:00:00+00:00",
+      "fetched": "2026-12-28T14:27:58.687610+00:00",
+      "alerted_at": "2026-12-28T14:28:24.395731+00:00"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026/12/28/the-s-and-p-500-just-flashed-a-warning-sign-seen-only-8-times-since-1950-here-s-where-history-says-the-s-and-p-500-is-headed-next/?.tsrc=rss",
+      "title": "The S&P 500 Just Flashed a Warning Sign Seen Only 8 Times Since 1950. Here's Where History Says the S&P 500 is Headed Next.",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-28T13:50:02+00:00",
+      "fetched": "2026-12-28T14:27:58.687610+00:00",
+      "alerted_at": "2026-12-28T14:28:24.395731+00:00"
     }
   ]
 }
