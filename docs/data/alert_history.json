@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:24:34.257766+00:00",
+  "updated_at": "2026-12-28T08:44:40.873877+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1781,6 +1781,16 @@
       "published": "2026-12-28T06:40:34+00:00",
       "fetched": "2026-12-28T07:24:34.257766+00:00",
       "alerted_at": "2026-12-28T07:24:56.548431+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYTJNZmREVk1FT3ZFQUI2eVA2ek9QREx4OTRhZmIwWlZHMEE3Sk9haUJLeFhkZDgwSUNBOWU3ek9ud3RMck5pSjlFMHNHR0JuRW1jYkItMEpKU05SN3V2aDkxdjdNMG1jU0dEcWZvQlNkVlliUndIbTBSaFZlQmNCZkt3Q0NMVld5QzV0X0NPV3k3c0x0b2JzMGxwZllmQ3FLanUwT1hxX1JqaGs?oc=5",
+      "title": "Saudi Leads Jump in OPEC+ Oil Output in September, Despite Iran War Disruption - EnergyNow.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-27T19:09:42+00:00",
+      "fetched": "2026-12-28T08:44:40.873877+00:00",
+      "alerted_at": "2026-12-28T08:45:06.926073+00:00"
     }
   ]
 }
