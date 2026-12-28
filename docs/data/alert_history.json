@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:10:14.872004+00:00",
+  "updated_at": "2026-12-28T17:58:59.875084+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1894,6 +1894,18 @@
       "published": "2026-12-28T16:50:01+00:00",
       "fetched": "2026-12-28T17:10:14.872004+00:00",
       "alerted_at": "2026-12-28T17:10:39.765247+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/video/fedwatch-advisors-founder-ben-emons-165611095.html?.tsrc=rss",
+      "title": "FedWatch Advisors Founder Ben Emons Previews Fed Game Plan for 2027",
+      "markets": [
+        "crypto",
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-28T16:56:11+00:00",
+      "fetched": "2026-12-28T17:58:59.875084+00:00",
+      "alerted_at": "2026-12-28T17:59:31.542710+00:00"
     }
   ]
 }
