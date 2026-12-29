@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:44:27.862113+00:00",
+  "updated_at": "2026-12-29T03:28:49.672167+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1938,6 +1938,16 @@
       "published": "2026-12-28T20:02:23+00:00",
       "fetched": "2026-12-28T21:39:05.577317+00:00",
       "alerted_at": "2026-12-28T21:39:33.156598+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQUx3N00xOHRoN1BWaW5lWHhlZURsM3hrUm1mS1d6M1BXOU5jbFBKdzJkNDR0UFhrM2JadDRfNjNKQnV1NVN3QjdJZUgzOS1ya2dub19lNWhuX3ZnejNTYllZdGVncXI5b0lYd0FpNTZmMVg3dnlQWXpOa2E1NVlmaUxoaGVweHVHR0Z0dWt3?oc=5",
+      "title": "Oil prices rise as Strait of Hormuz attacks fuel supply concerns - Latest news from Azerbaijan",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-29T02:32:46+00:00",
+      "fetched": "2026-12-29T03:28:49.672167+00:00",
+      "alerted_at": "2026-12-29T03:29:17.616474+00:00"
     }
   ]
 }
