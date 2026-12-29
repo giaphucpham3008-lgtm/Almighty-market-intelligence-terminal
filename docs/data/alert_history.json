@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:29:57.594168+00:00",
+  "updated_at": "2026-12-29T06:51:58.086118+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1948,6 +1948,16 @@
       "published": "2026-12-29T02:32:46+00:00",
       "fetched": "2026-12-29T03:28:49.672167+00:00",
       "alerted_at": "2026-12-29T03:29:17.616474+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+      "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-29T06:30:00+00:00",
+      "fetched": "2026-12-29T06:51:58.086118+00:00",
+      "alerted_at": "2026-12-29T06:52:23.573126+00:00"
     }
   ]
 }
