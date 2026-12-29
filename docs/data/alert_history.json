@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:29:01.401661+00:00",
+  "updated_at": "2026-12-29T21:54:27.244121+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -1958,6 +1958,58 @@
       "published": "2026-12-29T06:30:00+00:00",
       "fetched": "2026-12-29T06:51:58.086118+00:00",
       "alerted_at": "2026-12-29T06:52:23.573126+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-94-in-2027-as-Oil-Output-Jumps.html",
+      "title": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-29T15:30:00+00:00",
+      "fetched": "2026-12-29T21:54:27.244121+00:00",
+      "alerted_at": "2026-12-29T21:54:56.663930+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
+      "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-29T21:00:00+00:00",
+      "fetched": "2026-12-29T21:54:27.244121+00:00",
+      "alerted_at": "2026-12-29T21:54:56.663930+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMzBxNHdQakNaaDFlSDNSTG15NGdtWXR1bUczRDdLMVFfVG5iaTJ0aDlSc013bzhYM0VOVWZoTWdSd3phNmE3a01DeUV0c0RWbWVQZUU1alFFSndTUWNWNkNMY2xacFBGdFFVMUJQODR1QVg2c1RVd21neW5YX21QSDJuOWdOLU40VU45UE9lRmZGeW5WUE9CS2U3UXB3TkRhN0FqY3FmeFdHZw?oc=5",
+      "title": "NUPENG President Hails Tinubu Over Nigeria’s Rising OPEC Oil Output - THISDAYLIVE",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-29T00:47:03+00:00",
+      "fetched": "2026-12-29T21:54:27.244121+00:00",
+      "alerted_at": "2026-12-29T21:54:56.663930+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+      "title": "Latest Oil Market News and Analysis for Dec. 29",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T23:08:52+00:00",
+      "fetched": "2026-12-29T21:54:27.244121+00:00",
+      "alerted_at": "2026-12-29T21:54:56.663930+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzRLRi1zMVhKaWpLdDZLOTlMN3pvWXF0Z0p5ZnVEWkdNOUs0NXZseHE0UXNxcVFEM0Z4RU1DOG51a2diRmdyX3pSYU13MWpVVUtwdng0RVh4OFZ2NnZZRm8zb04wS1hWTFRxMm03UFdpV0RnTnZTUFU2djVzM3FjajVJSUt4SmlLYTdJUVhCTmFXMEJjcGFoWXl5b1dnTFhzdWFCeE5uRmIwS0dST2wzNEtLZExDbVMwNVE?oc=5",
+      "title": "New Report of Attack on Strait of Hormuz Shipping Fans fears of Threats to Oil Supplies - EnergyNow.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-28T23:01:19+00:00",
+      "fetched": "2026-12-29T21:54:27.244121+00:00",
+      "alerted_at": "2026-12-29T21:54:56.663930+00:00"
     }
   ]
 }
