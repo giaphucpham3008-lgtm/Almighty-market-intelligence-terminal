@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:51:10.052143+00:00",
+  "updated_at": "2026-12-30T20:01:18.288608+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -2052,6 +2052,49 @@
       "published": "2026-12-30T06:15:17+00:00",
       "fetched": "2026-12-30T09:51:10.052143+00:00",
       "alerted_at": "2026-12-30T09:51:37.486183+00:00"
+    },
+    {
+      "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
+      "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
+      "markets": [
+        "crypto",
+        "gold",
+        "oil"
+      ],
+      "published": "2026-12-30T15:27:47+00:00",
+      "fetched": "2026-12-30T20:01:18.288608+00:00",
+      "alerted_at": "2026-12-30T20:01:46.917015+00:00"
+    },
+    {
+      "url": "https://247wallst.com/videos/where-investors-are-moving-their-money-after-bitcoin-just-crashed-from-120k-to-48k/?.tsrc=rss",
+      "title": "Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K",
+      "markets": [
+        "crypto",
+        "stocks"
+      ],
+      "published": "2026-12-30T18:16:00+00:00",
+      "fetched": "2026-12-30T20:01:18.288608+00:00",
+      "alerted_at": "2026-12-30T20:01:46.917015+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5WjN4MnhpUFJ1dGx3X1NpVEF3and4WmdwODN0XzF6elNjZjY5Z0E0dXBSNEFfWUZnSURaZk5UVTEtMEtSVUtob2ZIT2NwM0gtRkVIRy0ydjNjRlQ0S1BoTmpVUkk5TkpzOVdjNEdVSm5sRmwyUWc?oc=5",
+      "title": "AI Token Prices Plunge 47% While Hyperscaler Capex Heads Toward $1.2 Trillion in 2027 - BigGo Finance",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2026-12-30T03:35:00+00:00",
+      "fetched": "2026-12-30T20:01:18.288608+00:00",
+      "alerted_at": "2026-12-30T20:01:46.917015+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
+      "title": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-30T15:00:00+00:00",
+      "fetched": "2026-12-30T20:01:18.288608+00:00",
+      "alerted_at": "2026-12-30T20:01:46.917015+00:00"
     }
   ]
 }
