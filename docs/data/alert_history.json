@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:01:18.288608+00:00",
+  "updated_at": "2026-12-30T22:50:12.031448+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -2095,6 +2095,26 @@
       "published": "2026-12-30T15:00:00+00:00",
       "fetched": "2026-12-30T20:01:18.288608+00:00",
       "alerted_at": "2026-12-30T20:01:46.917015+00:00"
+    },
+    {
+      "url": "https://www.thestreet.com/investing/stocks/oil-prices-rise-as-trouble-returns-to-the-strait-of-hormuz?.tsrc=rss",
+      "title": "Oil prices rise as trouble returns to the Strait of Hormuz",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-30T22:17:00+00:00",
+      "fetched": "2026-12-30T22:50:12.031448+00:00",
+      "alerted_at": "2026-12-30T22:50:36.555744+00:00"
+    },
+    {
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/30/what-would-100-a-month-in-bitcoin-or-solana-since-2021-be-worth-today/?.tsrc=rss",
+      "title": "What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today?",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2026-12-30T20:42:57+00:00",
+      "fetched": "2026-12-30T22:50:12.031448+00:00",
+      "alerted_at": "2026-12-30T22:50:36.555744+00:00"
     }
   ]
 }
