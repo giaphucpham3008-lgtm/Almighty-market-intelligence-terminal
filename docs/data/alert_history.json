@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:36:24.145464+00:00",
+  "updated_at": "2026-12-30T09:51:10.052143+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -2020,6 +2020,38 @@
       "published": "2026-12-29T11:29:00+00:00",
       "fetched": "2026-12-30T02:36:24.145464+00:00",
       "alerted_at": "2026-12-30T02:36:48.346455+00:00"
+    },
+    {
+      "url": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main",
+      "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-30T03:00:00+00:00",
+      "fetched": "2026-12-30T09:51:10.052143+00:00",
+      "alerted_at": "2026-12-30T09:51:37.486183+00:00"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026/12/30/buckle-up-heres-how-many-fed-rate-hikes-fomc-investors-polymarket-forecast-in-2027/?.tsrc=rss",
+      "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2026-12-30T09:26:01+00:00",
+      "fetched": "2026-12-30T09:51:10.052143+00:00",
+      "alerted_at": "2026-12-30T09:51:37.486183+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNnBPeUFMZjdqejJ6aVg3eW9yOXBYZGh6YjZ2R1ZiRC1jRk5GdTd2TlhESGxHVW52c1Flekp2Ri1YQkJPSWpCOWNDTHc2bG1veEpWdE5fdldSWGdEVDBiY0NYVTE5Qzk4U09STlJoVjEzM2R1aHpzRVA1eUVVaXVJY3cySlpxN2ZOeWZja1h1ZXlhTDU4aDJmVzZxX3NNLVpnVXVzOHB6NDdYaEQ5amRhOWZacVdzU3YydVFWZnZfUE1LSC1XX1dOa2dxTQ?oc=5",
+      "title": "WTI declines below $78.00 as US crude stockpiles surge despite Saudi attacks, Cuba tensions - FXStreet",
+      "markets": [
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-30T06:15:17+00:00",
+      "fetched": "2026-12-30T09:51:10.052143+00:00",
+      "alerted_at": "2026-12-30T09:51:37.486183+00:00"
     }
   ]
 }
