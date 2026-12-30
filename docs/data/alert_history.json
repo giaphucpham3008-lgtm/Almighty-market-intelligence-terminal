@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:54:27.244121+00:00",
+  "updated_at": "2026-12-30T02:36:24.145464+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -2010,6 +2010,16 @@
       "published": "2026-12-28T23:01:19+00:00",
       "fetched": "2026-12-29T21:54:27.244121+00:00",
       "alerted_at": "2026-12-29T21:54:56.663930+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnZOanpfYlVueVFhS2daQlNjOTF0cnVFdk9UelhtODIybUxGTXJFaGlMWlNucnBoaGlDVFVleE5BQVJPWVhVRFJqaW8wT1BDMlY5VEJPNlpUZWRFQ3dBYTNUREF4WDlremQxWXBvbkF6YzJKTWJ4RGx2SjVxNGJwemNOY1M2QU92OElKSm1GUzlPeHBmQUtRZnJmUG96ZEVOMVFvN0k4WGg2LS1oX3dHeExLQQ?oc=5",
+      "title": "Oil Prices Rebound as Strait of Hormuz Tanker Attacks Renew Global Supply Concerns - EnergyNow.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-29T11:29:00+00:00",
+      "fetched": "2026-12-30T02:36:24.145464+00:00",
+      "alerted_at": "2026-12-30T02:36:48.346455+00:00"
     }
   ]
 }
