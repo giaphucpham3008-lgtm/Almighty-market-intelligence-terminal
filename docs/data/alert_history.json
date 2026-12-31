@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:10:06.074708+00:00",
+  "updated_at": "2026-12-31T11:14:47.342611+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -2126,6 +2126,37 @@
       "published": "2026-12-30T06:07:22+00:00",
       "fetched": "2026-12-31T03:10:06.074708+00:00",
       "alerted_at": "2026-12-31T03:10:37.005102+00:00"
+    },
+    {
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-2027-back-to-back-annual-losses-brutal-2026-year/cN3bc6PRaXU?.tsrc=rss",
+      "title": "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2026-12-31T10:16:36+00:00",
+      "fetched": "2026-12-31T11:14:47.342611+00:00",
+      "alerted_at": "2026-12-31T11:15:19.867937+00:00"
+    },
+    {
+      "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+      "title": "Oil’s War Premium Returns With a Vengeance",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-31T11:12:00+00:00",
+      "fetched": "2026-12-31T11:14:47.342611+00:00",
+      "alerted_at": "2026-12-31T11:15:19.867937+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html?.tsrc=rss",
+      "title": "Asian stocks mostly drop as rollercoaster year comes to an end",
+      "markets": [
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-31T07:23:26+00:00",
+      "fetched": "2026-12-31T11:14:47.342611+00:00",
+      "alerted_at": "2026-12-31T11:15:19.867937+00:00"
     }
   ]
 }
