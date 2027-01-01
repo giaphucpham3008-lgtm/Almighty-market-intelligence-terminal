@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:52:44.201389+00:00",
+  "updated_at": "2027-01-01T00:16:23.712292+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -2189,6 +2189,48 @@
       "published": "2026-12-31T16:01:03+00:00",
       "fetched": "2026-12-31T18:52:44.201389+00:00",
       "alerted_at": "2026-12-31T18:56:48.708516+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXV0WU5ETGcyalNyUlRlUGM2bUl2TkJJbGxwLWo2eWczZEs5UG5MMTRySEw2eTVtVklvSFJWUTNfb0VLemFTb3ZuVS16cExWT3VxUFB5c3M5Nk5udGZJYzB0Y254a0NtalYxakRHbXh1V0JBWkxJRFdDNVpsXzYybE02U0YzaVBiNndwd2VMbHk0WGV3WFJjMloyWFZUTElGYm50Ymh3?oc=5",
+      "title": "OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say - EnergyNow.com",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-31T15:13:54+00:00",
+      "fetched": "2027-01-01T00:16:23.712292+00:00",
+      "alerted_at": "2027-01-01T00:16:57.015127+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3MyNkpNQXNLdDBtRHdiY0ptM2NzaUVuY2N6dHZraTdJVTNfUE1mQzc0WXhKTlZxM0tiemVtMVdXMUNKVmFvbHVBMDNRVllhdWVZbDlkV3ZXVzczM3haR2kwNC1kR1ExTWxuakFpSE1KZk03eHRKeDZQdWs2MHZkbU5BZDNyVVUxeVJQSFotNFQ0MjNjQWNPUWNUdThMSzVpSlZKXzF5eHNFTWphdU9fT2t6MTdGd2xueEJqM1dxMl9PUdIB1AFBVV95cUxQTVhmSTI4b3JQREc3WTJGNUE2X0VOeFBFamdsWUdJc1dnY2I5a0Z0dXVlSHZSYzlMckxsWDEtVnVveXFxYm1LSUF4Njlvd0J4Ym5WQjNoTW1Pel9qRVJfQVZINVNDOGhLS2UzOFpUTzdFdmZoeEczZDRpNnRlY3VHa2VXX0R3Y3NkenlXSXFDXzctNnFKc2Q5SHFsX3lRcGF3WmNTcWFVZXFpMmRidmtsTjNnYk1wRVNfRFY1RVd4cGlyODJBYV9GSVZYUFlIaUxMV1oteg?oc=5",
+      "title": "Middle East oil pipelines face rising security threats amid Houthi warnings - Gulf News",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-31T22:11:00+00:00",
+      "fetched": "2027-01-01T00:16:23.712292+00:00",
+      "alerted_at": "2027-01-01T00:16:57.015127+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+      "title": "Stocks Slide as Oil Surges on Fresh War Worries",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2026-12-31T21:42:53+00:00",
+      "fetched": "2027-01-01T00:16:23.712292+00:00",
+      "alerted_at": "2027-01-01T00:16:57.015127+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vQnY2Y05jZUkzcXJ0cUNVWU5Da0xuZ3BvcFZwemZPM1RhNTRJOVl4X3JFNFdkWWNhVTBnNnRVZ2lER1U0d1ZQcDA5Z2lLVEpXRktqaE54bEs1Y3BCNHdvQnV0bHJLdlR4Z0R1STNPdkM4Qnh5QWc?oc=5",
+      "title": "Crude Oil Futures Surge Nearly 4% on Report U.S. Weighing New Strikes on Iran and Houthi Attacks - BigGo Finance",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-31T18:16:00+00:00",
+      "fetched": "2027-01-01T00:16:23.712292+00:00",
+      "alerted_at": "2027-01-01T00:16:57.015127+00:00"
     }
   ]
 }
