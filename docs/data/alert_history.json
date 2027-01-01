@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:53:56.865219+00:00",
+  "updated_at": "2027-01-01T22:06:32.236770+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -2293,6 +2293,16 @@
       "published": "2027-01-01T01:32:46+00:00",
       "fetched": "2027-01-01T15:53:56.865219+00:00",
       "alerted_at": "2027-01-01T15:54:27.712438+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3NfcmxIYnhYQTRNamVDd1F4Q2FTZUlKanBpSVZ2QnFnYjFYRnNLbDN2NVpGb3J1ZE5kTDNSRnE0Q0ZON284enlGZHQ3dFZFSVJRRzdWTG1vYkRPQy1XTkpUNEMtbEsyWmlpNG84d2ZCU2IyV3RqQmJxdHY1anVvTUxYRGZKYlZfTEFtMG1zOG4zci1fTFFHdkF4N2NPSXpiNTlrSllLZzVzMmg2THRrVnBOMU45NGRVd29VV19fWEg0UW1ZczJfQ2pOMA?oc=5",
+      "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge - The Block",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2027-01-01T18:01:02+00:00",
+      "fetched": "2027-01-01T22:06:32.236770+00:00",
+      "alerted_at": "2027-01-01T22:07:05.555718+00:00"
     }
   ]
 }
