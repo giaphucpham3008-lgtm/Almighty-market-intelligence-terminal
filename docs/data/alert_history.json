@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:12:42.614088+00:00",
+  "updated_at": "2027-01-01T15:53:56.865219+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -2282,6 +2282,17 @@
       "published": "2027-01-01T00:37:11+00:00",
       "fetched": "2027-01-01T07:12:42.614088+00:00",
       "alerted_at": "2027-01-01T07:13:18.047290+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WeUxhLUY5TFZLVUU0SlFvTFE5eXBwUU94ZzVwTVN6dU5PdnZ4WGxLRlc1OEo3MUcyN0U5Y1ZWNWFkcXZEbFhreDhTOXRDdWlo?oc=5",
+      "title": "Global stocks slide as oil surges on fresh war worries - The Edge Malaysia",
+      "markets": [
+        "oil",
+        "stocks"
+      ],
+      "published": "2027-01-01T01:32:46+00:00",
+      "fetched": "2027-01-01T15:53:56.865219+00:00",
+      "alerted_at": "2027-01-01T15:54:27.712438+00:00"
     }
   ]
 }

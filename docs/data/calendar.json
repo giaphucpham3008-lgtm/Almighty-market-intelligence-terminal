@@ -1,28 +1,8 @@
 {
-  "last_updated": "2027-01-01T07:13:18.231593+00:00",
-  "week_start": "2026-12-28",
-  "week_end": "2027-01-03",
+  "last_updated": "2027-01-01T15:54:27.890247+00:00",
+  "week_start": "2027-01-04",
+  "week_end": "2027-01-10",
   "timezone": "Australia/Sydney",
-  "source_status": "Forex Factory refreshed (1 relevant events) plus curated official releases.",
-  "events": [
-    {
-      "id": "ff-usd-202612310600-fomc-meeting-minutes",
-      "date": "2026-12-31T06:00:00+11:00",
-      "title": "FOMC Meeting Minutes",
-      "country": "USD",
-      "impact": "high",
-      "markets": [
-        "gold",
-        "oil",
-        "crypto",
-        "stocks"
-      ],
-      "forecast": "",
-      "previous": "",
-      "source": "https://www.forexfactory.com/calendar",
-      "source_name": "Forex Factory calendar",
-      "notes": "Economic release calendar entry. Compare actual with consensus and previous values.",
-      "all_day": false
-    }
-  ]
+  "source_status": "Forex Factory refreshed (0 relevant events) plus curated official releases.",
+  "events": []
 }
