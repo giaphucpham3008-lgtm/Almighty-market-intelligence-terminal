@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:16:23.712292+00:00",
+  "updated_at": "2027-01-01T07:12:42.614088+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -2231,6 +2231,57 @@
       "published": "2026-12-31T18:16:00+00:00",
       "fetched": "2027-01-01T00:16:23.712292+00:00",
       "alerted_at": "2027-01-01T00:16:57.015127+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR05wUXRmTE5QLTNpWE9WWFpTZ2ZpeVRkdUtKdHVXM0Nxc0pnclVSQk9WSEdjcEVuMXBKdnZkYXY5anZIaUo0bmhYd3M5Z0pEQnp3TFJEay1YamxTNjJubTBqZHBUNlB6MkpuWDBfWVNBTm43RGRUeXFnNng5ZndJVFAxenhWS0x4RzJwTnZBY3ZULTdDbUE?oc=5",
+      "title": "OPEC+ Agrees to Boost Oil Output When Strait of Hormuz Reopens - EnergyNow",
+      "markets": [
+        "oil"
+      ],
+      "published": "2026-12-31T12:27:28+00:00",
+      "fetched": "2027-01-01T07:12:42.614088+00:00",
+      "alerted_at": "2027-01-01T07:13:18.047290+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ngl-energy-partners-ngl-sells-050819028.html?.tsrc=rss",
+      "title": "NGL Energy Partners (NGL) Sells Grand Mesa As Its Water Pivot Raises A Value Question",
+      "markets": [
+        "oil"
+      ],
+      "published": "2027-01-01T05:08:19+00:00",
+      "fetched": "2027-01-01T07:12:42.614088+00:00",
+      "alerted_at": "2027-01-01T07:13:18.047290+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGl0RjRCYk5HOGRkejFXMGVxcGt6c2dUUnJweDJvVzVKb0NnT2ZUc25jaXNGRmxZeDk5ejAwV2ZxY1cyN0pRalF0eER5UkJVeFJFM3pRSjZrbXZLamRIUXlGbjc1bTNBdXlDcmp4VkxYY3luV280RVBHRHpsQnRnZGJKLWNJWTNDQklYcHpYOERFZUJrRHp3?oc=5",
+      "title": "Can Cadence's Strong Hardware Demand and Pipeline Extend Into 2027? - Nasdaq",
+      "markets": [
+        "stocks"
+      ],
+      "published": "2026-12-31T12:00:00+00:00",
+      "fetched": "2027-01-01T07:12:42.614088+00:00",
+      "alerted_at": "2027-01-01T07:13:18.047290+00:00"
+    },
+    {
+      "url": "https://beincrypto.com/peter-schiff-bitcoin-silver-crash/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "title": "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2027-01-01T03:00:00+00:00",
+      "fetched": "2027-01-01T07:12:42.614088+00:00",
+      "alerted_at": "2027-01-01T07:13:18.047290+00:00"
+    },
+    {
+      "url": "https://247wallst.com/investing/2026/12/31/goldman-sachs-stock-plunged-about-62-in-2-months-warren-buffetts-5-billion-deal-kept-paying-berkshire-500-million-a-year/?.tsrc=rss",
+      "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2027-01-01T00:37:11+00:00",
+      "fetched": "2027-01-01T07:12:42.614088+00:00",
+      "alerted_at": "2027-01-01T07:13:18.047290+00:00"
     }
   ]
 }
