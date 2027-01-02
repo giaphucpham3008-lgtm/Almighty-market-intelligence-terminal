@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:39:39.569531+00:00",
+  "updated_at": "2027-01-02T09:38:59.629546+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -2324,6 +2324,60 @@
       "published": "2027-01-01T16:46:07+00:00",
       "fetched": "2027-01-02T02:39:39.569531+00:00",
       "alerted_at": "2027-01-02T02:40:06.231508+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+      "title": "QatarEnergy Suspends Port Operations After Iranian Threat",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2027-01-02T09:06:58+00:00",
+      "fetched": "2027-01-02T09:38:59.629546+00:00",
+      "alerted_at": "2027-01-02T09:39:23.684350+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3JGQWN0NVN1UFhTR0dJNUpXUWh3MG4tdkFnTUxmYTRtOXprOGg0dGJ0bXJ3WWVLRWJzSG8xR2F1REgybVpMMDQ5dnlMS1hVU1ZkUTVzMmNuTTdXMDZqT1pORkNYRjBReEwxbTlZYWZGRm9lTEpIcGJCb0xyTU5CbjRVM0ZSa0pILWdDZmNaYlFVUzhwclFVX3FEWXhENnE1?oc=5",
+      "title": "STAYING THE COURSE: OPEC+ Keeps Oil Output Policy Unchanged for October - EnergyNow",
+      "markets": [
+        "oil"
+      ],
+      "published": "2027-01-01T13:04:48+00:00",
+      "fetched": "2027-01-02T09:38:59.629546+00:00",
+      "alerted_at": "2027-01-02T09:39:23.684350+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+      "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+      "markets": [
+        "oil"
+      ],
+      "published": "2027-01-02T05:25:12+00:00",
+      "fetched": "2027-01-02T09:38:59.629546+00:00",
+      "alerted_at": "2027-01-02T09:39:23.684350+00:00"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+      "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+      "markets": [
+        "gold",
+        "oil",
+        "stocks"
+      ],
+      "published": "2027-01-02T04:07:10+00:00",
+      "fetched": "2027-01-02T09:38:59.629546+00:00",
+      "alerted_at": "2027-01-02T09:39:23.684350+00:00"
+    },
+    {
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/peter-schiff-bitcoin-new-year-plunge-2027-btc-another-disastrous-year/cAuXs76RaWW?.tsrc=rss",
+      "title": "Peter Schiff Says Bitcoin's New Year's Plunge Is An 'Ominous Start' To 2027, Warns BTC Could Be Headed For 'Another Disastrous Year'",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2027-01-02T07:44:01+00:00",
+      "fetched": "2027-01-02T09:38:59.629546+00:00",
+      "alerted_at": "2027-01-02T09:39:23.684350+00:00"
     }
   ]
 }
