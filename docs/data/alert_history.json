@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:06:32.236770+00:00",
+  "updated_at": "2027-01-02T02:39:39.569531+00:00",
   "retention_days": 45,
   "articles": [
     {
@@ -2303,6 +2303,27 @@
       "published": "2027-01-01T18:01:02+00:00",
       "fetched": "2027-01-01T22:06:32.236770+00:00",
       "alerted_at": "2027-01-01T22:07:05.555718+00:00"
+    },
+    {
+      "url": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "title": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+      "markets": [
+        "crypto"
+      ],
+      "published": "2027-01-01T23:36:23+00:00",
+      "fetched": "2027-01-02T02:39:39.569531+00:00",
+      "alerted_at": "2027-01-02T02:40:06.231508+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdXU4d05DbW0takxQVlBJNkVjRHRHYk04MlNRUnBNbm1CVnRVZlFNU2lLb0NFblp5SUFSbzhIT3FXOHJOQTNUVGhnbnc3MHhPUkgwQ3g3aTBnYm9wcjF4VU9pbkhlamxBQlRCdWxqR2MyOXNmdGNVTjJhT0VwY1FRUlRJZ3M3Tl9ZZzloOVpKMWJBT2piWHc5MHF4eWRxUDFVdzZvN25hWnRyeFFJdE9EdFBkd3dfWEtlZmZSSmRYMVczQUcwdWVHamVRMklONExKOTU2V0hwVkVnYzFhdlpsVDJXck1CYUxkQWVXcmhhTzEyTG13eGpRbjhKdw?oc=5",
+      "title": "AI, Fed And 5% Treasury Yield: Three Risks Putting Nasdaq, Dow Futures On Edge Ahead Of Wednesday’s Rate Decision - Stocktwits",
+      "markets": [
+        "gold",
+        "stocks"
+      ],
+      "published": "2027-01-01T16:46:07+00:00",
+      "fetched": "2027-01-02T02:39:39.569531+00:00",
+      "alerted_at": "2027-01-02T02:40:06.231508+00:00"
     }
   ]
 }
